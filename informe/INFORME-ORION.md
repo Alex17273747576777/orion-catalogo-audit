@@ -1,45 +1,46 @@
-# Orión Store: la lista está vieja porque el flujo pierde apps en silencio
+# Orión Store: el bot dice «aprobado» de apps que ya se retiraron
 
 **Medido el 2026-11-29, 17:51 AST (Santo Domingo, UTC−4) · 21:51 UTC.**
 Todo lo que sigue salió de una herramienta que está en este workspace y se puede volver a correr. Las cifras van con su fuente al lado; lo que no medí, va marcado como no medido.
 
 ---
 
-## Lo primero: hay un fallo en el flujo, y es la causa de la obsolescencia
+## Lo primero: el bot no pierde apps — dice «aprobado» de apps que ya se retiraron
 
-Antes de proponer una sola app hay que decir esto, porque cambia la pregunta. El problema no es «faltan apps». Es que **se aprueban y se pierden**.
+> **Corrección de una conclusión propia.** La primera versión de este informe decía que el flujo
+> «pierde apps en silencio» y proponía recuperar 45 de ellas. **Era falso.** Al buscar cada una en
+> el historial de `apps.json` (2 066 commits) resultó que **85 de las 88 habían sido retiradas a
+> propósito** por el mantenedor, y **las 47 instalables también**: 41 por «Remove 41 AI slop apps»,
+> 10 por un autor concreto, y una a una por política de tienda (Komi Store: «app store, not
+> allowed per store policy»), por petición del propio desarrollador (TwinnDroid, issue #2299),
+> por blacklist (Palleria) o por no tener APK en ninguna release. Reenviarlas habría sido
+> exactamente lo contrario de ayudar. La propuesta quedó en **19 apps que nunca estuvieron**.
 
-`.github/workflows/app_submission.yml` cierra un envío con este comentario, sin mirar si la app entró de verdad:
+Lo que sí es cierto, y es peor de cara al público, es esto: `.github/workflows/app_submission.yml`
+cierra un envío con un comentario fijo, sin mirar qué pasó:
 
 ```yaml
-- name: Close Processed Issues
-  run: |
-    for num in $(jq -r '.[].number' processed_issues.json); do
-      gh issue close "$num" --comment "✅ Submission Approved! The apps have been added to the store in the latest batch processing."
+for num in $(jq -r '.[].number' processed_issues.json); do
+  gh issue close "$num" --comment "✅ Submission Approved! The apps have been added to the store in the latest batch processing."
 ```
 
-`processed_issues.push(...)` está **fuera** del `if (!exists)` y también **fuera** del `try/catch` de cada app: se cierra el envío aunque no se añadiera nada. Y el descarte de duplicados compara `id`, `githubRepo` y `repoUrl`, pero **no `packageName`** — así que dos builds de la misma app con distinto `id` entran las dos (11 paquetes repetidos en `apps.json`, comprobado).
+Y tres defectos hacen que ese comentario sea mentira:
 
-### Lo que eso ha costado, medido
+| # | defecto | consecuencia medida |
+| :-: | :-- | :-- |
+| 1 | `processedIssues.push(...)` está fuera del `if (!exists)` y fuera del `try/catch` | todo envío se marca como procesado aunque se descarte entero o no se parseé |
+| 2 | el comentario es una constante: no distingue «añadida» de «ya estaba» ni menciona la retirada | **88 cierres** afirman algo que no ocurrió; 85 de esas apps las habías quitado tú |
+| 3 | `some()` compara `id`, `githubRepo` y `repoUrl`, pero no `packageName` ni `codebergRepo` | **11 paquetes** declarados por dos fichas; un envío de Codeberg nunca se reconoce como duplicado |
 
-Leí **1 830 envíos** («App Submission») del repositorio: 1 733 cerrados, 97 abiertos.
+Quien envió Komi Store (22 891★) leyó «aprobado, ya está en la tienda» y días después la app no
+estaba, porque hay una política que la excluye. Eso es trabajo duplicado para el mantenedor.
 
-| | |
-| :-- | :-- |
-| apps enviadas y cerradas | 1 171 |
-| cerradas con «Submission Approved» cuyo `id`, repo, paquete y nombre **no están** en `apps.json` | **88** |
-| de esas, con el `.apk` descargado y pasado por el banco: **instalables** | **47** |
-| con release publicada pero sin ningún `.apk` | 14 |
-| sin ninguna release | 21 |
-| con el paquete del APK distinto del declarado | 3 |
-| sin repositorio declarado | 2 |
-| demasiado grandes (> 120 MB) | 1 |
-
-La lista completa está en `datos/envios-perdidos-definitivo.json`. Ejemplos con nombre y número de issue: **Metrolist** (#3109, 15 425★), **Kdeconnect Android** (#2946), **Open Keychain** (#3143), **SuntimesWidget** (#2823), **Komi Store** (22 891★). *Aviso: los ejemplos que cité primero según su comentario de cierre resultaron no ser pérdidas al comprobarlos uno a uno —«Voyager» sí estaba, con otro `packageName`—; los 88 de la tabla son los que quedan **después** de comprobar las cuatro llaves.*
-
-**Arreglo concreto (dos líneas y una condición):** mover `processedIssues.push` dentro del `if (!exists) || addedCount` real, y cerrar con un comentario que diga qué pasó. Si además el `some()` comparase `packageName`, se acaban los duplicados. No lo he tocado: el repositorio es del desarrollador y no me consta que quiera un PR.
-
----
+**Arreglado en el PR [RookieEnough/Orion-Data#3698](https://github.com/RookieEnough/Orion-Data/pull/3698)**:
+la lógica de los dos flujos sale del YAML a un módulo con **12 pruebas** (una por defecto medido,
+y comprobadas con mutaciones), el envío solo se cierra si todas sus apps entraron o ya estaban,
+queda abierto con el motivo escrito si no, y el bot consulta el historial de retiradas para no
+volver a aprobar en silencio lo que se quitó a propósito. El PR está en `action_required`: GitHub
+pide al mantenedor aprobar la ejecución de la CI de un contribuidor nuevo. No depende de mí.
 
 ## Lo segundo: cuánto falta de verdad
 
@@ -95,18 +96,38 @@ Y el propio banco se equivocó tres veces mientras lo escribía, siempre igual �
 
 ---
 
-## La propuesta: 65 apps, en el formato que el bot acepta
+## La propuesta: 19 apps que nunca estuvieron, en el formato que el bot acepta
 
-`datos/propuesta-apps.json` — 65 objetos JSON con **exactamente** los campos que copia `app_submission.yml` (los leí del workflow, no los supuse), descripción real del repositorio, licencia, paquete **medido en el APK** y `releaseKeyword: "apk"`.
+`datos/propuesta-apps.json` — **19 objetos** con exactamente los campos que copia
+`app_submission.yml` (los leí del workflow, no los supuse), descripción real del repositorio,
+licencia, paquete **medido en el APK** y `releaseKeyword: "apk"`.
 
-- **45 a recuperar**: envíos cerrados como aprobados cuyo APK pasa el banco. Empezando por Komi Store (22 891★), Lampcord, Yuki, TwinnDroid.
-- **20 nuevas**: Magisk (64 406★), Koodo Reader (29 028★), Gopeed, Komi Store, Animeko, Lantern, Metrolist, Droid-ify, KernelSU-Next, 轻小说文库, Open Headunit, Appteka, Signal, LibChecker, OuterTune, Convx, ByeByeDPI, Minis, Kazumi, nanoMuse.
+| app | ★ | paquete medido | veredicto del banco |
+| :-- | --: | :-- | :-- |
+| Magisk | 64 406 | `com.topjohnwu.magisk` | APTO |
+| Koodo Reader | 29 028 | `com.koodoreader.expo` | APTO |
+| Gopeed | 28 174 | `com.gopeed.gopeed` | APTO |
+| Animeko | 22 191 | `me.him188.ani` | APTO |
+| Lantern | 16 978 | `org.getlantern.lantern` | APTO (solo arm64) |
+| Metrolist | 15 425 | `com.metrolist.music` | APTO |
+| Droid-ify | 7 832 | `com.looker.droidify` | APTO |
+| KernelSU-Next | 5 024 | `com.rifsxd.ksunext` | APTO (arm64, riscv64, x86_64) |
+| 轻小说文库 | 3 813 | `org.mewx.wenku8` | APTO |
+| Open Headunit | 3 568 | `com.andrerinas.headunitrevived` | APTO |
+| Appteka | 1 474 | `com.tomclaw.appsend` | APTO |
+| Signal | 29 720 | `org.thoughtcrime.securesms` | APTO |
+| LibChecker | 7 379 | `com.absinthe.libchecker` | APTO |
+| OuterTune | 5 471 | `com.dd3boh.outertune` | APTO |
+| Minis · Kazumi · nanoMuse · Convx · ByeByeDPI | — | medidos uno a uno | APTO (varias solo arm64) |
 
-Cada una lleva su evidencia en `datos/propuesta-evidencia.json`: release, SHA-256, ABI, firma y si el digest coincide.
+**Las 65 de la primera versión bajaron a 19** porque 46 de ellas eran apps que el mantenedor ya
+había retirado. La comprobación está en `datos/envios-historial.json`, con el commit de retirada
+y su mensaje para cada una.
 
-**Por qué tan pocas nuevas y no las 3 492:** solo propongo lo que descargué y medí. Proponer 3 492 fichas sin haber abierto un solo APK sería exactamente lo que hace la tienda hoy y lo que este informe critica. Las 3 492 están en `datos/ranking.json` ordenadas, con la columna que dice si ya tienen ficha vigente en el archivo de la casa (207 la tienen): es el trabajo pendiente, no el entregado.
-
----
+**Por qué 19 y no las 3 492 que pasan los criterios:** solo propongo lo que descargué y medí.
+Proponer 3 492 fichas sin haber abierto un solo APK sería exactamente lo que este informe critica.
+Las 3 492 están en `datos/ranking.json`, ordenadas y con la columna que dice si ya tienen ficha
+vigente en el archivo de la casa (207 la tienen): es el trabajo pendiente, no el entregado.
 
 ## Estado de la lista actual (lo que sobra)
 
@@ -128,7 +149,7 @@ Esto es poco comparado con lo que falta, y conviene decirlo con la misma clarida
 ## FMHY y Komi: lo que aportan y lo que no
 
 - **FMHY** son 198 documentos Markdown. Extraje **4 696 repositorios de GitHub** citados en sus 30 documentos de primer nivel (`docs/*.md`). 495 de esos repos tienen además una app con paquete medible en Appteka (577 apps), y 4 396 no están en Orión. **No añadí nada de FMHY a la propuesta**: FMHY lista sobre todo webs, clientes de escritorio y foros de APKs modificados — el 100 % de su sección Android son sitios de mods y canales de Telegram, que no son código abierto y no cumplen el criterio pedido.
-- **Komi Store** no tiene catálogo propio: busca en vivo en GitHub y Codeberg por *topics* (su taxonomía está en `TopicCategory.kt`) y exige que la release traiga instalador. Su valor para Orión es el criterio, no la lista: 22 891★ y 1 109 descargas en Appteka de una tienda que hace lo mismo. **Es además candidata a entrar en Orión** (pasa el banco: APTO).
+- **Komi Store** no tiene catálogo propio: busca en vivo en GitHub y Codeberg por *topics* (su taxonomía está en `TopicCategory.kt`) y exige que la release traiga instalador. Su valor para Orión es el criterio, no la lista: 22 891★ y 1 109 descargas en Appteka de una tienda que hace lo mismo. **No la propongo**: el mantenedor la retiró el 29-11 con «app store, not allowed per store policy», y eso se respeta.
 - `komi.store` no resuelve por DNS; el sitio es **`komistore.app`**. Conviene saberlo antes de citarlo.
 
 ---
@@ -156,3 +177,19 @@ python3 -m unittest discover -s pruebas              # 9 pruebas del banco, y mu
 ```
 
 Datos crudos en `datos/`: `appteka-open-source.json` (28 MB), `cruce.json`, `medidos.json`, `orion-fuentes.json`, `ranking.json`, `pruebas-apk.json`, `pruebas-perdidas.json`, `propuesta-apps.json`.
+
+---
+
+## Dónde está esto
+
+| | |
+| :-- | :-- |
+| Código, datos y este informe | https://github.com/Alex17273747576777/orion-catalogo-audit |
+| Espejo GitLab | https://gitlab.com/Alex17273747576777/orion-catalogo-audit |
+| Espejo Codeberg | https://codeberg.org/Alex1727374757677/orion-catalogo-audit |
+| Arreglo de los flujos | https://github.com/RookieEnough/Orion-Data/pull/3698 |
+| Fork de Orion-Data | https://github.com/Alex17273747576777/Orion-Data |
+
+Estado del PR #3698 a 29-11 18:20 AST: **abierto**, 1 commit, +697 −91, `mergeable_state:
+unstable` y la CI en **`action_required`** — GitHub pide al mantenedor que apruebe la ejecución
+de los workflows de un contribuidor nuevo. No es un fallo del cambio y no depende de mí.
