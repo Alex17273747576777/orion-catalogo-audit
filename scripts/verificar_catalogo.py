@@ -128,6 +128,11 @@ def main(argv: list[str]) -> int:
     ap.add_argument("--catalogo", default=str(CATALOGO))
     ap.add_argument("--resumen", action="store_true")
     ap.add_argument("--baseline", help="JSON con los recuentos de una pasada anterior")
+    ap.add_argument("--guardar-baseline", metavar="RUTA",
+                    help="escribe los recuentos de esta pasada para usarlos como suelo. "
+                         "No combinarlo con --baseline en la misma ejecución: un fichero que "
+                         "se lee y se escribe a la vez acaba teniendo claves de las dos versiones "
+                         "del script, y ahí la compuerta deja de comparar lo que cree comparar.")
     args = ap.parse_args(argv[1:])
 
     apps = cargar(Path(args.catalogo))
@@ -147,6 +152,16 @@ def main(argv: list[str]) -> int:
             print("  avisos (no rompen la compuerta):")
             for clase, lista in sorted(avisos.items(), key=lambda kv: -len(kv[1])):
                 print(f"  {len(lista):5}  {clase}")
+
+    if args.guardar_baseline:
+        if args.baseline:
+            print("--guardar-baseline y --baseline a la vez: se escribe y no se compara")
+        Path(args.guardar_baseline).write_text(
+            json.dumps({k: cuenta[k] for k in
+                        ("fichas", "android sin paquete", "no-android sin paquete",
+                         "sin fuente", "paquetes distintos", "paquetes repetidos")},
+                       ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"baseline escrito en {args.guardar_baseline}")
 
     if args.baseline:
         antes = json.loads(Path(args.baseline).read_text(encoding="utf-8"))

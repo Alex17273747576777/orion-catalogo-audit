@@ -9,7 +9,7 @@ import unittest
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[1]
-SCRIPT = RAIZ / "infra" / "frescura_catalogo.py"
+SCRIPT = RAIZ / "scripts" / "frescura_catalogo.py"
 
 
 def corre(catalogo, fuentes, limite=0):

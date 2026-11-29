@@ -32,6 +32,7 @@ Y tres defectos hacen que ese comentario sea mentira:
 | 1 | `processedIssues.push(...)` está fuera del `if (!exists)` y fuera del `try/catch` | todo envío se marca como procesado aunque se descarte entero o no se parseé |
 | 2 | el comentario es una constante: no distingue «añadida» de «ya estaba» ni menciona la retirada | **88 cierres** afirman algo que no ocurrió; 85 de esas apps las habías quitado tú |
 | 3 | `some()` compara `id`, `githubRepo` y `repoUrl`, pero no `packageName` ni `codebergRepo` | **11 paquetes** declarados por dos fichas; un envío de Codeberg nunca se reconoce como duplicado |
+| 4 | el *baseline* de la compuerta `data_guard.yml` guardaba `"sin paquete": 232` y el script compara `"android sin paquete"` / `"no-android sin paquete"` desde el 29-11 | el paso llamado **«no empeorar» no podía empeorar**: leía claves que no estaban y las comparaba contra 0 |
 
 Quien envió Komi Store (22 891★) leyó «aprobado, ya está en la tienda» y días después la app no
 estaba, porque hay una política que la excluye. Eso es trabajo duplicado para el mantenedor.
@@ -89,6 +90,30 @@ Construí un banco (`herramientas/04_banco_apk.py`) que lee el manifiesto AXML d
 ninguna repite un `packageName` de las 1 747 fichas del catálogo. (El banco midió 118 APKs; los que
 quedaron fuera de la propuesta cayeron por las reglas P1–P5 o porque el mantenedor ya los había
 retirado, no porque fallaran la medición.)
+
+### La compuerta que vigilaba el catálogo no vigilaba nada
+
+`data_guard.yml` corre `verificar_catalogo.py --baseline catalogo-baseline.json`, y ese paso se
+llama «no empeorar». El fichero tenía `"sin paquete": 232`, escrito antes de que la compuerta
+separara Android de PC/TV. Al corregir la compuerta (C2 solo para Android) la clave pasó a ser
+`"android sin paquete"` — y el baseline siguió con la vieja, así que el script leía 0 en las dos
+claves nuevas y **cualquier empeoramiento futuro habría pasado en verde**.
+
+Lo encontré porque una prueba mía pasaba por el mismo motivo equivocado: la ficha de ejemplo tenía
+`packageName` vacío y el baseline la clave vieja; los dos errores se tapaban. Arreglado:
+
+- `verificar_catalogo.py` gana `--guardar-baseline`, que escribe el fichero **con las claves que
+  luego compara**. El baseline ya no se edita a mano.
+- La prueba usa una ficha Android completa (baseline en ceros, como el catálogo de verdad) y hay
+  una prueba nueva de ida y vuelta: escribir el baseline y comprobar contra él.
+- Baseline regenerado del catálogo real: 1 747 fichas · **0 Android sin paquete** · 232 PC/TV sin
+  paquete (correcto) · 57 sin fuente · 1 500 paquetes distintos · 11 repetidos.
+
+Y las compuertas de frescura (`frescura_catalogo.py`) entran en el mismo workflow con una foto
+local de 1 417 repositorios: **no necesita token ni red**, así que no se cae por un 504 de la API.
+Esa compuerta también me mordió dos veces antes de servir: `norm_repo()` solo entendía URLs y
+clasificó **1 344 fichas vivas como «sin repositorio»**, y `--limite 0` significaba «sin límite»
+en vez de «cero». Las dos con prueba.
 
 ### Tres cosas que el banco encontró y que afectan a la tienda
 
@@ -219,9 +244,12 @@ python3 herramientas/06_ranking.py                   # 3 492 únicos, puntuados 
 GH_TOKEN=… python3 herramientas/07_probar_apks.py    # descarga y mide cada APK propuesto
 python3 herramientas/08_propuesta.py                 # escribe el JSON en el formato del bot
 python3 herramientas/09_politica.py --explicar       # las reglas del mantenedor como filtros (17)
+# compuertas de contenido: comparar contra el baseline, o reescribirlo si el catalogo cambia a proposito
+python3 infra/verificar_catalogo.py --catalogo /ruta/apps.json --baseline infra/catalogo-baseline.json
+python3 infra/verificar_catalogo.py --catalogo /ruta/apps.json --guardar-baseline infra/catalogo-baseline.json
 python3 infra/frescura_catalogo.py --catalogo /ruta/apps.json \
         --fuentes datos/orion-fuentes.json --limite 71   # fuentes muertas, sin red
-python3 -m unittest discover -s pruebas              # 14 pruebas, y muerden
+python3 -m unittest discover -s pruebas              # 20 pruebas, y muerden
 ```
 
 Datos crudos en `datos/`: `appteka-open-source.json` (28 MB), `cruce.json`, `medidos.json`, `orion-fuentes.json`, `ranking.json`, `pruebas-apk.json`, `pruebas-perdidas.json`, `propuesta-apps.json`.

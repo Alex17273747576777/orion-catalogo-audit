@@ -55,11 +55,38 @@ test("modo baseline: no falla si no empeora, y falla si empeora", () => {
   const d = fs.mkdtempSync(path.join(os.tmpdir(), "cat-"));
   const f = path.join(d, "apps.json");
   const b = path.join(d, "baseline.json");
+  // `una` es una ficha Android COMPLETA: con paquete válido no dispara ninguna compuerta, así
+  // que el baseline de partida es todo ceros. La primera versión de esta prueba le ponía
+  // packageName vacío y un baseline con la clave vieja "sin paquete" — el script compara
+  // "android sin paquete" y "no-android sin paquete" desde el cambio del 29-11, así que la
+  // prueba solo pasaba porque las dos claves viejas no existían y todo comparaba contra 0.
   const una = { id: "a", name: "A", category: "Utility", platform: "Android", version: "1",
-    icon: "https://x/i.png", githubRepo: "Acme/A", packageName: "" };
+    icon: "https://x/i.png", githubRepo: "Acme/A", packageName: "com.acme.a" };
   fs.writeFileSync(f, JSON.stringify([una]));
-  fs.writeFileSync(b, JSON.stringify({ "sin paquete": 1, "sin fuente": 0, "paquetes repetidos": 0 }));
+  fs.writeFileSync(b, JSON.stringify({ fichas: 1, "android sin paquete": 0, "no-android sin paquete": 0,
+    "sin fuente": 0, "paquetes distintos": 1, "paquetes repetidos": 0 }));
   assert.strictEqual(corre(["--catalogo", f, "--baseline", b]).status, 0, "igual que el baseline: pasa");
-  fs.writeFileSync(f, JSON.stringify([una, { ...una, id: "b", name: "B" }]));
+  fs.writeFileSync(f, JSON.stringify([una, { ...una, id: "b", name: "B" }]));  // mismo paquete: C3
   assert.strictEqual(corre(["--catalogo", f, "--baseline", b]).status, 1, "empeora: falla");
+});
+
+test("--guardar-baseline escribe las claves que la compuerta luego compara", () => {
+  // El baseline que había en el repo tenía "sin paquete" (232) y el script compara
+  // "android sin paquete" y "no-android sin paquete" desde el 29-11. Al no encontrar esas
+  // claves, las comparaba contra 0 en silencio: la compuerta habría pasado siempre. Ahora
+  // el propio script escribe el fichero, así que las claves no pueden volver a separarse.
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), "cat-"));
+  const f = path.join(d, "apps.json");
+  const b = path.join(d, "baseline.json");
+  const una = { id: "a", name: "A", category: "Utility", platform: "Android", version: "1",
+    icon: "https://x/i.png", githubRepo: "Acme/A", packageName: "com.acme.a" };
+  fs.writeFileSync(f, JSON.stringify([una]));
+  assert.strictEqual(corre(["--catalogo", f, "--guardar-baseline", b]).status, 0);
+  const escrito = JSON.parse(fs.readFileSync(b, "utf8"));
+  for (const clave of ["fichas", "android sin paquete", "no-android sin paquete",
+                       "sin fuente", "paquetes distintos", "paquetes repetidos"]) {
+    assert.ok(clave in escrito, `falta ${clave} en el baseline escrito`);
+  }
+  // y con ese fichero, la misma pasada tiene que salir limpia
+  assert.strictEqual(corre(["--catalogo", f, "--baseline", b]).status, 0, "ida y vuelta");
 });

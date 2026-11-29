@@ -74,7 +74,7 @@ class CifrasDelInforme(unittest.TestCase):
         self.afirma(r"(\d+) paquetes declarados por dos fichas", repes, "paquetes repetidos")
 
     def test_la_frescura_cuadra_con_la_foto_de_fuentes(self):
-        spec = importlib.util.spec_from_file_location("fr", RAIZ / "infra" / "frescura_catalogo.py")
+        spec = importlib.util.spec_from_file_location("fr", RAIZ / "scripts" / "frescura_catalogo.py")
         fr = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(fr)
         fuentes = carga("orion-fuentes.json")
