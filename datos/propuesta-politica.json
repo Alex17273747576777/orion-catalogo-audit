@@ -1,0 +1,677 @@
+[
+ {
+  "id": "magisk",
+  "name": "Magisk",
+  "description": "The Magic Mask for Android",
+  "icon": "https://avatars.githubusercontent.com/u/7337301?v=4",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/topjohnwu/magisk",
+  "githubRepo": "topjohnwu/magisk",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.topjohnwu.magisk",
+  "category": "Utility",
+  "platform": "Android",
+  "size": "10.2 MB",
+  "author": "topjohnwu",
+  "officialSite": "https://github.com/topjohnwu/magisk#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v31.1",
+   "sha256": "89cefac0a318afa39fb3880c45c87b036c05bc1ebf02a7a715b7f8d7c26ac6e7",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": true,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": 64406
+  }
+ },
+ {
+  "id": "koodo-reader",
+  "name": "Koodo Reader",
+  "description": "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web",
+  "icon": "https://avatars.githubusercontent.com/u/149913075?v=4",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/koodo-reader/koodo-reader",
+  "githubRepo": "koodo-reader/koodo-reader",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.koodoreader.expo",
+  "category": "Reading",
+  "platform": "Android",
+  "size": "94.3 MB",
+  "author": "koodo-reader",
+  "officialSite": "https://github.com/koodo-reader/koodo-reader#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v2.4.9",
+   "sha256": "49d78d8965211d7e522f3bb7ea676bfa34aab4f9fcdb3d33ff8c97eb07a4de15",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": 29028
+  }
+ },
+ {
+  "id": "gopeed",
+  "name": "Gopeed",
+  "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+  "icon": "https://avatars.githubusercontent.com/u/125134399?v=4",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/gopeedlab/gopeed",
+  "githubRepo": "gopeedlab/gopeed",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.gopeed.gopeed",
+  "category": "Utility",
+  "platform": "Android",
+  "size": "101.3 MB",
+  "author": "GopeedLab",
+  "officialSite": "https://github.com/gopeedlab/gopeed#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v2.0.0",
+   "sha256": "8004870f301c0684f38dbb6f62fdb749670ba1eeb720b90cef78713b180ea1ab",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": 28174
+  }
+ },
+ {
+  "id": "animeko",
+  "name": "Animeko",
+  "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
+  "icon": "https://avatars.githubusercontent.com/u/166622089?v=4",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/open-ani/animeko",
+  "githubRepo": "open-ani/animeko",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "me.him188.ani",
+  "category": "Media",
+  "platform": "Android",
+  "size": "64.5 MB",
+  "author": "open-ani",
+  "officialSite": "https://github.com/open-ani/animeko#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v6.4.1",
+   "sha256": "39e03a0b128d55d0ea7f111e99ba6ff77c2863b446425d864ec3e60413e5d14f",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": 22191
+  }
+ },
+ {
+  "id": "lantern",
+  "name": "Lantern",
+  "description": "Open-source VPN for speed, privacy, and censorship circumvention. Free to download on Android, iOS, Windows, macOS, and Linux.",
+  "icon": "https://avatars.githubusercontent.com/u/624178?v=4",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/getlantern/lantern",
+  "githubRepo": "getlantern/lantern",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "org.getlantern.lantern",
+  "category": "Utility",
+  "platform": "Android",
+  "size": "52.6 MB",
+  "author": "getlantern",
+  "officialSite": "https://github.com/getlantern/lantern#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO (solo arm64-v8a)",
+   "release": "v11.0.0",
+   "sha256": "8c9df61466acf11e082aff0750fa1fcbbf17c56cd72caa99e66f49d85d5b08a7",
+   "abis": [
+    "arm64-v8a"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": 16978
+  }
+ },
+ {
+  "id": "metrolist",
+  "name": "Metrolist",
+  "description": "Material Design YouTube Music client for Android, iOS and desktop",
+  "icon": "https://avatars.githubusercontent.com/u/260068764?v=4",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/metrolistgroup/metrolist",
+  "githubRepo": "metrolistgroup/metrolist",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.metrolist.music",
+  "category": "Music",
+  "platform": "Android",
+  "size": "12.8 MB",
+  "author": "MetrolistGroup",
+  "officialSite": "https://github.com/metrolistgroup/metrolist#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v14.0.1",
+   "sha256": "b19178163a6f76166b1f7779b8d84533285591aaed170ddc20dee2d2ffe07599",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": 15425
+  }
+ },
+ {
+  "id": "kernelsu-next",
+  "name": "KernelSU-Next",
+  "description": "An advanced Kernel based root solution for Android",
+  "icon": "https://avatars.githubusercontent.com/u/196533758?v=4",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/kernelsu-next/kernelsu-next",
+  "githubRepo": "kernelsu-next/kernelsu-next",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.rifsxd.ksunext",
+  "category": "Utility",
+  "platform": "Android",
+  "size": "15.9 MB",
+  "author": "KernelSU-Next",
+  "officialSite": "https://github.com/kernelsu-next/kernelsu-next#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO (solo arm64-v8a,riscv64,x86_64)",
+   "release": "v3.4.2",
+   "sha256": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58",
+   "abis": [
+    "arm64-v8a",
+    "riscv64",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": 5024
+  }
+ },
+ {
+  "id": "轻小说文库",
+  "name": "轻小说文库",
+  "description": "轻小说文库 (Wenku8.com) 安卓版第三方公益App，始于2014年的初版Material Design风格、非盈利、Play Store上安装包最小的轻小说阅读器 (light novel reader)。目前网站的API由于被大量滥用，已更新成我自己架的 Cloudflare Worker API 中继节点，不然的话网站关闭API就全军覆没了。",
+  "icon": "https://avatars.githubusercontent.com/u/5752560?v=4",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/mewx/light-novel-library_wenku8_android",
+  "githubRepo": "mewx/light-novel-library_wenku8_android",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "org.mewx.wenku8",
+  "category": "Media",
+  "platform": "Android",
+  "size": "11.8 MB",
+  "author": "MewX",
+  "officialSite": "https://github.com/mewx/light-novel-library_wenku8_android#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v2.1.0",
+   "sha256": "229d9aed68b308418acc672799f77f5fdda706723b46888701601e818e128a05",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": 3813
+  }
+ },
+ {
+  "id": "open-headunit",
+  "name": "Open Headunit",
+  "description": "Headunit App for displaying Android Auto",
+  "icon": "https://avatars.githubusercontent.com/u/4500367?u=6f365c616df7735589a82eac69d82e37d85c9f8d&v=4",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/andreknieriem/open-headunit",
+  "githubRepo": "andreknieriem/open-headunit",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.andrerinas.headunitrevived",
+  "category": "Utility",
+  "platform": "Android",
+  "size": "20.5 MB",
+  "author": "andreknieriem",
+  "officialSite": "https://github.com/andreknieriem/open-headunit#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v.4.10-beta2",
+   "sha256": "b8cd84323023cdfd523be4a5a80520e091f9d8a744d3c505ec9ddeb72c329498",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": true,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": 3568
+  }
+ },
+ {
+  "id": "minis",
+  "name": "Minis",
+  "description": "Minis: aplicación Android de código abierto.",
+  "icon": "",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/openminis/openminis",
+  "githubRepo": "openminis/openminis",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.openminis.app",
+  "category": "Utility",
+  "platform": "Android",
+  "size": "42.7 MB",
+  "author": "openminis",
+  "officialSite": "https://github.com/openminis/openminis#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO (solo arm64-v8a)",
+   "release": "1.15",
+   "sha256": "bff37aefd97c826b88c5b4bca0531baa4ee1e93748b85334295d43d9f0cb171d",
+   "abis": [
+    "arm64-v8a"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": null
+  }
+ },
+ {
+  "id": "kazumi",
+  "name": "Kazumi",
+  "description": "Kazumi: aplicación Android de código abierto.",
+  "icon": "",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/predidit/kazumi",
+  "githubRepo": "predidit/kazumi",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.predidit.kazumi",
+  "category": "Media",
+  "platform": "Android",
+  "size": "31.1 MB",
+  "author": "predidit",
+  "officialSite": "https://github.com/predidit/kazumi#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO (solo arm64-v8a)",
+   "release": "2.4.7",
+   "sha256": "2016c78a63b5a19a43f2e2d46fe8b212fdecae297ea0a6d6153dfb4c723b82c8",
+   "abis": [
+    "arm64-v8a"
+   ],
+   "firma": {
+    "v1": true,
+    "v2": true,
+    "v3": true,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": null
+  }
+ },
+ {
+  "id": "signal",
+  "name": "Signal",
+  "description": "Signal: aplicación Android de código abierto.",
+  "icon": "",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/signalapp/signal-android",
+  "githubRepo": "signalapp/signal-android",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "org.thoughtcrime.securesms",
+  "category": "Social",
+  "platform": "Android",
+  "size": "111.0 MB",
+  "author": "signalapp",
+  "officialSite": "https://github.com/signalapp/signal-android#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v8.37.3",
+   "sha256": "0ac3e42d7b6c74acf3275924556d6350515ac0707fdbcea2cfc2b8c95cfb3c96",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": true,
+    "v2": true,
+    "v3": true,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": null
+  }
+ },
+ {
+  "id": "nanomuse",
+  "name": "nanoMuse",
+  "description": "nanoMuse: aplicación Android de código abierto.",
+  "icon": "",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/nano-muse/nanomuse",
+  "githubRepo": "nano-muse/nanomuse",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "io.github.nanomuse.app",
+  "category": "Utility",
+  "platform": "Android",
+  "size": "38.7 MB",
+  "author": "nano-muse",
+  "officialSite": "https://github.com/nano-muse/nanomuse#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO (solo arm64-v8a)",
+   "release": "v1.0.10",
+   "sha256": "95408119ba2e8b53267c402f35149741ff31bf868ec439a38a1fb616bc6a59f8",
+   "abis": [
+    "arm64-v8a"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": null
+  }
+ },
+ {
+  "id": "libchecker",
+  "name": "LibChecker",
+  "description": "LibChecker: aplicación Android de código abierto.",
+  "icon": "",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/libchecker/libchecker",
+  "githubRepo": "libchecker/libchecker",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.absinthe.libchecker",
+  "category": "Utility",
+  "platform": "Android",
+  "size": "4.1 MB",
+  "author": "libchecker",
+  "officialSite": "https://github.com/libchecker/libchecker#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "2.5.5.1",
+   "sha256": "a553dbda2195246fc2a606270df62b19a934ab03e309497c5d6c4a65050d9f28",
+   "abis": [],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": null
+  }
+ },
+ {
+  "id": "outertune",
+  "name": "OuterTune",
+  "description": "OuterTune: aplicación Android de código abierto.",
+  "icon": "",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/outertune/outertune",
+  "githubRepo": "outertune/outertune",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.dd3boh.outertune",
+  "category": "Media",
+  "platform": "Android",
+  "size": "27.3 MB",
+  "author": "outertune",
+  "officialSite": "https://github.com/outertune/outertune#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v0.10.1",
+   "sha256": "da2e768f0cd63e2125125679f28bfb9fbaa7d9c87db99c7495c2521e2e34bb19",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": null
+  }
+ },
+ {
+  "id": "convx",
+  "name": "Convx",
+  "description": "Convx: aplicación Android de código abierto.",
+  "icon": "",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/cosmictaserdev-creator/convx",
+  "githubRepo": "cosmictaserdev-creator/convx",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "com.convx.music",
+  "category": "Music",
+  "platform": "Android",
+  "size": "41.0 MB",
+  "author": "cosmictaserdev-creator",
+  "officialSite": "https://github.com/cosmictaserdev-creator/convx#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v1.5.2",
+   "sha256": "100879ed47c1b2dfaf2e200a62caf57b5d13978ee14133fa153e8d5eef9f816d",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": false,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": null
+  }
+ },
+ {
+  "id": "byebyedpi",
+  "name": "ByeByeDPI",
+  "description": "ByeByeDPI: aplicación Android de código abierto.",
+  "icon": "",
+  "version": "Latest",
+  "latestVersion": "Latest",
+  "downloadUrl": "#",
+  "repoUrl": "https://github.com/romanvht/byebyedpi",
+  "githubRepo": "romanvht/byebyedpi",
+  "gitlabRepo": "",
+  "gitlabDomain": "",
+  "packageName": "io.github.romanvht.byedpi",
+  "category": "Utility",
+  "platform": "Android",
+  "size": "3.2 MB",
+  "author": "romanvht",
+  "officialSite": "https://github.com/romanvht/byebyedpi#readme",
+  "screenshots": [],
+  "releaseKeyword": "apk",
+  "_tipo": "nueva",
+  "_evidencia": {
+   "veredicto": "APTO",
+   "release": "v.1.8.2",
+   "sha256": "3df9570313c9fb03de19fde7dbf7e56b943fd0845b2d57b687c5859aff4e0001",
+   "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+   ],
+   "firma": {
+    "v1": true,
+    "v2": true,
+    "v3": false,
+    "alguna": true
+   },
+   "digest_coincide": true,
+   "estrellas": null
+  }
+ }
+]

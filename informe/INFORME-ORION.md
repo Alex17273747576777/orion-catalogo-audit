@@ -1,6 +1,7 @@
 # Orión Store: el bot dice «aprobado» de apps que ya se retiraron
 
 **Medido el 2026-11-29, 17:51 AST (Santo Domingo, UTC−4) · 21:51 UTC.**
+**Ampliado el 2026-11-29, 19:32 AST (23:32 UTC)** con la compuerta de frescura y la reconciliación a 17 apps.
 Todo lo que sigue salió de una herramienta que está en este workspace y se puede volver a correr. Las cifras van con su fuente al lado; lo que no medí, va marcado como no medido.
 
 ---
@@ -14,7 +15,7 @@ Todo lo que sigue salió de una herramienta que está en este workspace y se pue
 > 10 por un autor concreto, y una a una por política de tienda (Komi Store: «app store, not
 > allowed per store policy»), por petición del propio desarrollador (TwinnDroid, issue #2299),
 > por blacklist (Palleria) o por no tener APK en ninguna release. Reenviarlas habría sido
-> exactamente lo contrario de ayudar. La propuesta quedó en **19 apps que nunca estuvieron**.
+> exactamente lo contrario de ayudar. La propuesta quedó en **17 apps que nunca estuvieron**.
 
 Lo que sí es cierto, y es peor de cara al público, es esto: `.github/workflows/app_submission.yml`
 cierra un envío con un comentario fijo, sin mirar qué pasó:
@@ -84,7 +85,10 @@ Construí un banco (`herramientas/04_banco_apk.py`) que lee el manifiesto AXML d
 | DEMASIADO GRANDE | 3 | 1 |
 | SIN REPOSITORIO | — | 2 |
 
-**El digest coincidió en el 100 % de las 65 app que propongo**, y las 65 tienen firma v2 o v3.
+**El digest coincidió en el 100 % de las 17 apps que propongo**, y las 17 tienen firma v2 o v3 y
+ninguna repite un `packageName` de las 1 747 fichas del catálogo. (El banco midió 118 APKs; los que
+quedaron fuera de la propuesta cayeron por las reglas P1–P5 o porque el mantenedor ya los había
+retirado, no porque fallaran la medición.)
 
 ### Tres cosas que el banco encontró y que afectan a la tienda
 
@@ -92,15 +96,20 @@ Construí un banco (`herramientas/04_banco_apk.py`) que lee el manifiesto AXML d
 2. **`FlClash` publica primero la variante `armv7`.** Su `.apk` más pequeño es `FlClash-0.9.5-android-armv7.apk`: **no se instala en un teléfono arm64**. Hay que elegir el adjunto mirando las ABI, no el tamaño.
 3. **`KernelSU-Next` no trae `armeabi-v7a`; `Lantern` publica solo `arm64`.** No es un defecto, pero la ficha tiene que decirlo: hoy ninguna ficha de Orión declara las arquitecturas.
 
-Y el propio banco se equivocó tres veces mientras lo escribía, siempre igual —dando por bueno lo que no había medido—: leía el largo de las cadenas como varint (devolvía «琀栀攀洀攀» donde dice «theme»), adivinaba el paquete por el prefijo de las clases (devolvía el paquete de una librería de Flutter) y elegía el `.apk` más pequeño. Las tres están fijadas en 9 pruebas que **muerden**: con el lector varint fallan 4, adivinando el paquete fallan 3, sin la regla de arm64 falla 1.
+Y el propio banco se equivocó tres veces mientras lo escribía, siempre igual —dando por bueno lo que no había medido—: leía el largo de las cadenas como varint (devolvía «琀栀攀洀攀» donde dice «theme»), adivinaba el paquete por el prefijo de las clases (devolvía el paquete de una librería de Flutter) y elegía el `.apk` más pequeño. Las tres están fijadas en pruebas que **muerden**: con el lector varint fallan 4, adivinando el paquete fallan 3, sin la regla de arm64 falla 1.
 
 ---
 
-## La propuesta: 19 apps que nunca estuvieron, en el formato que el bot acepta
+## La propuesta: 17 apps que nunca estuvieron, en el formato que el bot acepta
 
-`datos/propuesta-apps.json` — **19 objetos** con exactamente los campos que copia
+`datos/propuesta-apps.json` — **17 objetos** con exactamente los campos que copia
 `app_submission.yml` (los leí del workflow, no los supuse), descripción real del repositorio,
 licencia, paquete **medido en el APK** y `releaseKeyword: "apk"`.
+
+Por qué 17 y no 19: al escribir las reglas del mantenedor como filtros (`herramientas/09_politica.py`,
+P1–P5) salieron dos que no debían estar — **Droid-ify** y **Appteka** son tiendas de aplicaciones,
+y el mantenedor retiró la segunda con «app store, not allowed per store policy». Una tienda no se
+propone a otra tienda.
 
 | app | ★ | paquete medido | veredicto del banco |
 | :-- | --: | :-- | :-- |
@@ -110,39 +119,75 @@ licencia, paquete **medido en el APK** y `releaseKeyword: "apk"`.
 | Animeko | 22 191 | `me.him188.ani` | APTO |
 | Lantern | 16 978 | `org.getlantern.lantern` | APTO (solo arm64) |
 | Metrolist | 15 425 | `com.metrolist.music` | APTO |
-| Droid-ify | 7 832 | `com.looker.droidify` | APTO |
 | KernelSU-Next | 5 024 | `com.rifsxd.ksunext` | APTO (arm64, riscv64, x86_64) |
 | 轻小说文库 | 3 813 | `org.mewx.wenku8` | APTO |
 | Open Headunit | 3 568 | `com.andrerinas.headunitrevived` | APTO |
-| Appteka | 1 474 | `com.tomclaw.appsend` | APTO |
 | Signal | 29 720 | `org.thoughtcrime.securesms` | APTO |
 | LibChecker | 7 379 | `com.absinthe.libchecker` | APTO |
 | OuterTune | 5 471 | `com.dd3boh.outertune` | APTO |
 | Minis · Kazumi · nanoMuse · Convx · ByeByeDPI | — | medidos uno a uno | APTO (varias solo arm64) |
 
+Las 17 pasan las cinco reglas y ninguna repite un paquete del catálogo: lo comprobé cruzando los 17
+`packageName` contra las 1 747 fichas de `apps.json` — **0 duplicadas**.
+
 **Las 65 de la primera versión bajaron a 19** porque 46 de ellas eran apps que el mantenedor ya
 había retirado. La comprobación está en `datos/envios-historial.json`, con el commit de retirada
-y su mensaje para cada una.
+y su mensaje para cada una. **Y de 19 a 17** al aplicar las reglas de la casa como filtros.
 
-**Por qué 19 y no las 3 492 que pasan los criterios:** solo propongo lo que descargué y medí.
-Proponer 3 492 fichas sin haber abierto un solo APK sería exactamente lo que este informe critica.
-Las 3 492 están en `datos/ranking.json`, ordenadas y con la columna que dice si ya tienen ficha
-vigente en el archivo de la casa (207 la tienen): es el trabajo pendiente, no el entregado.
+### Las reglas del mantenedor, escritas como código
 
-## Estado de la lista actual (lo que sobra)
+`herramientas/09_politica.py` convierte en filtros lo que el mantenedor hizo a mano al retirar apps:
 
-De los 1 417 repositorios distintos que Orión sirve:
+| | regla | caen |
+| :-- | :-- | --: |
+| P1 | es una tienda de aplicaciones | 26 |
+| P2 | contenido adulto o en la lista negra | 24 |
+| P3 | relleno: ≤ 5 ★ **y** (≤ 2 releases **o** 0 issues) | 899 |
+| P4 | build publicado sin código | 1 |
+| P5 | ya retirada en algún momento | 17 |
 
-| | repos | fichas |
-| :-- | :-: | :-: |
-| repositorio desaparecido (404) | 5 | 8 |
-| archivado por su autor | 28 | 29 |
-| sin ninguna release | 23 | 23 |
-| sin empujón en 12 meses | 30 | 32 |
+Sobre las 3 492 candidatas del ranking, **2 542 pasan y 950 caen**.
 
-Y en el propio `apps.json`: **232 fichas sin `packageName`**, **222 sin ningún repositorio**, **193 sin repositorio verificable**, 11 paquetes repetidos, 4 fichas sin `version`.
+Dos hallazgos al escribir esto, los dos corregidos antes de publicarlo:
 
-Esto es poco comparado con lo que falta, y conviene decirlo con la misma claridad: la lista no está «obsoleta» porque tenga mucha basura, está obsoleta porque **entra poco y se pierde lo que entra**.
+- La primera versión de P3 era «descripción corta = relleno» y **tumbaba a Magisk (★64 k), Signal y
+  AntennaPod**. Una política que excluye a Magisk está mal escrita, no es que Magisk sea relleno.
+  Rehecha con doble señal (pocas estrellas **y** pocas releases o ningún issue): caen 899, y casi
+  todas son apps de 1–5 estrellas con un solo release.
+- **P3 no debe aplicarse a la cola de arreglos de fichas ya existentes**: si una app ya está en el
+  catálogo y tiene pocas estrellas, el problema no es que sea relleno, es que su ficha hay que
+  arreglarla. La política sirve para decidir qué **entra**, no para decidir qué **sale**.
+
+**Por qué 17 y no las 2 542 que pasan los criterios:** solo propongo lo que descargué y medí.
+Proponer 2 542 fichas sin haber abierto un solo APK sería exactamente lo que este informe critica.
+Las 2 542 están en `datos/ranking.json` filtrado por `datos/propuesta-politica.json`, ordenadas y
+con la columna que dice si ya tienen ficha vigente en el archivo de la casa (207 la tienen): es el
+trabajo pendiente, no el entregado.
+
+## Estado de la lista actual (lo que sobra y lo que ya no tiene fuente)
+
+Medido hoy con `infra/frescura_catalogo.py` sobre las **1 747 fichas** de `apps.json`, cruzadas
+contra la foto de 1 417 repositorios que trae `datos/orion-fuentes.json`:
+
+| estado de la fuente | fichas | de ellas Android |
+| :-- | --: | --: |
+| viva (empujón en 12 meses y release) | 1 339 | 1 281 |
+| sin repositorio declarado (PC/TV en su mayoría) | 310 | 115 |
+| sin ninguna release | 38 | 29 |
+| archivada por su autor | 28 | 26 |
+| sin empujón en 12 meses | 27 | 26 |
+| repositorio borrado (404) | **5** | 1 |
+
+**Fuente muerta = 71 fichas** (borrado + archivado + sin release): 56 Android y 15 de PC. Las cinco
+borradas son LockHunter, Launchy, Listary, Harbor (PC) y **GridLab** (la única Android).
+
+Y en el propio `apps.json`: **232 fichas sin `packageName`** — de las cuales **232 son de PC o TV y
+0 de Android** (una comprobación mía anterior las contaba como fallo; no lo eran), **57 sin
+repositorio ni web**, 11 paquetes declarados por dos fichas y **20 `packageName` con forma inválida**
+(`app:Birday package:com.minar…`, `` `org.woheller69.gptassist` ``, `app-release.apk`, …).
+
+Esto es poco comparado con lo que falta, y conviene decirlo con la misma claridad: la lista no está
+«obsoleta» porque tenga mucha basura, está obsoleta porque **entra poco y se pierde lo que entra**.
 
 ---
 
@@ -173,7 +218,10 @@ GH_TOKEN=… python3 herramientas/05_orion_fuentes.py  # ¿está viva la fuente 
 python3 herramientas/06_ranking.py                   # 3 492 únicos, puntuados y sin duplicados
 GH_TOKEN=… python3 herramientas/07_probar_apks.py    # descarga y mide cada APK propuesto
 python3 herramientas/08_propuesta.py                 # escribe el JSON en el formato del bot
-python3 -m unittest discover -s pruebas              # 9 pruebas del banco, y muerden
+python3 herramientas/09_politica.py --explicar       # las reglas del mantenedor como filtros (17)
+python3 infra/frescura_catalogo.py --catalogo /ruta/apps.json \
+        --fuentes datos/orion-fuentes.json --limite 71   # fuentes muertas, sin red
+python3 -m unittest discover -s pruebas              # 14 pruebas, y muerden
 ```
 
 Datos crudos en `datos/`: `appteka-open-source.json` (28 MB), `cruce.json`, `medidos.json`, `orion-fuentes.json`, `ranking.json`, `pruebas-apk.json`, `pruebas-perdidas.json`, `propuesta-apps.json`.
