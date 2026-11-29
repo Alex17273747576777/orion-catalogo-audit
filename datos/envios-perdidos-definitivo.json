@@ -1,0 +1,794 @@
+[
+ {
+  "issue": 3505,
+  "name": "Folio Pdf Converter",
+  "id": "folio-pdf-converter",
+  "package": "com.aistudio.foliopdf.qwrxmt",
+  "repo": "prashant546788/folio-pdf-converter-",
+  "cerrado": "2026-11-27",
+  "comentario": "completed"
+ },
+ {
+  "issue": 3362,
+  "name": "ÆNET",
+  "id": "net",
+  "package": "com.bat.v2.mainactivity",
+  "repo": "elmoshy/aenet",
+  "cerrado": "2026-11-25",
+  "comentario": "completed"
+ },
+ {
+  "issue": 3143,
+  "name": "Open Keychain",
+  "id": "open-keychain",
+  "package": "com.key.chain",
+  "repo": "open-keychain/open-keychain",
+  "cerrado": "2026-11-21",
+  "comentario": "completed"
+ },
+ {
+  "issue": 3075,
+  "name": "om",
+  "id": "om",
+  "package": "com.my.offlinemsg",
+  "repo": "mmmmmmbbcvb-eng/dial",
+  "cerrado": "2026-11-19",
+  "comentario": "completed"
+ },
+ {
+  "issue": 3073,
+  "name": "Folio Pdf Converter",
+  "id": "folio-pdf-converter",
+  "package": "com.aistudio.foliopdf.qwrxmt",
+  "repo": "prashant546788/folio-pdf-converter-",
+  "cerrado": "2026-11-19",
+  "comentario": "completed"
+ },
+ {
+  "issue": 3055,
+  "name": "Numo",
+  "id": "numo",
+  "package": "com.aistudio.numo.qireqb",
+  "repo": "keeystanley-ops/numo",
+  "cerrado": "2026-11-18",
+  "comentario": "completed"
+ },
+ {
+  "issue": 3040,
+  "name": "Rc Car In Class",
+  "id": "rc-car-in-class",
+  "package": "com.rccar.inclass",
+  "repo": "jaihari2006/rc-car-in-class-",
+  "cerrado": "2026-11-18",
+  "comentario": "completed"
+ },
+ {
+  "issue": 3000,
+  "name": "HushThreads",
+  "id": "hushthreads",
+  "package": "apk",
+  "repo": "sysadmindoc/hushthreads",
+  "cerrado": "2026-11-16",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2997,
+  "name": "PDF Chef",
+  "id": "pdf-chef",
+  "package": "com.dhananjaytech.pdfchef",
+  "repo": "dhananjaybhosale/pdfchef",
+  "cerrado": "2026-11-16",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2965,
+  "name": "Rc Car In Class",
+  "id": "rc-car-in-class",
+  "package": "com.rccar.inclass",
+  "repo": "jaihari2006/rc-car-in-class-",
+  "cerrado": "2026-11-15",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2946,
+  "name": "Kdeconnect Android",
+  "id": "kdeconnect-android",
+  "package": "org.kde.kdeconnect_tp",
+  "repo": "kde/kdeconnect-android",
+  "cerrado": "2026-11-15",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2926,
+  "name": "ReleaseFetch",
+  "id": "releasefetch",
+  "package": "com.tombytee.releasefetch",
+  "repo": "tombytee/releasefetch",
+  "cerrado": "2026-11-15",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2851,
+  "name": "Lampcord",
+  "id": "lampcord",
+  "package": "me.lampu.lampcord",
+  "repo": "l6t9/lampcord",
+  "cerrado": "2026-11-13",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2827,
+  "name": "NYXORA Browser",
+  "id": "nyxora-browser",
+  "package": "com.aistudio.nyxorabrowser.vqxkpl",
+  "repo": "sudhamoy-x/n-browser-",
+  "cerrado": "2026-11-12",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2823,
+  "name": "SuntimesWidget",
+  "id": "suntimeswidget",
+  "package": "com.forrestguice.suntimeswidget",
+  "repo": "forrestguice/suntimeswidget",
+  "cerrado": "2026-11-12",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2787,
+  "name": "Ehsaan Flow",
+  "id": "ehsaan-flow",
+  "package": "ehsaanflow.apk",
+  "repo": "ehsaanullah0/ehsaanflow",
+  "cerrado": "2026-11-12",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2784,
+  "name": "Ehsaan Compress",
+  "id": "ehsaan-compress",
+  "package": "ehsaancompress.apk",
+  "repo": "ehsaanullah0/ehsaancompress",
+  "cerrado": "2026-11-12",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2749,
+  "name": "EHSAAN QR",
+  "id": "ehsaan-qr",
+  "package": "com.ehsaanqr.app",
+  "repo": "ehsaanullah0/ehsaanqr",
+  "cerrado": "2026-11-11",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2735,
+  "name": "Photos Android",
+  "id": "photos-android",
+  "package": "com.nihao.photos",
+  "repo": "technicalnihilist-lgtm/photos-android",
+  "cerrado": "2026-11-10",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2722,
+  "name": "Age Scanner",
+  "id": "age-scanner",
+  "package": "com.technicalnihilist.agescanner",
+  "repo": "technicalnihilist-lgtm/age-scanner",
+  "cerrado": "2026-11-09",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2721,
+  "name": "Chinese Password Generator",
+  "id": "chinese-password-generator",
+  "package": "com.fuyun.password",
+  "repo": "technicalnihilist-lgtm/chinese-password-generator",
+  "cerrado": "2026-11-09",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2715,
+  "name": "Image Guesser",
+  "id": "image-guesser",
+  "package": "com.imageguesser.app",
+  "repo": "technicalnihilist-lgtm/image-guesser",
+  "cerrado": "2026-11-09",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2672,
+  "name": "Ribbit Revived",
+  "id": "ribbit-revived",
+  "package": "com.riyadm.ribbit.revived",
+  "repo": "riyadmondol2006/ribbit-revived",
+  "cerrado": "2026-11-09",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2660,
+  "name": "Yuki",
+  "id": "yuki",
+  "package": "app.yuki",
+  "repo": "carlelieser/yuki",
+  "cerrado": "2026-11-08",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2653,
+  "name": "Ultimate Guard",
+  "id": "ultimate-guard",
+  "package": "com.ultimateguard",
+  "repo": "technicalnihilist-lgtm/ultimate-guard",
+  "cerrado": "2026-11-07",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2651,
+  "name": "Voxel Racing",
+  "id": "voxel-racing",
+  "package": "com.voxelracing.game",
+  "repo": "technicalnihilist-lgtm/voxel-racing",
+  "cerrado": "2026-11-07",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2640,
+  "name": "World Product Word Hunt",
+  "id": "world-product-word-hunt",
+  "package": "com.worldproduct.wordhunt",
+  "repo": "technicalnihilist-lgtm/world-product-word-hunt",
+  "cerrado": "2026-11-07",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2546,
+  "name": "Hashiry Gallery",
+  "id": "hashiry-gallery",
+  "package": "com.hashiry.gallery",
+  "repo": "hashierholmes/hashiry-gallery",
+  "cerrado": "2026-11-03",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2541,
+  "name": "Lumen Files",
+  "id": "lumen-files",
+  "package": "com.lumen.files",
+  "repo": "technicalnihilist-lgtm/lumen-files",
+  "cerrado": "2026-11-03",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2536,
+  "name": "Wiki Wallpaper 4d",
+  "id": "wiki-wallpaper-4d",
+  "package": "net.wikiwallpapers.app",
+  "repo": "technicalnihilist-lgtm/wiki-wallpaper-4d",
+  "cerrado": "2026-11-03",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2531,
+  "name": "Wikipedia 2.0",
+  "id": "wikipedia-2-0",
+  "package": "com.wikipedia20.app",
+  "repo": "technicalnihilist-lgtm/wikipedia-2.0",
+  "cerrado": "2026-11-03",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2527,
+  "name": "Pehchan Ai",
+  "id": "pehchan-ai",
+  "package": "com.rajok.pehchanai",
+  "repo": "technicalnihilist-lgtm/pehchan-ai",
+  "cerrado": "2026-11-03",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2515,
+  "name": "IOS Music",
+  "id": "ios-music",
+  "package": "com.glassplayer.app",
+  "repo": "technicalnihilist-lgtm/ios-music",
+  "cerrado": "2026-11-01",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2505,
+  "name": "Nova City",
+  "id": "nova-city",
+  "package": "com.novacity.game",
+  "repo": "technicalnihilist-lgtm/nova-city",
+  "cerrado": "2026-11-01",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2491,
+  "name": "Liquid Weather",
+  "id": "liquid-weather",
+  "package": "com.liquidweather.app",
+  "repo": "technicalnihilist-lgtm/liquid-weather",
+  "cerrado": "2026-11-01",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2490,
+  "name": "Smali Helper Plus",
+  "id": "smali-helper-plus",
+  "package": "com.riyadm.smalihelperplus",
+  "repo": "riyadmondol2006/smali-helper-plus",
+  "cerrado": "2026-11-01",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2489,
+  "name": "Glass Browser Ios",
+  "id": "glass-browser-ios",
+  "package": "com.glass.browser",
+  "repo": "technicalnihilist-lgtm/glass-browser-ios",
+  "cerrado": "2026-11-01",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2478,
+  "name": "MISSPipe",
+  "id": "misspipe",
+  "package": "com.missxxx.misspipe",
+  "repo": "",
+  "cerrado": "2026-11-28",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2473,
+  "name": "TagShot",
+  "id": "tagshot",
+  "package": "com.tagshot.app",
+  "repo": "killindodo/tagshot",
+  "cerrado": "2026-11-01",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2457,
+  "name": "Youtube Ultra",
+  "id": "youtube-ultra",
+  "package": "youtube ultra ",
+  "repo": "chinmays-tanx09/youtube-ultra",
+  "cerrado": "2026-10-31",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2454,
+  "name": "Video Player",
+  "id": "video-player",
+  "package": "com.glassplayer.app",
+  "repo": "technicalnihilist-lgtm/video-player",
+  "cerrado": "2026-10-31",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2428,
+  "name": "Digipaws",
+  "id": "digipaws",
+  "package": "nethical.digipaws",
+  "repo": "wayyyaw/digipaws",
+  "cerrado": "2026-10-30",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2414,
+  "name": "Taskfern",
+  "id": "taskfern",
+  "package": "com.riyadmondol2006.taskfern",
+  "repo": "riyadmondol2006/taskfern",
+  "cerrado": "2026-10-29",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2390,
+  "name": "Verify Device Info",
+  "id": "verify-device-info",
+  "package": "com.verifydeviceinfo",
+  "repo": "technicalnihilist-lgtm/verify-device-info",
+  "cerrado": "2026-10-29",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2376,
+  "name": "Liquid Reminders",
+  "id": "liquid-reminders",
+  "package": "com.liquid.reminders",
+  "repo": "technicalnihilist-lgtm/liquid-reminders",
+  "cerrado": "2026-11-01",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2374,
+  "name": "Duo Learning",
+  "id": "duo-learning",
+  "package": "com.duolearning.app",
+  "repo": "technicalnihilist-lgtm/duo-learning",
+  "cerrado": "2026-10-28",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2371,
+  "name": "Glass Browser",
+  "id": "glass-browser",
+  "package": "com.nexabrowser.app",
+  "repo": "technicalnihilist-lgtm/glass-browser",
+  "cerrado": "2026-11-01",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2363,
+  "name": "Squeeze Compressor",
+  "id": "squeeze-compressor",
+  "package": "com.squeeze.compressor",
+  "repo": "technicalnihilist-lgtm/squeeze-compressor",
+  "cerrado": "2026-10-28",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2348,
+  "name": "Ios Phone Dialer",
+  "id": "ios-phone-dialer",
+  "package": "com.phone.dialer",
+  "repo": "technicalnihilist-lgtm/ios-phone-dialer",
+  "cerrado": "2026-10-28",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2343,
+  "name": "Liquid Clock",
+  "id": "liquid-clock",
+  "package": "com.liquidclock.app",
+  "repo": "technicalnihilist-lgtm/liquid-clock",
+  "cerrado": "2026-10-28",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2341,
+  "name": "LiquidTube",
+  "id": "liquidtube",
+  "package": "com.liquidtube.app",
+  "repo": "technicalnihilist-lgtm/liquidtube",
+  "cerrado": "2026-10-27",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2333,
+  "name": "Ios Gallery",
+  "id": "ios-gallery",
+  "package": "com.hubclub.iosgallery",
+  "repo": "technicalnihilist-lgtm/ios-gallery",
+  "cerrado": "2026-10-27",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2316,
+  "name": "Portal Digital ",
+  "id": "portal-digital",
+  "package": "com.portal.ao",
+  "repo": "sibemcesar/portaldigital",
+  "cerrado": "2026-10-28",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2290,
+  "name": "Orubus App",
+  "id": "orubus-app",
+  "package": "app.orubus.ai",
+  "repo": "orubus-dev/orubus-app",
+  "cerrado": "2026-10-26",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2261,
+  "name": "Diller",
+  "id": "diller",
+  "package": "com.diller.app",
+  "repo": "technicalnihilist-lgtm/diller",
+  "cerrado": "2026-10-25",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2259,
+  "name": "Zaman Mall",
+  "id": "zaman-mall",
+  "package": "zaman.mall.apk",
+  "repo": "itx-adilzaman/zaman-mall",
+  "cerrado": "2026-10-25",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2216,
+  "name": "Vinyl Player",
+  "id": "vinyl-player",
+  "package": "com.hubclue.vinylplayer",
+  "repo": "technicalnihilist-lgtm/vinyl-player",
+  "cerrado": "2026-10-24",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2187,
+  "name": "AntennaPod",
+  "id": "antennapod",
+  "package": "de.danoeh.antennapod",
+  "repo": "antennapod/antennapod",
+  "cerrado": "2026-10-24",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2179,
+  "name": "Taqwa",
+  "id": "taqwa",
+  "package": "world.taqwa.app",
+  "repo": "mohamedabulgasem/taqwa",
+  "cerrado": "2026-10-24",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2176,
+  "name": "Mindustry",
+  "id": "mindustry",
+  "package": "io.anuke.mindustry",
+  "repo": "anuken/mindustry",
+  "cerrado": "2026-10-24",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2172,
+  "name": "Komi Store",
+  "id": "komi-store",
+  "package": "zed.rainxch.githubstore",
+  "repo": "komi-store/komi-store",
+  "cerrado": "2026-10-23",
+  "comentario": "not_planned"
+ },
+ {
+  "issue": 2161,
+  "name": "USpot",
+  "id": "uspot",
+  "package": "com.music.spotui.modified",
+  "repo": "rare621/uspot",
+  "cerrado": "2026-10-23",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2142,
+  "name": "Music Flow",
+  "id": "music-flow",
+  "package": "com.mflow.music",
+  "repo": "hance-pdv/music-flow",
+  "cerrado": "2026-10-23",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2137,
+  "name": "Sshborg",
+  "id": "sshborg",
+  "package": "com.sshborg",
+  "repo": "payne1982/sshborg",
+  "cerrado": "2026-10-23",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2115,
+  "name": "TwinnDroid",
+  "id": "twinndroid",
+  "package": "com.twinndroid",
+  "repo": "starlightjulie/twinndroid",
+  "cerrado": "2026-10-21",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2108,
+  "name": "Ai Pro",
+  "id": "ai-pro",
+  "package": "ai pro",
+  "repo": "chinmayshastry05-cpu/ai-pro",
+  "cerrado": "2026-10-21",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2106,
+  "name": "Pulse",
+  "id": "pulse",
+  "package": "com.dev.pulse",
+  "repo": "muthumanikandanb2005-ux/pulse",
+  "cerrado": "2026-10-21",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2105,
+  "name": "FrostKeys",
+  "id": "frostkeys",
+  "package": "com.orion.frostkeys",
+  "repo": "ashwinsoni-01/frostkeys",
+  "cerrado": "2026-10-21",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2062,
+  "name": "LibreWolfAndroid",
+  "id": "librewolfandroid",
+  "package": "com.palash.librewolfandroid",
+  "repo": "palashsuryavanshi/librewolfandroid",
+  "cerrado": "2026-10-19",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2060,
+  "name": "PPTSnap (Presentation Viewer)",
+  "id": "pptsnap-presentation-viewer",
+  "package": "hashierholmes.pptsnap.app",
+  "repo": "hashierholmes/pptsnap",
+  "cerrado": "2026-10-19",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2042,
+  "name": "NutriFit",
+  "id": "nutrifit",
+  "package": "com.nutribharat.ahaarfit",
+  "repo": "muthumanikandanb2005-ux/nutrifit",
+  "cerrado": "2026-10-18",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2041,
+  "name": "Auratune",
+  "id": "auratune",
+  "package": "https://auratune-vqd1.onrender.com/",
+  "repo": "tanveerahmed9413/auratune",
+  "cerrado": "2026-10-18",
+  "comentario": "completed"
+ },
+ {
+  "issue": 2028,
+  "name": "MiXplorer (Beta)",
+  "id": "com.mixplorer.beta",
+  "package": "",
+  "repo": "",
+  "cerrado": "2026-10-25",
+  "comentario": "not_planned"
+ },
+ {
+  "issue": 1970,
+  "name": "Palleria",
+  "id": "palleria",
+  "package": "com.yunfie.illustia",
+  "repo": "yunfie-twitter/palleria",
+  "cerrado": "2026-10-15",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1882,
+  "name": "HeyOD",
+  "id": "heyod",
+  "package": "com.nissshh.heyod",
+  "repo": "nissshhdev/heyod",
+  "cerrado": "2026-10-14",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1877,
+  "name": "Plezy",
+  "id": "plezy",
+  "package": "com.edde746.plezy",
+  "repo": "edde746/plezy",
+  "cerrado": "2026-10-12",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1873,
+  "name": "CamPaper",
+  "id": "campaper",
+  "package": "com.nissshh.campaper",
+  "repo": "nissshhdev/campaper",
+  "cerrado": "2026-10-12",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1760,
+  "name": "CamPaper",
+  "id": "campaper",
+  "package": "com.nissshh.campaper",
+  "repo": "nissshhdev/campaper",
+  "cerrado": "2026-10-15",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1758,
+  "name": "HeyOD",
+  "id": "heyod",
+  "package": "com.nissshh.heyod",
+  "repo": "nissshhdev/heyod",
+  "cerrado": "2026-10-02",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1728,
+  "name": "StreamDekMobile",
+  "id": "streamdekmobile",
+  "package": "net.streamdek.mobile",
+  "repo": "streamdek/streamdekmobile",
+  "cerrado": "2026-09-29",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1687,
+  "name": "Sikari",
+  "id": "sikari",
+  "package": "com.killindodo.sikari",
+  "repo": "killindodo/sikari",
+  "cerrado": "2026-09-25",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1671,
+  "name": "Linux Continuity",
+  "id": "linux-continuity",
+  "package": "com.killindodo.linuxcontinuity",
+  "repo": "killindodo/linux-continuity",
+  "cerrado": "2026-09-21",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1656,
+  "name": "Pinion",
+  "id": "pinion",
+  "package": "com.killindodo.printserver",
+  "repo": "killindodo/pinion",
+  "cerrado": "2026-09-21",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1593,
+  "name": "SWAR Music",
+  "id": "swar-music",
+  "package": "com.skt.swaemusic",
+  "repo": "sumitkumartiwari19-sudo/swar-music",
+  "cerrado": "2026-09-30",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1580,
+  "name": "ScreenSeek",
+  "id": "screenseek",
+  "package": "hh.screenseek.app",
+  "repo": "hashierholmes/screenseek",
+  "cerrado": "2026-09-08",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1557,
+  "name": "PlayTorrioV3",
+  "id": "playtorriov3",
+  "package": "com.example.playtorrio",
+  "repo": "ayman708-ux/playtorriov3",
+  "cerrado": "2026-09-02",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1555,
+  "name": "SKT Flow",
+  "id": "skt-flow",
+  "package": "com.aistudio.sktflow.music",
+  "repo": "sumitkumartiwari19-sudo/skt-flow",
+  "cerrado": "2026-09-29",
+  "comentario": "completed"
+ },
+ {
+  "issue": 1554,
+  "name": "Goodtime",
+  "id": "goodtime",
+  "package": "com.apps.adrcotfas.goodtime",
+  "repo": "adrcotfas/goodtime",
+  "cerrado": "2026-08-31",
+  "comentario": "completed"
+ }
+]

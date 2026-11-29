@@ -1,0 +1,940 @@
+[
+ {
+  "label": "Animeko",
+  "repo": "open-ani/animeko",
+  "package_esperado": "me.him188.ani",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v6.4.1",
+  "publicada": "2026-11-18",
+  "adjunto": "ani-6.4.1-universal.apk",
+  "descargas_adjunto": 3323,
+  "bytes": 67614277,
+  "sha256": "39e03a0b128d55d0ea7f111e99ba6ff77c2863b446425d864ec3e60413e5d14f",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "me.him188.ani",
+  "version_apk": "6.4.1",
+  "permisos_peligrosos": [
+   "android.permission.CAMERA",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 89.93
+ },
+ {
+  "label": "Magisk",
+  "repo": "topjohnwu/magisk",
+  "package_esperado": "com.topjohnwu.magisk",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v31.1",
+  "publicada": "2026-10-25",
+  "adjunto": "Magisk-v31.1.apk",
+  "descargas_adjunto": 850655,
+  "bytes": 10679283,
+  "sha256": "89cefac0a318afa39fb3880c45c87b036c05bc1ebf02a7a715b7f8d7c26ac6e7",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.topjohnwu.magisk",
+  "version_apk": "31.1",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 95.18
+ },
+ {
+  "label": "Koodo Reader",
+  "repo": "koodo-reader/koodo-reader",
+  "package_esperado": "com.koodoreader.expo",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v2.4.9",
+  "publicada": "2026-11-28",
+  "adjunto": "Koodo-Reader-2.4.9-universal.apk",
+  "descargas_adjunto": 90,
+  "bytes": 98921520,
+  "sha256": "49d78d8965211d7e522f3bb7ea676bfa34aab4f9fcdb3d33ff8c97eb07a4de15",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.koodoreader.expo",
+  "version_apk": "2.4.9",
+  "permisos_peligrosos": [
+   "android.permission.MANAGE_EXTERNAL_STORAGE",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 91.12
+ },
+ {
+  "label": "Gopeed",
+  "repo": "gopeedlab/gopeed",
+  "package_esperado": "com.gopeed.gopeed",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v2.0.0",
+  "publicada": "2026-11-25",
+  "adjunto": "Gopeed-v2.0.0-android.apk",
+  "descargas_adjunto": 687,
+  "bytes": 106212878,
+  "sha256": "8004870f301c0684f38dbb6f62fdb749670ba1eeb720b90cef78713b180ea1ab",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.gopeed.gopeed",
+  "version_apk": "2.0.0",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 90.07
+ },
+ {
+  "label": "Metrolist",
+  "repo": "metrolistgroup/metrolist",
+  "package_esperado": "com.metrolist.music",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v14.0.1",
+  "publicada": "2026-11-19",
+  "adjunto": "Metrolist-izzy.apk",
+  "descargas_adjunto": 14245,
+  "bytes": 13461114,
+  "sha256": "b19178163a6f76166b1f7779b8d84533285591aaed170ddc20dee2d2ffe07599",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.metrolist.music",
+  "version_apk": "14.0.1",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.RECORD_AUDIO",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 88.22
+ },
+ {
+  "label": "Komi Store",
+  "repo": "openhub-store/github-store",
+  "package_esperado": "zed.rainxch.githubstore",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.9.4",
+  "publicada": "2026-10-24",
+  "adjunto": "Komi-Store-1.9.4.apk",
+  "descargas_adjunto": 120458,
+  "bytes": 44754752,
+  "sha256": "98d859045d149f0d589942a32dcd465c6b1b9cc71347f050ef5c6e6decef3ac0",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "zed.rainxch.githubstore",
+  "version_apk": "1.9.4",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 87.73
+ },
+ {
+  "label": "轻小说文库",
+  "repo": "mewx/light-novel-library_wenku8_android",
+  "package_esperado": "org.mewx.wenku8",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v2.1.0",
+  "publicada": "2026-11-27",
+  "adjunto": "app-default-release.v2.1.0.109.apk",
+  "descargas_adjunto": 3347,
+  "bytes": 12364315,
+  "sha256": "229d9aed68b308418acc672799f77f5fdda706723b46888701601e818e128a05",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "org.mewx.wenku8",
+  "version_apk": "2.1.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 87.51
+ },
+ {
+  "label": "Accessibility Operit Support",
+  "repo": "aaswordman/operit",
+  "package_esperado": "com.ai.assistance.operit.provider",
+  "veredicto": "DEMASIADO GRANDE",
+  "detalle": "385.5 MB > tope de 120 MB",
+  "release": "v1.12.2",
+  "publicada": "2026-09-18",
+  "adjunto": "app-release.apk",
+  "descargas_adjunto": 791666,
+  "puntos": 87.15
+ },
+ {
+  "label": "Lantern",
+  "repo": "getlantern/lantern",
+  "package_esperado": "org.getlantern.lantern",
+  "veredicto": "APTO (solo arm64-v8a)",
+  "detalle": "",
+  "release": "v11.0.0",
+  "publicada": "2026-11-23",
+  "adjunto": "lantern-installer.apk",
+  "descargas_adjunto": 4449,
+  "bytes": 55189095,
+  "sha256": "8c9df61466acf11e082aff0750fa1fcbbf17c56cd72caa99e66f49d85d5b08a7",
+  "abis": [
+   "arm64-v8a"
+  ],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "org.getlantern.lantern",
+  "version_apk": "11.0.0",
+  "permisos_peligrosos": [
+   "android.permission.CAMERA",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "problemas": [
+   "le faltan arquitecturas: {'armeabi-v7a'}"
+  ],
+  "digest_coincide": true,
+  "puntos": 87.07
+ },
+ {
+  "label": "Open Headunit",
+  "repo": "andreknieriem/open-headunit",
+  "package_esperado": "com.andrerinas.headunitrevived",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v.4.10-beta2",
+  "publicada": "2026-11-25",
+  "adjunto": "com.andrerinas.headunitrevived_4.1.0-beta2.apk",
+  "descargas_adjunto": 3693,
+  "bytes": 21485808,
+  "sha256": "b8cd84323023cdfd523be4a5a80520e091f9d8a744d3c505ec9ddeb72c329498",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.andrerinas.headunitrevived",
+  "version_apk": "4.1.0-beta2",
+  "permisos_peligrosos": [
+   "android.permission.ACCESS_FINE_LOCATION",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.RECORD_AUDIO",
+   "android.permission.SYSTEM_ALERT_WINDOW",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 87.06
+ },
+ {
+  "label": "Appteka",
+  "repo": "solkin/appteka-android",
+  "package_esperado": "com.tomclaw.appsend",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v23.0",
+  "publicada": "2026-08-13",
+  "adjunto": "appteka-23.0-1174.apk",
+  "descargas_adjunto": 22957,
+  "bytes": 4069008,
+  "sha256": "35bceb28943880ad155b157f8c95686c3e6d0c01e9e621d14350c5bee1e0c651",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.tomclaw.appsend",
+  "version_apk": "23.0",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 86.92
+ },
+ {
+  "label": "KernelSU-Next",
+  "repo": "kernelsu-next/kernelsu-next",
+  "package_esperado": "com.rifsxd.ksunext",
+  "veredicto": "APTO (solo arm64-v8a,riscv64,x86_64)",
+  "detalle": "",
+  "release": "v3.4.2",
+  "publicada": "2026-10-13",
+  "adjunto": "KernelSU_Next_v3.4.2_33355-release.apk",
+  "descargas_adjunto": 171766,
+  "bytes": 16682167,
+  "sha256": "774a5511f7034a4930e881114e202319cbdc34c5aaaa5c7c6b6d2902364e4c58",
+  "abis": [
+   "arm64-v8a",
+   "riscv64",
+   "x86_64"
+  ],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.rifsxd.ksunext",
+  "version_apk": "v3.4.2",
+  "permisos_peligrosos": [],
+  "problemas": [
+   "le faltan arquitecturas: {'armeabi-v7a'}"
+  ],
+  "digest_coincide": true,
+  "puntos": 86.33
+ },
+ {
+  "label": "FlClash",
+  "repo": "chen08209/flclash",
+  "package_esperado": "com.follow.clash",
+  "veredicto": "NO INSTALA EN ARM64",
+  "detalle": "",
+  "release": "v0.9.5",
+  "publicada": "2026-11-26",
+  "adjunto": "FlClash-0.9.5-android-amd64.apk",
+  "descargas_adjunto": 24598,
+  "bytes": 63682033,
+  "sha256": "fae678434875ef83d93ca4fd73b7ed165933f627ee36f498fb122c5baa9e2a3d",
+  "abis": [
+   "x86_64"
+  ],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.follow.clash",
+  "version_apk": "0.9.5",
+  "permisos_peligrosos": [
+   "android.permission.ACCESS_BACKGROUND_LOCATION",
+   "android.permission.ACCESS_FINE_LOCATION",
+   "android.permission.CAMERA",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "problemas": [
+   "le faltan arquitecturas: {'arm64-v8a', 'armeabi-v7a'}"
+  ],
+  "digest_coincide": true,
+  "puntos": 86.01
+ },
+ {
+  "label": "Droid-ify",
+  "repo": "droid-ify/client",
+  "package_esperado": "com.looker.droidify",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v0.7.8",
+  "publicada": "2026-09-12",
+  "adjunto": "app-release.apk",
+  "descargas_adjunto": 103403,
+  "bytes": 5997579,
+  "sha256": "3e7934ff9b811c2f77794793381241095a02bac2d163bf922cb5a5a0ed25ca82",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.looker.droidify",
+  "version_apk": "0.7.8",
+  "permisos_peligrosos": [
+   "android.permission.CAMERA",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 85.93
+ },
+ {
+  "label": "JHenTai",
+  "repo": "jiangtian616/jhentai",
+  "package_esperado": "top.jtmonster.jhentai",
+  "veredicto": "NO INSTALA EN ARM64",
+  "detalle": "",
+  "release": "v8.0.18",
+  "publicada": "2026-10-23",
+  "adjunto": "JHenTai-8.0.18+341-x64.apk",
+  "descargas_adjunto": 2989,
+  "bytes": 31947889,
+  "sha256": "be32f41f6aeb8b657cb097b4990bea7f84c1590f542d20a59c3048e7761d09dd",
+  "abis": [
+   "x86_64"
+  ],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "top.jtmonster.jhentai",
+  "version_apk": "8.0.18",
+  "permisos_peligrosos": [
+   "android.permission.MANAGE_EXTERNAL_STORAGE",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [
+   "le faltan arquitecturas: {'arm64-v8a', 'armeabi-v7a'}"
+  ],
+  "digest_coincide": true,
+  "puntos": 85.71
+ },
+ {
+  "label": "MNN Chat",
+  "repo": "alibaba/mnn",
+  "package_esperado": "com.alibaba.mnnllm.android",
+  "veredicto": "SIN APK",
+  "detalle": "la release 3.6.2 no trae ningún .apk",
+  "puntos": 85.49
+ },
+ {
+  "label": "Minis",
+  "repo": "openminis/openminis",
+  "package_esperado": "com.openminis.app",
+  "veredicto": "APTO (solo arm64-v8a)",
+  "detalle": "",
+  "release": "1.15",
+  "publicada": "2026-10-25",
+  "adjunto": "MinisApp-1.15-build37-arm64-v8a.apk",
+  "descargas_adjunto": 8153,
+  "bytes": 44826368,
+  "sha256": "bff37aefd97c826b88c5b4bca0531baa4ee1e93748b85334295d43d9f0cb171d",
+  "abis": [
+   "arm64-v8a"
+  ],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.openminis.app",
+  "version_apk": "1.15",
+  "permisos_peligrosos": [
+   "android.permission.ACCESS_FINE_LOCATION",
+   "android.permission.BIND_ACCESSIBILITY_SERVICE",
+   "android.permission.CAMERA",
+   "android.permission.MANAGE_EXTERNAL_STORAGE",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_CONTACTS",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.RECORD_AUDIO",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.SYSTEM_ALERT_WINDOW",
+   "android.permission.WRITE_CONTACTS",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [
+   "le faltan arquitecturas: {'armeabi-v7a'}"
+  ],
+  "digest_coincide": true,
+  "puntos": 85.29
+ },
+ {
+  "label": "DashBeam",
+  "repo": "tonyantony300/dashbeam",
+  "package_esperado": "com.dashbeam.android",
+  "veredicto": "DEMASIADO GRANDE",
+  "detalle": "178.1 MB > tope de 120 MB",
+  "release": "v0.7.2",
+  "publicada": "2026-10-14",
+  "adjunto": "DashBeam-v0.7.2-universal.apk",
+  "descargas_adjunto": 1496,
+  "puntos": 85.24
+ },
+ {
+  "label": "Kazumi",
+  "repo": "predidit/kazumi",
+  "package_esperado": "com.predidit.kazumi",
+  "veredicto": "APTO (solo arm64-v8a)",
+  "detalle": "",
+  "release": "2.4.7",
+  "publicada": "2026-11-26",
+  "adjunto": "Kazumi_android_2.4.7.apk",
+  "descargas_adjunto": 44111,
+  "bytes": 32559182,
+  "sha256": "2016c78a63b5a19a43f2e2d46fe8b212fdecae297ea0a6d6153dfb4c723b82c8",
+  "abis": [
+   "arm64-v8a"
+  ],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.predidit.kazumi",
+  "version_apk": "2.4.7",
+  "permisos_peligrosos": [
+   "android.permission.MANAGE_EXTERNAL_STORAGE",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [
+   "le faltan arquitecturas: {'armeabi-v7a'}"
+  ],
+  "digest_coincide": true,
+  "puntos": 85.09
+ },
+ {
+  "label": "AntennaPod",
+  "repo": "antennapod/antennapod",
+  "package_esperado": "de.danoeh.antennapod",
+  "veredicto": "SIN APK",
+  "detalle": "la release 3.13.0 no trae ningún .apk",
+  "puntos": 84.92
+ },
+ {
+  "label": "Signal",
+  "repo": "signalapp/signal-android",
+  "package_esperado": "org.thoughtcrime.securesms",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v8.37.3",
+  "publicada": "2026-11-24",
+  "adjunto": "Signal-Android-github-prod-universal-release-8.37.3.apk",
+  "descargas_adjunto": 21449,
+  "bytes": 116400893,
+  "sha256": "0ac3e42d7b6c74acf3275924556d6350515ac0707fdbcea2cfc2b8c95cfb3c96",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "org.thoughtcrime.securesms",
+  "version_apk": "8.37.3",
+  "permisos_peligrosos": [
+   "android.permission.ACCESS_FINE_LOCATION",
+   "android.permission.CALL_PHONE",
+   "android.permission.CAMERA",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_CONTACTS",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.RECORD_AUDIO",
+   "android.permission.WRITE_CONTACTS",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 84.92
+ },
+ {
+  "label": "PixEz",
+  "repo": "notsfsssf/pixez-flutter",
+  "package_esperado": "com.perol.play.pixez",
+  "veredicto": "PAQUETE NO COINCIDE",
+  "detalle": "",
+  "release": "0.9.114",
+  "publicada": "2026-11-08",
+  "adjunto": "app-release.apk",
+  "descargas_adjunto": 4003,
+  "bytes": 49631208,
+  "sha256": "d9e4dd2b5128c4d1a04886ac4323f48bae4552e31419ca2ea4fc9459b4965e27",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.perol.pixez",
+  "version_apk": "0.9.114 Simulacrum",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 84.89
+ },
+ {
+  "label": "nanoMuse",
+  "repo": "nano-muse/nanomuse",
+  "package_esperado": "io.github.nanomuse.app",
+  "veredicto": "APTO (solo arm64-v8a)",
+  "detalle": "",
+  "release": "v1.0.10",
+  "publicada": "2026-11-25",
+  "adjunto": "nanoMuse-1.0.10-arm64.apk",
+  "descargas_adjunto": 358,
+  "bytes": 40546141,
+  "sha256": "95408119ba2e8b53267c402f35149741ff31bf868ec439a38a1fb616bc6a59f8",
+  "abis": [
+   "arm64-v8a"
+  ],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "io.github.nanomuse.app",
+  "version_apk": "1.0.10",
+  "permisos_peligrosos": [
+   "android.permission.ACCESS_FINE_LOCATION",
+   "android.permission.BIND_ACCESSIBILITY_SERVICE",
+   "android.permission.CAMERA",
+   "android.permission.MANAGE_EXTERNAL_STORAGE",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_CONTACTS",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.RECORD_AUDIO",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.SYSTEM_ALERT_WINDOW",
+   "android.permission.WRITE_CONTACTS",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [
+   "le faltan arquitecturas: {'armeabi-v7a'}"
+  ],
+  "digest_coincide": true,
+  "puntos": 84.67
+ },
+ {
+  "label": "Jitsi Meet",
+  "repo": "jitsi/jitsi-meet",
+  "package_esperado": "org.jitsi.meet",
+  "veredicto": "SIN APK",
+  "detalle": "la release stable/jitsi-meet_11509 no trae ningún .apk",
+  "puntos": 84.14
+ },
+ {
+  "label": "LibChecker",
+  "repo": "libchecker/libchecker",
+  "package_esperado": "com.absinthe.libchecker",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "2.5.5.1",
+  "publicada": "2026-11-08",
+  "adjunto": "LibChecker-2.5.5.1.2a0850a-2955-foss-release.apk",
+  "descargas_adjunto": 6061,
+  "bytes": 4302969,
+  "sha256": "a553dbda2195246fc2a606270df62b19a934ab03e309497c5d6c4a65050d9f28",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.absinthe.libchecker",
+  "version_apk": "2.5.5.1.2a0850a",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 84.1
+ },
+ {
+  "label": "AmneziaVPN",
+  "repo": "amnezia-vpn/amnezia-client",
+  "package_esperado": "org.amnezia.vpn",
+  "veredicto": "NO INSTALA EN ARM64",
+  "detalle": "",
+  "release": "5.1.1.10",
+  "publicada": "2026-11-19",
+  "adjunto": "AmneziaVPN_5.1.1.10_android9-10_x86.apk",
+  "descargas_adjunto": 1494,
+  "bytes": 84146764,
+  "sha256": "3bdb4f960d49a1178bb22bc91faecd193df9d77e09b5f50cfc5b86f66eeb2885",
+  "abis": [
+   "x86"
+  ],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": false,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "org.amnezia.vpn",
+  "version_apk": "5.1.1.10",
+  "permisos_peligrosos": [
+   "android.permission.CAMERA",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.READ_EXTERNAL_STORAGE"
+  ],
+  "problemas": [
+   "le faltan arquitecturas: {'arm64-v8a', 'armeabi-v7a'}"
+  ],
+  "digest_coincide": true,
+  "puntos": 83.9
+ },
+ {
+  "label": "OuterTune",
+  "repo": "outertune/outertune",
+  "package_esperado": "com.dd3boh.outertune",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v0.10.1",
+  "publicada": "2025-12-19",
+  "adjunto": "OuterTune-0.10.1-full-release-71.apk",
+  "descargas_adjunto": 435448,
+  "bytes": 28599336,
+  "sha256": "da2e768f0cd63e2125125679f28bfb9fbaa7d9c87db99c7495c2521e2e34bb19",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.dd3boh.outertune",
+  "version_apk": "0.10.1",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 83.85
+ },
+ {
+  "label": "Convx",
+  "repo": "cosmictaserdev-creator/convx",
+  "package_esperado": "com.convx.music",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.5.2",
+  "publicada": "2026-08-15",
+  "adjunto": "convx-v1.5.2.apk",
+  "descargas_adjunto": 59335,
+  "bytes": 42941838,
+  "sha256": "100879ed47c1b2dfaf2e200a62caf57b5d13978ee14133fa153e8d5eef9f816d",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.convx.music",
+  "version_apk": "1.5.2",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.RECORD_AUDIO",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 83.73
+ },
+ {
+  "label": "ByeByeDPI",
+  "repo": "romanvht/byebyedpi",
+  "package_esperado": "io.github.romanvht.byedpi",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v.1.8.2",
+  "publicada": "2026-10-02",
+  "adjunto": "ByeByeDPI-v1.8.2-universal-release.apk",
+  "descargas_adjunto": 390880,
+  "bytes": 3332888,
+  "sha256": "3df9570313c9fb03de19fde7dbf7e56b943fd0845b2d57b687c5859aff4e0001",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "io.github.romanvht.byedpi",
+  "version_apk": "1.8.2",
+  "permisos_peligrosos": [
+   "android.permission.MANAGE_EXTERNAL_STORAGE",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "puntos": 83.48
+ },
+ {
+  "label": "Omnivore",
+  "repo": "omnivore-app/omnivore",
+  "package_esperado": "app.omnivore.omnivore",
+  "veredicto": "DEMASIADO GRANDE",
+  "detalle": "139.8 MB > tope de 120 MB",
+  "release": "android-0.230.0",
+  "publicada": "2026-10-14",
+  "adjunto": "omnivore-0.230.0.apk",
+  "descargas_adjunto": 1087,
+  "puntos": 83.48
+ }
+]

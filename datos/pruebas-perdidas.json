@@ -1,0 +1,1839 @@
+[
+ {
+  "label": "Folio Pdf Converter",
+  "repo": "prashant546788/folio-pdf-converter-",
+  "package_esperado": "com.aistudio.foliopdf.qwrxmt",
+  "veredicto": "SIN APK",
+  "detalle": "la release Pdf-tools no trae ningún .apk",
+  "issue": 3505
+ },
+ {
+  "label": "ÆNET",
+  "repo": "elmoshy/aenet",
+  "package_esperado": "com.bat.v2.mainactivity",
+  "veredicto": "PAQUETE NO COINCIDE",
+  "detalle": "",
+  "release": "v1.1.2",
+  "publicada": "2026-11-29",
+  "adjunto": "AENET-Android-v1.1.2.apk",
+  "descargas_adjunto": 3,
+  "bytes": 18272136,
+  "sha256": "76a27e3b5121706146f91109264e5a8d6ce7a325a19bc2d0c841f890bc038e27",
+  "abis": [
+   "arm64-v8a"
+  ],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.bat.v2",
+  "version_apk": "1.1.2",
+  "permisos_peligrosos": [
+   "android.permission.CAMERA",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "problemas": [
+   "le faltan arquitecturas: {'armeabi-v7a'}"
+  ],
+  "digest_coincide": true,
+  "issue": 3362
+ },
+ {
+  "label": "Open Keychain",
+  "repo": "open-keychain/open-keychain",
+  "package_esperado": "com.key.chain",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 3143
+ },
+ {
+  "label": "om",
+  "repo": "mmmmmmbbcvb-eng/dial",
+  "package_esperado": "com.my.offlinemsg",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 3075
+ },
+ {
+  "label": "Folio Pdf Converter",
+  "repo": "prashant546788/folio-pdf-converter-",
+  "package_esperado": "com.aistudio.foliopdf.qwrxmt",
+  "veredicto": "SIN APK",
+  "detalle": "la release Pdf-tools no trae ningún .apk",
+  "issue": 3073
+ },
+ {
+  "label": "Numo",
+  "repo": "keeystanley-ops/numo",
+  "package_esperado": "com.aistudio.numo.qireqb",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 3055
+ },
+ {
+  "label": "Rc Car In Class",
+  "repo": "jaihari2006/rc-car-in-class-",
+  "package_esperado": "com.rccar.inclass",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.2.1",
+  "publicada": "2026-11-12",
+  "adjunto": "Rc.Car.in.Class.apk",
+  "descargas_adjunto": 201,
+  "bytes": 23375438,
+  "sha256": "d0f7a6bbe877f4c73c7d21d46710d490e9ef01345140657cf1ab7780f2ec8fd3",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.rccar.inclass",
+  "version_apk": "1.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 3040
+ },
+ {
+  "label": "HushThreads",
+  "repo": "sysadmindoc/hushthreads",
+  "package_esperado": "apk",
+  "veredicto": "SIN APK",
+  "detalle": "la release v0.0.18 no trae ningún .apk",
+  "issue": 3000
+ },
+ {
+  "label": "PDF Chef",
+  "repo": "dhananjaybhosale/pdfchef",
+  "package_esperado": "com.dhananjaytech.pdfchef",
+  "veredicto": "SIN APK",
+  "detalle": "la release v2026.05.06-b5a4bce no trae ningún .apk",
+  "issue": 2997
+ },
+ {
+  "label": "Rc Car In Class",
+  "repo": "jaihari2006/rc-car-in-class-",
+  "package_esperado": "com.rccar.inclass",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.2.1",
+  "publicada": "2026-11-12",
+  "adjunto": "Rc.Car.in.Class.apk",
+  "descargas_adjunto": 201,
+  "bytes": 23375438,
+  "sha256": "d0f7a6bbe877f4c73c7d21d46710d490e9ef01345140657cf1ab7780f2ec8fd3",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.rccar.inclass",
+  "version_apk": "1.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2965
+ },
+ {
+  "label": "Kdeconnect Android",
+  "repo": "kde/kdeconnect-android",
+  "package_esperado": "org.kde.kdeconnect_tp",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2946
+ },
+ {
+  "label": "ReleaseFetch",
+  "repo": "tombytee/releasefetch",
+  "package_esperado": "com.tombytee.releasefetch",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.6",
+  "publicada": "2026-11-18",
+  "adjunto": "app-release.apk",
+  "descargas_adjunto": 101,
+  "bytes": 20441727,
+  "sha256": "90d91541aecf1fcdf41221d7559eae09cee77f8a974474d4ee0287ee4dab3c2b",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.tombytee.releasefetch",
+  "version_apk": "1.6",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2926
+ },
+ {
+  "label": "Lampcord",
+  "repo": "l6t9/lampcord",
+  "package_esperado": "me.lampu.lampcord",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.8",
+  "publicada": "2026-11-15",
+  "adjunto": "lampcord-android-1.0.8.apk",
+  "descargas_adjunto": 665,
+  "bytes": 25181540,
+  "sha256": "a8286eeb57f688a1a81e80ef2b59c780faa4ecd316914da6c09838803ce27c03",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "me.lampu.lampcord",
+  "version_apk": "1.0.8",
+  "permisos_peligrosos": [
+   "android.permission.CAMERA",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.RECORD_AUDIO",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2851
+ },
+ {
+  "label": "NYXORA Browser",
+  "repo": "sudhamoy-x/n-browser-",
+  "package_esperado": "com.aistudio.nyxorabrowser.vqxkpl",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2827
+ },
+ {
+  "label": "SuntimesWidget",
+  "repo": "forrestguice/suntimeswidget",
+  "package_esperado": "com.forrestguice.suntimeswidget",
+  "veredicto": "SIN APK",
+  "detalle": "la release v0.17.6 no trae ningún .apk",
+  "issue": 2823
+ },
+ {
+  "label": "Ehsaan Flow",
+  "repo": "ehsaanullah0/ehsaanflow",
+  "package_esperado": "ehsaanflow.apk",
+  "veredicto": "SIN APK",
+  "detalle": "la release v1.2.3 no trae ningún .apk",
+  "issue": 2787
+ },
+ {
+  "label": "Ehsaan Compress",
+  "repo": "ehsaanullah0/ehsaancompress",
+  "package_esperado": "ehsaancompress.apk",
+  "veredicto": "SIN APK",
+  "detalle": "la release v1.0.4 no trae ningún .apk",
+  "issue": 2784
+ },
+ {
+  "label": "EHSAAN QR",
+  "repo": "ehsaanullah0/ehsaanqr",
+  "package_esperado": "com.ehsaanqr.app",
+  "veredicto": "SIN APK",
+  "detalle": "la release v1.1.6 no trae ningún .apk",
+  "issue": 2749
+ },
+ {
+  "label": "Photos Android",
+  "repo": "technicalnihilist-lgtm/photos-android",
+  "package_esperado": "com.nihao.photos",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.3",
+  "publicada": "2026-11-09",
+  "adjunto": "Photos.apk",
+  "descargas_adjunto": 19,
+  "bytes": 91537,
+  "sha256": "08f263caacf80794fd55a01e55873960d2143793ba5af745e8ce5d421291de86",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.nihao.photos",
+  "version_apk": "1.3",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2735
+ },
+ {
+  "label": "Age Scanner",
+  "repo": "technicalnihilist-lgtm/age-scanner",
+  "package_esperado": "com.technicalnihilist.agescanner",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0",
+  "publicada": "2026-10-28",
+  "adjunto": "AgeScanner-v1.0.apk",
+  "descargas_adjunto": 29,
+  "bytes": 906093,
+  "sha256": "da84446fab12064dbf3447708c34916f101f90e3b6e4a02e50a1f52c540cac42",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.technicalnihilist.agescanner",
+  "version_apk": "1.0",
+  "permisos_peligrosos": [
+   "android.permission.CAMERA"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2722
+ },
+ {
+  "label": "Chinese Password Generator",
+  "repo": "technicalnihilist-lgtm/chinese-password-generator",
+  "package_esperado": "com.fuyun.password",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.0",
+  "publicada": "2026-11-05",
+  "adjunto": "fortune-password-1.0.0.apk",
+  "descargas_adjunto": 15,
+  "bytes": 169233,
+  "sha256": "505a16b5e6122e397ef0e43ec825ee5d2d2a10344c9c91fcb6c4c51676b12df6",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.fuyun.password",
+  "version_apk": "1.0.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2721
+ },
+ {
+  "label": "Image Guesser",
+  "repo": "technicalnihilist-lgtm/image-guesser",
+  "package_esperado": "com.imageguesser.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v2.0.0",
+  "publicada": "2026-11-07",
+  "adjunto": "ImageGuesser.apk",
+  "descargas_adjunto": 15,
+  "bytes": 255284,
+  "sha256": "fc4c3d0f422ba84ab3fa318ca5d3e8de9d396838335a77fb99ceb7df7f831cb6",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.imageguesser.app",
+  "version_apk": "2.0.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2715
+ },
+ {
+  "label": "Ribbit Revived",
+  "repo": "riyadmondol2006/ribbit-revived",
+  "package_esperado": "com.riyadm.ribbit.revived",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.2.0",
+  "publicada": "2026-11-08",
+  "adjunto": "RibbitRevived-1.2.0.apk",
+  "descargas_adjunto": 219,
+  "bytes": 2945321,
+  "sha256": "0a5f3b883d388b5ad7abed93227793d1788aa3cecdfc51bd52c36a71d4585676",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.riyadm.ribbit.revived",
+  "version_apk": "1.2.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2672
+ },
+ {
+  "label": "Yuki",
+  "repo": "carlelieser/yuki",
+  "package_esperado": "app.yuki",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "android-v1.11.1",
+  "publicada": "2026-10-12",
+  "adjunto": "yuki-1.11.1.apk",
+  "descargas_adjunto": 3747,
+  "bytes": 6020055,
+  "sha256": "da5946632d161030c34198987f70bcbad9e73f3dde94332c692f180b910258f2",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "app.yuki",
+  "version_apk": "1.11.1",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2660
+ },
+ {
+  "label": "Ultimate Guard",
+  "repo": "technicalnihilist-lgtm/ultimate-guard",
+  "package_esperado": "com.ultimateguard",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.0",
+  "publicada": "2026-11-07",
+  "adjunto": "UltimateGuard-1.0.0.apk",
+  "descargas_adjunto": 407,
+  "bytes": 796900,
+  "sha256": "cdc5f389cd4d1c4346955f2433ccdde27e40b7ca0d95c40439d7b40503146b5c",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.ultimateguard",
+  "version_apk": "1.0.0",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2653
+ },
+ {
+  "label": "Voxel Racing",
+  "repo": "technicalnihilist-lgtm/voxel-racing",
+  "package_esperado": "com.voxelracing.game",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v2.1",
+  "publicada": "2026-10-31",
+  "adjunto": "VoxelRacing.apk",
+  "descargas_adjunto": 578,
+  "bytes": 693594,
+  "sha256": "31ce6d557453b52bb59a790f3409888e36b841c9a1dab4fabcc0328537295183",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.voxelracing.game",
+  "version_apk": "2.1",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2651
+ },
+ {
+  "label": "World Product Word Hunt",
+  "repo": "technicalnihilist-lgtm/world-product-word-hunt",
+  "package_esperado": "com.worldproduct.wordhunt",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.1",
+  "publicada": "2026-11-06",
+  "adjunto": "world-product-word-hunt.apk",
+  "descargas_adjunto": 59,
+  "bytes": 160989,
+  "sha256": "cb9add262b4cfe4f909da17d1a1c3c997e284acb5561f78a658bc299300496a5",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.worldproduct.wordhunt",
+  "version_apk": "1.0.1",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2640
+ },
+ {
+  "label": "Hashiry Gallery",
+  "repo": "hashierholmes/hashiry-gallery",
+  "package_esperado": "com.hashiry.gallery",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v80",
+  "publicada": "2026-11-03",
+  "adjunto": "Hashiry-Gallery.apk",
+  "descargas_adjunto": 658,
+  "bytes": 13045089,
+  "sha256": "3bec624db6cef13ccb4f375cc4e0bcb5ea17e01a254094960e9ced3433c7bc99",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.hashiry.gallery",
+  "version_apk": "80",
+  "permisos_peligrosos": [
+   "android.permission.MANAGE_EXTERNAL_STORAGE",
+   "android.permission.READ_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2546
+ },
+ {
+  "label": "Lumen Files",
+  "repo": "technicalnihilist-lgtm/lumen-files",
+  "package_esperado": "com.lumen.files",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.4",
+  "publicada": "2026-10-31",
+  "adjunto": "Lumen-Files.apk",
+  "descargas_adjunto": 346,
+  "bytes": 123971,
+  "sha256": "44c6afb0260b1b85d032ce98e13b2972230465db7ee8295e47f6e2e0d03cce39",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.lumen.files",
+  "version_apk": "1.4",
+  "permisos_peligrosos": [
+   "android.permission.MANAGE_EXTERNAL_STORAGE",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2541
+ },
+ {
+  "label": "Wiki Wallpaper 4d",
+  "repo": "technicalnihilist-lgtm/wiki-wallpaper-4d",
+  "package_esperado": "net.wikiwallpapers.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v5.4.5",
+  "publicada": "2026-11-17",
+  "adjunto": "wiki-wallpapers-4d-v5.4.5.apk",
+  "descargas_adjunto": 16,
+  "bytes": 693532,
+  "sha256": "f9e828a2d607e65430528bd804b6d33486aa0ba748579abacb3ed34f42cd1bab",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "net.wikiwallpapers.app",
+  "version_apk": "5.4.5",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2536
+ },
+ {
+  "label": "Wikipedia 2.0",
+  "repo": "technicalnihilist-lgtm/wikipedia-2.0",
+  "package_esperado": "com.wikipedia20.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.3",
+  "publicada": "2026-11-02",
+  "adjunto": "Wikipedia-2.0.apk",
+  "descargas_adjunto": 432,
+  "bytes": 53838,
+  "sha256": "0db46ecb6a231fe34e784bf9abbf1ead7693455072af43fbf65b478553031373",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.wikipedia20.app",
+  "version_apk": "1.0.3",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2531
+ },
+ {
+  "label": "Pehchan Ai",
+  "repo": "technicalnihilist-lgtm/pehchan-ai",
+  "package_esperado": "com.rajok.pehchanai",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.6",
+  "publicada": "2026-10-28",
+  "adjunto": "PehchanAI-v1.6.apk",
+  "descargas_adjunto": 520,
+  "bytes": 14139040,
+  "sha256": "01cf5fbf298b3f0dcfb68aaf3765e739920c9718e6169346a815f66401037c48",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.rajok.pehchanai",
+  "version_apk": "1.6",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2527
+ },
+ {
+  "label": "IOS Music",
+  "repo": "technicalnihilist-lgtm/ios-music",
+  "package_esperado": "com.glassplayer.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v9.5",
+  "publicada": "2026-11-18",
+  "adjunto": "GlassPlayer.apk",
+  "descargas_adjunto": 77,
+  "bytes": 62087,
+  "sha256": "254978094f07f2071bf4a3cf9239ccfe7307cb6b6b3026f968c3fcc2f78f3dba",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.glassplayer.app",
+  "version_apk": "9.5",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2515
+ },
+ {
+  "label": "Nova City",
+  "repo": "technicalnihilist-lgtm/nova-city",
+  "package_esperado": "com.novacity.game",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.0",
+  "publicada": "2026-11-01",
+  "adjunto": "nova-city.apk",
+  "descargas_adjunto": 691,
+  "bytes": 353587,
+  "sha256": "51fd6a355fb291b66f41ed367981aa8a2614866d51905603b315b8563beac45a",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.novacity.game",
+  "version_apk": "1.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2505
+ },
+ {
+  "label": "Liquid Weather",
+  "repo": "technicalnihilist-lgtm/liquid-weather",
+  "package_esperado": "com.liquidweather.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.15",
+  "publicada": "2026-11-17",
+  "adjunto": "LiquidWeather.apk",
+  "descargas_adjunto": 17,
+  "bytes": 111464,
+  "sha256": "a0797f88f2db548ca891e741b8e7c1146b7258db4979dd693d8df2dc3c7884ff",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.liquidweather.app",
+  "version_apk": "1.15",
+  "permisos_peligrosos": [
+   "android.permission.ACCESS_FINE_LOCATION"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2491
+ },
+ {
+  "label": "Smali Helper Plus",
+  "repo": "riyadmondol2006/smali-helper-plus",
+  "package_esperado": "com.riyadm.smalihelperplus",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.1",
+  "publicada": "2026-10-31",
+  "adjunto": "Smali-Helper-Plus-v1.0.1.apk",
+  "descargas_adjunto": 180,
+  "bytes": 2917266,
+  "sha256": "b242191042f5cb22845085bb6e9ffe893bcb823740dd46420e0b7269629f492f",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.riyadm.smalihelperplus",
+  "version_apk": "1.0.1",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2490
+ },
+ {
+  "label": "Glass Browser Ios",
+  "repo": "technicalnihilist-lgtm/glass-browser-ios",
+  "package_esperado": "com.glass.browser",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v2.3.0",
+  "publicada": "2026-11-22",
+  "adjunto": "GlassBrowser-v2.3.0.apk",
+  "descargas_adjunto": 3,
+  "bytes": 111496,
+  "sha256": "4d51b55fb207e5005a8649d6f1417c8d1d7e189bb7af476a9af2c4b116522c17",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.glass.browser",
+  "version_apk": "2.3.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2489
+ },
+ {
+  "label": "MISSPipe",
+  "repo": "",
+  "package": "com.missxxx.misspipe",
+  "veredicto": "SIN REPOSITORIO",
+  "detalle": "el envío no declaraba repositorio"
+ },
+ {
+  "label": "TagShot",
+  "repo": "killindodo/tagshot",
+  "package_esperado": "com.tagshot.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.2.0",
+  "publicada": "2026-10-31",
+  "adjunto": "tagshot-v1.2.0.apk",
+  "descargas_adjunto": 166,
+  "bytes": 17636924,
+  "sha256": "46ea4ae38ffa57314796f79dc3f278f796e198e5c1d4a64a23ef950af9671e98",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.tagshot.app",
+  "version_apk": "1.0.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2473
+ },
+ {
+  "label": "Youtube Ultra",
+  "repo": "chinmays-tanx09/youtube-ultra",
+  "package_esperado": "youtube ultra ",
+  "veredicto": "PAQUETE NO COINCIDE",
+  "detalle": "",
+  "release": "v10.21",
+  "publicada": "2026-11-25",
+  "adjunto": "YouTube_Ultra_v10.21.apk",
+  "descargas_adjunto": 147,
+  "bytes": 118329149,
+  "sha256": "8fed638a194e415b9757d6657f054f35ec3b1096b658af69d5c533e9337b420e",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "app.paradox.youtube",
+  "version_apk": "20.05.46",
+  "permisos_peligrosos": [
+   "android.permission.ACCESS_FINE_LOCATION",
+   "android.permission.CAMERA",
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.READ_CONTACTS",
+   "android.permission.RECORD_AUDIO",
+   "android.permission.SYSTEM_ALERT_WINDOW",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2457
+ },
+ {
+  "label": "Video Player",
+  "repo": "technicalnihilist-lgtm/video-player",
+  "package_esperado": "com.glassplayer.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.10",
+  "publicada": "2026-11-17",
+  "adjunto": "Video-Player.apk",
+  "descargas_adjunto": 8,
+  "bytes": 126938,
+  "sha256": "d32ffa6d20888018ac30b0f5356eb6e3ded15cea05b6df8b843c22a0c9a1dcb3",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.glassplayer.app",
+  "version_apk": "1.0.10",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2454
+ },
+ {
+  "label": "Digipaws",
+  "repo": "wayyyaw/digipaws",
+  "package_esperado": "nethical.digipaws",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2428
+ },
+ {
+  "label": "Taskfern",
+  "repo": "riyadmondol2006/taskfern",
+  "package_esperado": "com.riyadmondol2006.taskfern",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.1",
+  "publicada": "2026-10-29",
+  "adjunto": "Taskfern-v1.0.1-release.apk",
+  "descargas_adjunto": 312,
+  "bytes": 3857118,
+  "sha256": "18c1810fa33985cac2ebfefe6ca5150084de7f8918ee51f202e81ab9b3af1b29",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.riyadmondol2006.taskfern",
+  "version_apk": "1.0.1",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2414
+ },
+ {
+  "label": "Verify Device Info",
+  "repo": "technicalnihilist-lgtm/verify-device-info",
+  "package_esperado": "com.verifydeviceinfo",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.0",
+  "publicada": "2026-10-28",
+  "adjunto": "VerifyDeviceInfo-1.0.0-release.apk",
+  "descargas_adjunto": 17,
+  "bytes": 6562399,
+  "sha256": "0261af0a9363d8e5b965737c700728d8939fe3c40614b04a942fde936692c397",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.verifydeviceinfo",
+  "version_apk": "1.0.0",
+  "permisos_peligrosos": [
+   "android.permission.ACCESS_FINE_LOCATION",
+   "android.permission.CAMERA",
+   "android.permission.RECORD_AUDIO"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2390
+ },
+ {
+  "label": "Liquid Reminders",
+  "repo": "technicalnihilist-lgtm/liquid-reminders",
+  "package_esperado": "com.liquid.reminders",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "build-8",
+  "publicada": "2026-11-07",
+  "adjunto": "Reminders.apk",
+  "descargas_adjunto": 99,
+  "bytes": 54767,
+  "sha256": "300920e3a517e6a848094e848d700092baf80d40f43765acc9de03fa3057c119",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.liquid.reminders",
+  "version_apk": "1.2",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2376
+ },
+ {
+  "label": "Duo Learning",
+  "repo": "technicalnihilist-lgtm/duo-learning",
+  "package_esperado": "com.duolearning.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.10",
+  "publicada": "2026-11-18",
+  "adjunto": "app-debug.apk",
+  "descargas_adjunto": 6,
+  "bytes": 84916488,
+  "sha256": "21f78a53916d35c533aef0ff0005b62373025089375e7a2a777e7dd60d27184f",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.duolearning.app",
+  "version_apk": "1.0.10",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2374
+ },
+ {
+  "label": "Glass Browser",
+  "repo": "technicalnihilist-lgtm/glass-browser",
+  "package_esperado": "com.nexabrowser.app",
+  "veredicto": "PAQUETE NO COINCIDE",
+  "detalle": "",
+  "release": "v1.1",
+  "publicada": "2026-10-28",
+  "adjunto": "GlassBrowser.apk",
+  "descargas_adjunto": 253,
+  "bytes": 91002,
+  "sha256": "42a1cf1186791acc639fe97fb2e7e2b23e2d778d13a8197ba233373c7ce1858d",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.rajok.glassbrowser",
+  "version_apk": "1.1",
+  "permisos_peligrosos": [
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2371
+ },
+ {
+  "label": "Squeeze Compressor",
+  "repo": "technicalnihilist-lgtm/squeeze-compressor",
+  "package_esperado": "com.squeeze.compressor",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.7",
+  "publicada": "2026-11-01",
+  "adjunto": "Squeeze.apk",
+  "descargas_adjunto": 151,
+  "bytes": 115558,
+  "sha256": "76e534b0b151662806e11d4b748cc0ee08af8ba1c70f7bb32dd3c6dba593a84f",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.squeeze.compressor",
+  "version_apk": "1.7",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2363
+ },
+ {
+  "label": "Ios Phone Dialer",
+  "repo": "technicalnihilist-lgtm/ios-phone-dialer",
+  "package_esperado": "com.phone.dialer",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v2.3",
+  "publicada": "2026-10-30",
+  "adjunto": "Phone-Dialer.apk",
+  "descargas_adjunto": 770,
+  "bytes": 109043,
+  "sha256": "3308cbcfe681e92893d6a537742035874f9294fb98f881cdadd828b079084c98",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.phone.dialer",
+  "version_apk": "2.3",
+  "permisos_peligrosos": [
+   "android.permission.CALL_PHONE",
+   "android.permission.READ_CALL_LOG",
+   "android.permission.READ_CONTACTS",
+   "android.permission.RECORD_AUDIO"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2348
+ },
+ {
+  "label": "Liquid Clock",
+  "repo": "technicalnihilist-lgtm/liquid-clock",
+  "package_esperado": "com.liquidclock.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.2.0",
+  "publicada": "2026-10-31",
+  "adjunto": "LiquidClock-1.2.0.apk",
+  "descargas_adjunto": 319,
+  "bytes": 264045,
+  "sha256": "dac464505be40269c1c9dd04c87ba02585c3abae01d6b6690958733c529f1a29",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.liquidclock.app",
+  "version_apk": "1.2.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2343
+ },
+ {
+  "label": "LiquidTube",
+  "repo": "technicalnihilist-lgtm/liquidtube",
+  "package_esperado": "com.liquidtube.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v7.6",
+  "publicada": "2026-10-31",
+  "adjunto": "LiquidTube.apk",
+  "descargas_adjunto": 854,
+  "bytes": 210552,
+  "sha256": "81f14042111a616afc52661692150f46aa9ad0c711ca5db4a83b8a621815a0e5",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.liquidtube.app",
+  "version_apk": "7.6",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2341
+ },
+ {
+  "label": "Ios Gallery",
+  "repo": "technicalnihilist-lgtm/ios-gallery",
+  "package_esperado": "com.hubclub.iosgallery",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.7",
+  "publicada": "2026-10-26",
+  "adjunto": "iOS-Gallery-1.7.apk",
+  "descargas_adjunto": 427,
+  "bytes": 12697763,
+  "sha256": "fcb932b331889d72ba3feefcb68cd2643a6fef9d54e9deb909f8566b470f066f",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.hubclub.iosgallery",
+  "version_apk": "1.7",
+  "permisos_peligrosos": [
+   "android.permission.READ_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2333
+ },
+ {
+  "label": "Portal Digital ",
+  "repo": "sibemcesar/portaldigital",
+  "package_esperado": "com.portal.ao",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2316
+ },
+ {
+  "label": "Orubus App",
+  "repo": "orubus-dev/orubus-app",
+  "package_esperado": "app.orubus.ai",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2290
+ },
+ {
+  "label": "Diller",
+  "repo": "technicalnihilist-lgtm/diller",
+  "package_esperado": "com.diller.app",
+  "veredicto": "SIN APK",
+  "detalle": "la release v3.2.90 no trae ningún .apk",
+  "issue": 2261
+ },
+ {
+  "label": "Zaman Mall",
+  "repo": "itx-adilzaman/zaman-mall",
+  "package_esperado": "zaman.mall.apk",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2259
+ },
+ {
+  "label": "Vinyl Player",
+  "repo": "technicalnihilist-lgtm/vinyl-player",
+  "package_esperado": "com.hubclue.vinylplayer",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v162.0",
+  "publicada": "2026-11-16",
+  "adjunto": "vinyl-player.apk",
+  "descargas_adjunto": 19,
+  "bytes": 985606,
+  "sha256": "260deedb3676a0c553ecdb3faa1084f8d8d97dad4905233da4ffbb09229a68cb",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.hubclue.vinylplayer",
+  "version_apk": "102.0",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2216
+ },
+ {
+  "label": "AntennaPod",
+  "repo": "antennapod/antennapod",
+  "package_esperado": "de.danoeh.antennapod",
+  "veredicto": "SIN APK",
+  "detalle": "la release 3.13.0 no trae ningún .apk",
+  "issue": 2187
+ },
+ {
+  "label": "Taqwa",
+  "repo": "mohamedabulgasem/taqwa",
+  "package_esperado": "world.taqwa.app",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2179
+ },
+ {
+  "label": "Mindustry",
+  "repo": "anuken/mindustry",
+  "package_esperado": "io.anuke.mindustry",
+  "veredicto": "SIN APK",
+  "detalle": "la release v160.8 no trae ningún .apk",
+  "issue": 2176
+ },
+ {
+  "label": "Komi Store",
+  "repo": "komi-store/komi-store",
+  "package_esperado": "zed.rainxch.githubstore",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.9.4",
+  "publicada": "2026-10-24",
+  "adjunto": "Komi-Store-1.9.4.apk",
+  "descargas_adjunto": 120458,
+  "bytes": 44754752,
+  "sha256": "98d859045d149f0d589942a32dcd465c6b1b9cc71347f050ef5c6e6decef3ac0",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "zed.rainxch.githubstore",
+  "version_apk": "1.9.4",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2172
+ },
+ {
+  "label": "USpot",
+  "repo": "rare621/uspot",
+  "package_esperado": "com.music.spotui.modified",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2161
+ },
+ {
+  "label": "Music Flow",
+  "repo": "hance-pdv/music-flow",
+  "package_esperado": "com.mflow.music",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2142
+ },
+ {
+  "label": "Sshborg",
+  "repo": "payne1982/sshborg",
+  "package_esperado": "com.sshborg",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2137
+ },
+ {
+  "label": "TwinnDroid",
+  "repo": "starlightjulie/twinndroid",
+  "package_esperado": "com.twinndroid",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v2.3.0",
+  "publicada": "2026-11-25",
+  "adjunto": "TwinnDroid.apk",
+  "descargas_adjunto": 332,
+  "bytes": 9881225,
+  "sha256": "b0f324c1bde878ffcac44055701093bbd4ded712ecb5fe0f510ce8499ef6f7fa",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.twinndroid",
+  "version_apk": "2.3.0",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.QUERY_ALL_PACKAGES",
+   "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2115
+ },
+ {
+  "label": "Ai Pro",
+  "repo": "chinmayshastry05-cpu/ai-pro",
+  "package_esperado": "ai pro",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2108
+ },
+ {
+  "label": "Pulse",
+  "repo": "muthumanikandanb2005-ux/pulse",
+  "package_esperado": "com.dev.pulse",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2106
+ },
+ {
+  "label": "FrostKeys",
+  "repo": "ashwinsoni-01/frostkeys",
+  "package_esperado": "com.orion.frostkeys",
+  "veredicto": "SIN APK",
+  "detalle": "la release v2.5.8 no trae ningún .apk",
+  "issue": 2105
+ },
+ {
+  "label": "LibreWolfAndroid",
+  "repo": "palashsuryavanshi/librewolfandroid",
+  "package_esperado": "com.palash.librewolfandroid",
+  "veredicto": "DEMASIADO GRANDE",
+  "detalle": "223.5 MB > tope de 120 MB",
+  "release": "v2.0",
+  "publicada": "2026-11-09",
+  "adjunto": "app-universal-release.apk",
+  "descargas_adjunto": 100,
+  "issue": 2062
+ },
+ {
+  "label": "PPTSnap (Presentation Viewer)",
+  "repo": "hashierholmes/pptsnap",
+  "package_esperado": "hashierholmes.pptsnap.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.0",
+  "publicada": "2026-10-18",
+  "adjunto": "app-release.apk",
+  "descargas_adjunto": 363,
+  "bytes": 2451613,
+  "sha256": "178796c3754ee01557ac5b142a1b603fc686241da1302ecb9bc96a69d6a39e87",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "hashierholmes.pptsnap.app",
+  "version_apk": "1.0.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2060
+ },
+ {
+  "label": "NutriFit",
+  "repo": "muthumanikandanb2005-ux/nutrifit",
+  "package_esperado": "com.nutribharat.ahaarfit",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v2.2.0",
+  "publicada": "2026-11-22",
+  "adjunto": "app-debug.apk",
+  "descargas_adjunto": 3,
+  "bytes": 9797137,
+  "sha256": "4c7c38a127f0831a8362e42a469ce90d9ce6bb37be1163721779464267f43752",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.nutribharat.ahaarfit",
+  "version_apk": "1.0",
+  "permisos_peligrosos": [
+   "android.permission.CAMERA",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 2042
+ },
+ {
+  "label": "Auratune",
+  "repo": "tanveerahmed9413/auratune",
+  "package_esperado": "https://auratune-vqd1.onrender.com/",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 2041
+ },
+ {
+  "label": "MiXplorer (Beta)",
+  "repo": "",
+  "package": "",
+  "veredicto": "SIN REPOSITORIO",
+  "detalle": "el envío no declaraba repositorio"
+ },
+ {
+  "label": "Palleria",
+  "repo": "yunfie-twitter/palleria",
+  "package_esperado": "com.yunfie.illustia",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v7.3.0",
+  "publicada": "2026-11-22",
+  "adjunto": "Palleria-v7.3.0-release-universal.apk",
+  "descargas_adjunto": 8,
+  "bytes": 70442691,
+  "sha256": "95407c5b84a1bfe8eadd13974101a2580f8d7405d1d502139ab25dee35dc4f4c",
+  "abis": [
+   "arm64-v8a",
+   "armeabi",
+   "armeabi-v7a",
+   "mips",
+   "mips64",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.yunfie.illustia",
+  "version_apk": "7.3.0",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.READ_EXTERNAL_STORAGE",
+   "android.permission.REQUEST_INSTALL_PACKAGES",
+   "android.permission.WRITE_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 1970
+ },
+ {
+  "label": "HeyOD",
+  "repo": "nissshhdev/heyod",
+  "package_esperado": "com.nissshh.heyod",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 1882
+ },
+ {
+  "label": "Plezy",
+  "repo": "edde746/plezy",
+  "package_esperado": "com.edde746.plezy",
+  "veredicto": "SIN APK",
+  "detalle": "la release 2.26.0 no trae ningún .apk",
+  "issue": 1877
+ },
+ {
+  "label": "CamPaper",
+  "repo": "nissshhdev/campaper",
+  "package_esperado": "com.nissshh.campaper",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "apk",
+  "publicada": "2026-09-30",
+  "adjunto": "app-release.apk",
+  "descargas_adjunto": 652,
+  "bytes": 11580688,
+  "sha256": "3fe274b73ca9b941339870e7c80ac08e5f530ff8c3844bed7cad511a87999d31",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.nissshh.campaper",
+  "version_apk": "1.0",
+  "permisos_peligrosos": [
+   "android.permission.READ_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 1873
+ },
+ {
+  "label": "CamPaper",
+  "repo": "nissshhdev/campaper",
+  "package_esperado": "com.nissshh.campaper",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "apk",
+  "publicada": "2026-09-30",
+  "adjunto": "app-release.apk",
+  "descargas_adjunto": 652,
+  "bytes": 11580688,
+  "sha256": "3fe274b73ca9b941339870e7c80ac08e5f530ff8c3844bed7cad511a87999d31",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.nissshh.campaper",
+  "version_apk": "1.0",
+  "permisos_peligrosos": [
+   "android.permission.READ_EXTERNAL_STORAGE"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 1760
+ },
+ {
+  "label": "HeyOD",
+  "repo": "nissshhdev/heyod",
+  "package_esperado": "com.nissshh.heyod",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 1758
+ },
+ {
+  "label": "StreamDekMobile",
+  "repo": "streamdek/streamdekmobile",
+  "package_esperado": "net.streamdek.mobile",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 1728
+ },
+ {
+  "label": "Sikari",
+  "repo": "killindodo/sikari",
+  "package_esperado": "com.killindodo.sikari",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 1687
+ },
+ {
+  "label": "Linux Continuity",
+  "repo": "killindodo/linux-continuity",
+  "package_esperado": "com.killindodo.linuxcontinuity",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.3.0",
+  "publicada": "2026-09-20",
+  "adjunto": "LinuxContinuity.apk",
+  "descargas_adjunto": 1145,
+  "bytes": 6043225,
+  "sha256": "9210e48de50ea958ae2fbfcb2d889896a19eb35938f262bd94fdaae33f2c6cf7",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.killindodo.linuxcontinuity",
+  "version_apk": "1.0",
+  "permisos_peligrosos": [
+   "android.permission.CAMERA",
+   "android.permission.RECORD_AUDIO"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 1671
+ },
+ {
+  "label": "Pinion",
+  "repo": "killindodo/pinion",
+  "package_esperado": "com.killindodo.printserver",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0.0",
+  "publicada": "2026-09-17",
+  "adjunto": "PrintServer-Root.apk",
+  "descargas_adjunto": 253,
+  "bytes": 173753,
+  "sha256": "441a2193373f14e268c6d1c43bafb59a79ef5dc32106f5a1f1866c9224a1f575",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "paquete_apk": "com.killindodo.printserver",
+  "version_apk": "1.0.0",
+  "permisos_peligrosos": [],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 1656
+ },
+ {
+  "label": "SWAR Music",
+  "repo": "sumitkumartiwari19-sudo/swar-music",
+  "package_esperado": "com.skt.swaemusic",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.1",
+  "publicada": "2026-10-05",
+  "adjunto": "SWAR.Music.apk",
+  "descargas_adjunto": 873,
+  "bytes": 33652226,
+  "sha256": "be848487ba2da1a973b3308b4c265b961c5d595f4d839ecfbc315e94a632a062",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.skt.swaemusic",
+  "version_apk": "1.1",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS",
+   "android.permission.REQUEST_INSTALL_PACKAGES"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 1593
+ },
+ {
+  "label": "ScreenSeek",
+  "repo": "hashierholmes/screenseek",
+  "package_esperado": "hh.screenseek.app",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.0",
+  "publicada": "2026-09-03",
+  "adjunto": "app-release.apk",
+  "descargas_adjunto": 676,
+  "bytes": 497460,
+  "sha256": "207140aab79108c55f5a35700441ce14c96f446fe40bc4755f9cf0bb8473f814",
+  "abis": [],
+  "universal": false,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "hh.screenseek.app",
+  "version_apk": "1.0",
+  "permisos_peligrosos": [
+   "android.permission.SYSTEM_ALERT_WINDOW"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 1580
+ },
+ {
+  "label": "PlayTorrioV3",
+  "repo": "ayman708-ux/playtorriov3",
+  "package_esperado": "com.example.playtorrio",
+  "veredicto": "SIN RELEASE",
+  "detalle": "no se pudo leer la release: HTTPError",
+  "issue": 1557
+ },
+ {
+  "label": "SKT Flow",
+  "repo": "sumitkumartiwari19-sudo/skt-flow",
+  "package_esperado": "com.aistudio.sktflow.music",
+  "veredicto": "APTO",
+  "detalle": "",
+  "release": "v1.2.0",
+  "publicada": "2026-08-29",
+  "adjunto": "SKT.Flow.apk",
+  "descargas_adjunto": 430,
+  "bytes": 33612389,
+  "sha256": "86e14c21cea1c7eb4eae17d01625eaa1bae8c32834b461dcf368937d15375ccc",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "universal": true,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "paquete_apk": "com.aistudio.sktflow.music",
+  "version_apk": "1.2.0",
+  "permisos_peligrosos": [
+   "android.permission.POST_NOTIFICATIONS"
+  ],
+  "problemas": [],
+  "digest_coincide": true,
+  "issue": 1555
+ },
+ {
+  "label": "Goodtime",
+  "repo": "adrcotfas/goodtime",
+  "package_esperado": "com.apps.adrcotfas.goodtime",
+  "veredicto": "SIN APK",
+  "detalle": "la release 3.3.0 no trae ningún .apk",
+  "issue": 1554
+ }
+]

@@ -1,0 +1,1413 @@
+[
+ {
+  "issue": 3505,
+  "name": "Folio Pdf Converter",
+  "id": "folio-pdf-converter",
+  "package": "com.aistudio.foliopdf.qwrxmt",
+  "repo": "prashant546788/folio-pdf-converter-",
+  "cerrado": "2026-11-27",
+  "comentario": "completed",
+  "clave": "com.aistudio.foliopdf.qwrxmt",
+  "historial": [
+   "3a08f70|2026-11-28|Remove Folio Pdf Converter listing (no APK in releases)",
+   "ae1933d|2026-11-27|feat: Batch add approved apps",
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "9ae5eaa|2026-11-19|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove Folio Pdf Converter listing (no APK in releases)"
+ },
+ {
+  "issue": 3362,
+  "name": "ÆNET",
+  "id": "net",
+  "package": "com.bat.v2.mainactivity",
+  "repo": "elmoshy/aenet",
+  "cerrado": "2026-11-25",
+  "comentario": "completed",
+  "clave": "com.bat.v2.mainactivity",
+  "historial": [],
+  "estado": "nunca_entró",
+  "motivo": ""
+ },
+ {
+  "issue": 3143,
+  "name": "Open Keychain",
+  "id": "open-keychain",
+  "package": "com.key.chain",
+  "repo": "open-keychain/open-keychain",
+  "cerrado": "2026-11-21",
+  "comentario": "completed",
+  "clave": "com.key.chain",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "b784267|2026-11-21|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 3075,
+  "name": "om",
+  "id": "om",
+  "package": "com.my.offlinemsg",
+  "repo": "mmmmmmbbcvb-eng/dial",
+  "cerrado": "2026-11-19",
+  "comentario": "completed",
+  "clave": "com.my.offlinemsg",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "9ae5eaa|2026-11-19|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 3073,
+  "name": "Folio Pdf Converter",
+  "id": "folio-pdf-converter",
+  "package": "com.aistudio.foliopdf.qwrxmt",
+  "repo": "prashant546788/folio-pdf-converter-",
+  "cerrado": "2026-11-19",
+  "comentario": "completed",
+  "clave": "com.aistudio.foliopdf.qwrxmt",
+  "historial": [
+   "3a08f70|2026-11-28|Remove Folio Pdf Converter listing (no APK in releases)",
+   "ae1933d|2026-11-27|feat: Batch add approved apps",
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "9ae5eaa|2026-11-19|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove Folio Pdf Converter listing (no APK in releases)"
+ },
+ {
+  "issue": 3055,
+  "name": "Numo",
+  "id": "numo",
+  "package": "com.aistudio.numo.qireqb",
+  "repo": "keeystanley-ops/numo",
+  "cerrado": "2026-11-18",
+  "comentario": "completed",
+  "clave": "com.aistudio.numo.qireqb",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "7134753|2026-11-18|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 3040,
+  "name": "Rc Car In Class",
+  "id": "rc-car-in-class",
+  "package": "com.rccar.inclass",
+  "repo": "jaihari2006/rc-car-in-class-",
+  "cerrado": "2026-11-18",
+  "comentario": "completed",
+  "clave": "com.rccar.inclass",
+  "historial": [
+   "5bd4610|2026-11-18|Remove Rc Car In Class from the catalog",
+   "7134753|2026-11-18|feat: Batch add approved apps",
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "12e5451|2026-11-15|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove Rc Car In Class from the catalog"
+ },
+ {
+  "issue": 3000,
+  "name": "HushThreads",
+  "id": "hushthreads",
+  "package": "apk",
+  "repo": "sysadmindoc/hushthreads",
+  "cerrado": "2026-11-16",
+  "comentario": "completed",
+  "clave": "HushThreads",
+  "historial": [
+   "8f7aff4|2026-11-16|Remove HushThreads from the catalog",
+   "b86b4c3|2026-11-16|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove HushThreads from the catalog"
+ },
+ {
+  "issue": 2997,
+  "name": "PDF Chef",
+  "id": "pdf-chef",
+  "package": "com.dhananjaytech.pdfchef",
+  "repo": "dhananjaybhosale/pdfchef",
+  "cerrado": "2026-11-16",
+  "comentario": "completed",
+  "clave": "com.dhananjaytech.pdfchef",
+  "historial": [
+   "edbd4f0|2026-11-27|Remove USpot (repo deleted) and EHSAAN QR, Ehsaan Compress, Ehsaan Flow, PDF Chef (no APK in any release)",
+   "b86b4c3|2026-11-16|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove USpot (repo deleted) and EHSAAN QR, Ehsaan Compress, Ehsaan Flow, PDF Chef (no APK in any release)"
+ },
+ {
+  "issue": 2965,
+  "name": "Rc Car In Class",
+  "id": "rc-car-in-class",
+  "package": "com.rccar.inclass",
+  "repo": "jaihari2006/rc-car-in-class-",
+  "cerrado": "2026-11-15",
+  "comentario": "completed",
+  "clave": "com.rccar.inclass",
+  "historial": [
+   "5bd4610|2026-11-18|Remove Rc Car In Class from the catalog",
+   "7134753|2026-11-18|feat: Batch add approved apps",
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "12e5451|2026-11-15|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove Rc Car In Class from the catalog"
+ },
+ {
+  "issue": 2946,
+  "name": "Kdeconnect Android",
+  "id": "kdeconnect-android",
+  "package": "org.kde.kdeconnect_tp",
+  "repo": "kde/kdeconnect-android",
+  "cerrado": "2026-11-15",
+  "comentario": "completed",
+  "clave": "org.kde.kdeconnect_tp",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "12e5451|2026-11-15|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 2926,
+  "name": "ReleaseFetch",
+  "id": "releasefetch",
+  "package": "com.tombytee.releasefetch",
+  "repo": "tombytee/releasefetch",
+  "cerrado": "2026-11-15",
+  "comentario": "completed",
+  "clave": "com.tombytee.releasefetch",
+  "historial": [
+   "f958308|2026-11-19|Remove ReleaseFetch listing",
+   "7394864|2026-11-15|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove ReleaseFetch listing"
+ },
+ {
+  "issue": 2851,
+  "name": "Lampcord",
+  "id": "lampcord",
+  "package": "me.lampu.lampcord",
+  "repo": "l6t9/lampcord",
+  "cerrado": "2026-11-13",
+  "comentario": "completed",
+  "clave": "me.lampu.lampcord",
+  "historial": [
+   "9316d3f|2026-11-13|Remove Lampcord from the library",
+   "ab2112d|2026-11-13|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove Lampcord from the library"
+ },
+ {
+  "issue": 2827,
+  "name": "NYXORA Browser",
+  "id": "nyxora-browser",
+  "package": "com.aistudio.nyxorabrowser.vqxkpl",
+  "repo": "sudhamoy-x/n-browser-",
+  "cerrado": "2026-11-12",
+  "comentario": "completed",
+  "clave": "com.aistudio.nyxorabrowser.vqxkpl",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "6ca043b|2026-11-12|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2823,
+  "name": "SuntimesWidget",
+  "id": "suntimeswidget",
+  "package": "com.forrestguice.suntimeswidget",
+  "repo": "forrestguice/suntimeswidget",
+  "cerrado": "2026-11-12",
+  "comentario": "completed",
+  "clave": "com.forrestguice.suntimeswidget",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "6ca043b|2026-11-12|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 2787,
+  "name": "Ehsaan Flow",
+  "id": "ehsaan-flow",
+  "package": "ehsaanflow.apk",
+  "repo": "ehsaanullah0/ehsaanflow",
+  "cerrado": "2026-11-12",
+  "comentario": "completed",
+  "clave": "ehsaanflow.apk",
+  "historial": [
+   "edbd4f0|2026-11-27|Remove USpot (repo deleted) and EHSAAN QR, Ehsaan Compress, Ehsaan Flow, PDF Chef (no APK in any release)",
+   "07524e3|2026-11-12|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove USpot (repo deleted) and EHSAAN QR, Ehsaan Compress, Ehsaan Flow, PDF Chef (no APK in any release)"
+ },
+ {
+  "issue": 2784,
+  "name": "Ehsaan Compress",
+  "id": "ehsaan-compress",
+  "package": "ehsaancompress.apk",
+  "repo": "ehsaanullah0/ehsaancompress",
+  "cerrado": "2026-11-12",
+  "comentario": "completed",
+  "clave": "ehsaancompress.apk",
+  "historial": [
+   "edbd4f0|2026-11-27|Remove USpot (repo deleted) and EHSAAN QR, Ehsaan Compress, Ehsaan Flow, PDF Chef (no APK in any release)",
+   "07524e3|2026-11-12|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove USpot (repo deleted) and EHSAAN QR, Ehsaan Compress, Ehsaan Flow, PDF Chef (no APK in any release)"
+ },
+ {
+  "issue": 2749,
+  "name": "EHSAAN QR",
+  "id": "ehsaan-qr",
+  "package": "com.ehsaanqr.app",
+  "repo": "ehsaanullah0/ehsaanqr",
+  "cerrado": "2026-11-11",
+  "comentario": "completed",
+  "clave": "com.ehsaanqr.app",
+  "historial": [
+   "edbd4f0|2026-11-27|Remove USpot (repo deleted) and EHSAAN QR, Ehsaan Compress, Ehsaan Flow, PDF Chef (no APK in any release)",
+   "4ba6764|2026-11-11|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove USpot (repo deleted) and EHSAAN QR, Ehsaan Compress, Ehsaan Flow, PDF Chef (no APK in any release)"
+ },
+ {
+  "issue": 2735,
+  "name": "Photos Android",
+  "id": "photos-android",
+  "package": "com.nihao.photos",
+  "repo": "technicalnihilist-lgtm/photos-android",
+  "cerrado": "2026-11-10",
+  "comentario": "completed",
+  "clave": "com.nihao.photos",
+  "historial": [
+   "a6992ab|2026-11-10|Remove 10 recent apps by technicalnihilist-lgtm",
+   "fc3ecdc|2026-11-10|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 10 recent apps by technicalnihilist-lgtm"
+ },
+ {
+  "issue": 2722,
+  "name": "Age Scanner",
+  "id": "age-scanner",
+  "package": "com.technicalnihilist.agescanner",
+  "repo": "technicalnihilist-lgtm/age-scanner",
+  "cerrado": "2026-11-09",
+  "comentario": "completed",
+  "clave": "com.technicalnihilist.agescanner",
+  "historial": [
+   "a6992ab|2026-11-10|Remove 10 recent apps by technicalnihilist-lgtm",
+   "dcf74e8|2026-11-09|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 10 recent apps by technicalnihilist-lgtm"
+ },
+ {
+  "issue": 2721,
+  "name": "Chinese Password Generator",
+  "id": "chinese-password-generator",
+  "package": "com.fuyun.password",
+  "repo": "technicalnihilist-lgtm/chinese-password-generator",
+  "cerrado": "2026-11-09",
+  "comentario": "completed",
+  "clave": "com.fuyun.password",
+  "historial": [
+   "a6992ab|2026-11-10|Remove 10 recent apps by technicalnihilist-lgtm",
+   "dcf74e8|2026-11-09|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 10 recent apps by technicalnihilist-lgtm"
+ },
+ {
+  "issue": 2715,
+  "name": "Image Guesser",
+  "id": "image-guesser",
+  "package": "com.imageguesser.app",
+  "repo": "technicalnihilist-lgtm/image-guesser",
+  "cerrado": "2026-11-09",
+  "comentario": "completed",
+  "clave": "com.imageguesser.app",
+  "historial": [
+   "a6992ab|2026-11-10|Remove 10 recent apps by technicalnihilist-lgtm",
+   "dcf74e8|2026-11-09|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 10 recent apps by technicalnihilist-lgtm"
+ },
+ {
+  "issue": 2672,
+  "name": "Ribbit Revived",
+  "id": "ribbit-revived",
+  "package": "com.riyadm.ribbit.revived",
+  "repo": "riyadmondol2006/ribbit-revived",
+  "cerrado": "2026-11-09",
+  "comentario": "completed",
+  "clave": "com.riyadm.ribbit.revived",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "97fe5f4|2026-11-09|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2660,
+  "name": "Yuki",
+  "id": "yuki",
+  "package": "app.yuki",
+  "repo": "carlelieser/yuki",
+  "cerrado": "2026-11-08",
+  "comentario": "completed",
+  "clave": "app.yuki",
+  "historial": [
+   "cbd141e|2026-11-08|Remove Yuki from the store",
+   "d351f63|2026-11-08|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove Yuki from the store"
+ },
+ {
+  "issue": 2653,
+  "name": "Ultimate Guard",
+  "id": "ultimate-guard",
+  "package": "com.ultimateguard",
+  "repo": "technicalnihilist-lgtm/ultimate-guard",
+  "cerrado": "2026-11-07",
+  "comentario": "completed",
+  "clave": "com.ultimateguard",
+  "historial": [
+   "a6992ab|2026-11-10|Remove 10 recent apps by technicalnihilist-lgtm",
+   "f31e249|2026-11-07|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 10 recent apps by technicalnihilist-lgtm"
+ },
+ {
+  "issue": 2651,
+  "name": "Voxel Racing",
+  "id": "voxel-racing",
+  "package": "com.voxelracing.game",
+  "repo": "technicalnihilist-lgtm/voxel-racing",
+  "cerrado": "2026-11-07",
+  "comentario": "completed",
+  "clave": "com.voxelracing.game",
+  "historial": [
+   "a6992ab|2026-11-10|Remove 10 recent apps by technicalnihilist-lgtm",
+   "f31e249|2026-11-07|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 10 recent apps by technicalnihilist-lgtm"
+ },
+ {
+  "issue": 2640,
+  "name": "World Product Word Hunt",
+  "id": "world-product-word-hunt",
+  "package": "com.worldproduct.wordhunt",
+  "repo": "technicalnihilist-lgtm/world-product-word-hunt",
+  "cerrado": "2026-11-07",
+  "comentario": "completed",
+  "clave": "com.worldproduct.wordhunt",
+  "historial": [
+   "a6992ab|2026-11-10|Remove 10 recent apps by technicalnihilist-lgtm",
+   "97c5cb5|2026-11-07|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 10 recent apps by technicalnihilist-lgtm"
+ },
+ {
+  "issue": 2546,
+  "name": "Hashiry Gallery",
+  "id": "hashiry-gallery",
+  "package": "com.hashiry.gallery",
+  "repo": "hashierholmes/hashiry-gallery",
+  "cerrado": "2026-11-03",
+  "comentario": "completed",
+  "clave": "com.hashiry.gallery",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "4fd7bc7|2026-11-03|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2541,
+  "name": "Lumen Files",
+  "id": "lumen-files",
+  "package": "com.lumen.files",
+  "repo": "technicalnihilist-lgtm/lumen-files",
+  "cerrado": "2026-11-03",
+  "comentario": "completed",
+  "clave": "com.lumen.files",
+  "historial": [
+   "a6992ab|2026-11-10|Remove 10 recent apps by technicalnihilist-lgtm",
+   "4fd7bc7|2026-11-03|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 10 recent apps by technicalnihilist-lgtm"
+ },
+ {
+  "issue": 2536,
+  "name": "Wiki Wallpaper 4d",
+  "id": "wiki-wallpaper-4d",
+  "package": "net.wikiwallpapers.app",
+  "repo": "technicalnihilist-lgtm/wiki-wallpaper-4d",
+  "cerrado": "2026-11-03",
+  "comentario": "completed",
+  "clave": "net.wikiwallpapers.app",
+  "historial": [
+   "a6992ab|2026-11-10|Remove 10 recent apps by technicalnihilist-lgtm",
+   "4fd7bc7|2026-11-03|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 10 recent apps by technicalnihilist-lgtm"
+ },
+ {
+  "issue": 2531,
+  "name": "Wikipedia 2.0",
+  "id": "wikipedia-2-0",
+  "package": "com.wikipedia20.app",
+  "repo": "technicalnihilist-lgtm/wikipedia-2.0",
+  "cerrado": "2026-11-03",
+  "comentario": "completed",
+  "clave": "com.wikipedia20.app",
+  "historial": [
+   "a6992ab|2026-11-10|Remove 10 recent apps by technicalnihilist-lgtm",
+   "4fd7bc7|2026-11-03|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 10 recent apps by technicalnihilist-lgtm"
+ },
+ {
+  "issue": 2527,
+  "name": "Pehchan Ai",
+  "id": "pehchan-ai",
+  "package": "com.rajok.pehchanai",
+  "repo": "technicalnihilist-lgtm/pehchan-ai",
+  "cerrado": "2026-11-03",
+  "comentario": "completed",
+  "clave": "com.rajok.pehchanai",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "4fd7bc7|2026-11-03|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2515,
+  "name": "IOS Music",
+  "id": "ios-music",
+  "package": "com.glassplayer.app",
+  "repo": "technicalnihilist-lgtm/ios-music",
+  "cerrado": "2026-11-01",
+  "comentario": "completed",
+  "clave": "com.glassplayer.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "c964a91|2026-11-01|feat: Batch add approved apps",
+   "73947cd|2026-10-31|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2505,
+  "name": "Nova City",
+  "id": "nova-city",
+  "package": "com.novacity.game",
+  "repo": "technicalnihilist-lgtm/nova-city",
+  "cerrado": "2026-11-01",
+  "comentario": "completed",
+  "clave": "com.novacity.game",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "8f9b25e|2026-11-01|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2491,
+  "name": "Liquid Weather",
+  "id": "liquid-weather",
+  "package": "com.liquidweather.app",
+  "repo": "technicalnihilist-lgtm/liquid-weather",
+  "cerrado": "2026-11-01",
+  "comentario": "completed",
+  "clave": "com.liquidweather.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "d4a51d0|2026-11-01|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2490,
+  "name": "Smali Helper Plus",
+  "id": "smali-helper-plus",
+  "package": "com.riyadm.smalihelperplus",
+  "repo": "riyadmondol2006/smali-helper-plus",
+  "cerrado": "2026-11-01",
+  "comentario": "completed",
+  "clave": "com.riyadm.smalihelperplus",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "d4a51d0|2026-11-01|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2489,
+  "name": "Glass Browser Ios",
+  "id": "glass-browser-ios",
+  "package": "com.glass.browser",
+  "repo": "technicalnihilist-lgtm/glass-browser-ios",
+  "cerrado": "2026-11-01",
+  "comentario": "completed",
+  "clave": "com.glass.browser",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "d4a51d0|2026-11-01|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2478,
+  "name": "MISSPipe",
+  "id": "misspipe",
+  "package": "com.missxxx.misspipe",
+  "repo": "",
+  "cerrado": "2026-11-28",
+  "comentario": "completed",
+  "clave": "com.missxxx.misspipe",
+  "historial": [
+   "ce98b23|2026-11-29|Remove MISSPipe listing (adult content, removed on Sarthak order 2026-11-29)",
+   "cc9f470|2026-11-28|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove MISSPipe listing (adult content, removed on Sarthak order 2026-11-29)"
+ },
+ {
+  "issue": 2473,
+  "name": "TagShot",
+  "id": "tagshot",
+  "package": "com.tagshot.app",
+  "repo": "killindodo/tagshot",
+  "cerrado": "2026-11-01",
+  "comentario": "completed",
+  "clave": "com.tagshot.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "d4a51d0|2026-11-01|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2457,
+  "name": "Youtube Ultra",
+  "id": "youtube-ultra",
+  "package": "youtube ultra ",
+  "repo": "chinmays-tanx09/youtube-ultra",
+  "cerrado": "2026-10-31",
+  "comentario": "completed",
+  "clave": "Youtube Ultra",
+  "historial": [
+   "0b6e99c|2026-11-01|Remove Youtube Ultra listing",
+   "55c27c7|2026-10-31|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove Youtube Ultra listing"
+ },
+ {
+  "issue": 2454,
+  "name": "Video Player",
+  "id": "video-player",
+  "package": "com.glassplayer.app",
+  "repo": "technicalnihilist-lgtm/video-player",
+  "cerrado": "2026-10-31",
+  "comentario": "completed",
+  "clave": "com.glassplayer.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "c964a91|2026-11-01|feat: Batch add approved apps",
+   "73947cd|2026-10-31|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2428,
+  "name": "Digipaws",
+  "id": "digipaws",
+  "package": "nethical.digipaws",
+  "repo": "wayyyaw/digipaws",
+  "cerrado": "2026-10-30",
+  "comentario": "completed",
+  "clave": "nethical.digipaws",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "24fcf4d|2026-10-30|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 2414,
+  "name": "Taskfern",
+  "id": "taskfern",
+  "package": "com.riyadmondol2006.taskfern",
+  "repo": "riyadmondol2006/taskfern",
+  "cerrado": "2026-10-29",
+  "comentario": "completed",
+  "clave": "com.riyadmondol2006.taskfern",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "c5776ce|2026-10-29|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2390,
+  "name": "Verify Device Info",
+  "id": "verify-device-info",
+  "package": "com.verifydeviceinfo",
+  "repo": "technicalnihilist-lgtm/verify-device-info",
+  "cerrado": "2026-10-29",
+  "comentario": "completed",
+  "clave": "com.verifydeviceinfo",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "ca47efa|2026-10-29|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2376,
+  "name": "Liquid Reminders",
+  "id": "liquid-reminders",
+  "package": "com.liquid.reminders",
+  "repo": "technicalnihilist-lgtm/liquid-reminders",
+  "cerrado": "2026-11-01",
+  "comentario": "completed",
+  "clave": "com.liquid.reminders",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "011e128|2026-11-01|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2374,
+  "name": "Duo Learning",
+  "id": "duo-learning",
+  "package": "com.duolearning.app",
+  "repo": "technicalnihilist-lgtm/duo-learning",
+  "cerrado": "2026-10-28",
+  "comentario": "completed",
+  "clave": "com.duolearning.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "62c3800|2026-10-28|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2371,
+  "name": "Glass Browser",
+  "id": "glass-browser",
+  "package": "com.nexabrowser.app",
+  "repo": "technicalnihilist-lgtm/glass-browser",
+  "cerrado": "2026-11-01",
+  "comentario": "completed",
+  "clave": "com.nexabrowser.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "011e128|2026-11-01|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2363,
+  "name": "Squeeze Compressor",
+  "id": "squeeze-compressor",
+  "package": "com.squeeze.compressor",
+  "repo": "technicalnihilist-lgtm/squeeze-compressor",
+  "cerrado": "2026-10-28",
+  "comentario": "completed",
+  "clave": "com.squeeze.compressor",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "73976c1|2026-10-28|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2348,
+  "name": "Ios Phone Dialer",
+  "id": "ios-phone-dialer",
+  "package": "com.phone.dialer",
+  "repo": "technicalnihilist-lgtm/ios-phone-dialer",
+  "cerrado": "2026-10-28",
+  "comentario": "completed",
+  "clave": "com.phone.dialer",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "73976c1|2026-10-28|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2343,
+  "name": "Liquid Clock",
+  "id": "liquid-clock",
+  "package": "com.liquidclock.app",
+  "repo": "technicalnihilist-lgtm/liquid-clock",
+  "cerrado": "2026-10-28",
+  "comentario": "completed",
+  "clave": "com.liquidclock.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "73976c1|2026-10-28|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2341,
+  "name": "LiquidTube",
+  "id": "liquidtube",
+  "package": "com.liquidtube.app",
+  "repo": "technicalnihilist-lgtm/liquidtube",
+  "cerrado": "2026-10-27",
+  "comentario": "completed",
+  "clave": "com.liquidtube.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "6df6268|2026-10-27|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2333,
+  "name": "Ios Gallery",
+  "id": "ios-gallery",
+  "package": "com.hubclub.iosgallery",
+  "repo": "technicalnihilist-lgtm/ios-gallery",
+  "cerrado": "2026-10-27",
+  "comentario": "completed",
+  "clave": "com.hubclub.iosgallery",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "6df6268|2026-10-27|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2316,
+  "name": "Portal Digital ",
+  "id": "portal-digital",
+  "package": "com.portal.ao",
+  "repo": "sibemcesar/portaldigital",
+  "cerrado": "2026-10-28",
+  "comentario": "completed",
+  "clave": "com.portal.ao",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "6c238d2|2026-10-28|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 2290,
+  "name": "Orubus App",
+  "id": "orubus-app",
+  "package": "app.orubus.ai",
+  "repo": "orubus-dev/orubus-app",
+  "cerrado": "2026-10-26",
+  "comentario": "completed",
+  "clave": "app.orubus.ai",
+  "historial": [
+   "72656e2|2026-11-27|Fix unavailable apps: remove 9 dead listings (PocketOps, Ai Pro, TypingVault, MFlow, Zaman Mall, HaseebFlix, Virex Music, Lumina Sound, Orubus App), repoint StreamX to StreamXProject/StreamX-Releases, fix Bunny releaseKeyword to apk, clear IronFox githubRepo so the GitLab source is used",
+   "96b4d0c|2026-10-26|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Fix unavailable apps: remove 9 dead listings (PocketOps, Ai Pro, TypingVault, MFlow, Zaman Mall, HaseebFlix, Virex Music, Lumina Sound, Orubus App), repoint StreamX to StreamXProject/StreamX-Releases, fix Bunny releaseKeyword to apk, clear IronFox githubRepo so the GitLab source is used"
+ },
+ {
+  "issue": 2261,
+  "name": "Diller",
+  "id": "diller",
+  "package": "com.diller.app",
+  "repo": "technicalnihilist-lgtm/diller",
+  "cerrado": "2026-10-25",
+  "comentario": "completed",
+  "clave": "com.diller.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "8801c2b|2026-10-25|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2259,
+  "name": "Zaman Mall",
+  "id": "zaman-mall",
+  "package": "zaman.mall.apk",
+  "repo": "itx-adilzaman/zaman-mall",
+  "cerrado": "2026-10-25",
+  "comentario": "completed",
+  "clave": "zaman.mall.apk",
+  "historial": [],
+  "estado": "nunca_entró",
+  "motivo": ""
+ },
+ {
+  "issue": 2216,
+  "name": "Vinyl Player",
+  "id": "vinyl-player",
+  "package": "com.hubclue.vinylplayer",
+  "repo": "technicalnihilist-lgtm/vinyl-player",
+  "cerrado": "2026-10-24",
+  "comentario": "completed",
+  "clave": "com.hubclue.vinylplayer",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "39c90c7|2026-10-24|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2187,
+  "name": "AntennaPod",
+  "id": "antennapod",
+  "package": "de.danoeh.antennapod",
+  "repo": "antennapod/antennapod",
+  "cerrado": "2026-10-24",
+  "comentario": "completed",
+  "clave": "de.danoeh.antennapod",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "fd45503|2026-10-24|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 2179,
+  "name": "Taqwa",
+  "id": "taqwa",
+  "package": "world.taqwa.app",
+  "repo": "mohamedabulgasem/taqwa",
+  "cerrado": "2026-10-24",
+  "comentario": "completed",
+  "clave": "world.taqwa.app",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "fd45503|2026-10-24|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 2176,
+  "name": "Mindustry",
+  "id": "mindustry",
+  "package": "io.anuke.mindustry",
+  "repo": "anuken/mindustry",
+  "cerrado": "2026-10-24",
+  "comentario": "completed",
+  "clave": "io.anuke.mindustry",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "fd45503|2026-10-24|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 2172,
+  "name": "Komi Store",
+  "id": "komi-store",
+  "package": "zed.rainxch.githubstore",
+  "repo": "komi-store/komi-store",
+  "cerrado": "2026-10-23",
+  "comentario": "not_planned",
+  "clave": "zed.rainxch.githubstore",
+  "historial": [
+   "0f9816d|2026-10-23|Remove komi-store (app store, not allowed per store policy)",
+   "a5bb2f8|2026-10-23|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove komi-store (app store, not allowed per store policy)"
+ },
+ {
+  "issue": 2161,
+  "name": "USpot",
+  "id": "uspot",
+  "package": "com.music.spotui.modified",
+  "repo": "rare621/uspot",
+  "cerrado": "2026-10-23",
+  "comentario": "completed",
+  "clave": "com.music.spotui.modified",
+  "historial": [
+   "edbd4f0|2026-11-27|Remove USpot (repo deleted) and EHSAAN QR, Ehsaan Compress, Ehsaan Flow, PDF Chef (no APK in any release)",
+   "a5bb2f8|2026-10-23|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove USpot (repo deleted) and EHSAAN QR, Ehsaan Compress, Ehsaan Flow, PDF Chef (no APK in any release)"
+ },
+ {
+  "issue": 2142,
+  "name": "Music Flow",
+  "id": "music-flow",
+  "package": "com.mflow.music",
+  "repo": "hance-pdv/music-flow",
+  "cerrado": "2026-10-23",
+  "comentario": "completed",
+  "clave": "com.mflow.music",
+  "historial": [
+   "72656e2|2026-11-27|Fix unavailable apps: remove 9 dead listings (PocketOps, Ai Pro, TypingVault, MFlow, Zaman Mall, HaseebFlix, Virex Music, Lumina Sound, Orubus App), repoint StreamX to StreamXProject/StreamX-Releases, fix Bunny releaseKeyword to apk, clear IronFox githubRepo so the GitLab source is used",
+   "dcf21f9|2026-10-23|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Fix unavailable apps: remove 9 dead listings (PocketOps, Ai Pro, TypingVault, MFlow, Zaman Mall, HaseebFlix, Virex Music, Lumina Sound, Orubus App), repoint StreamX to StreamXProject/StreamX-Releases, fix Bunny releaseKeyword to apk, clear IronFox githubRepo so the GitLab source is used"
+ },
+ {
+  "issue": 2137,
+  "name": "Sshborg",
+  "id": "sshborg",
+  "package": "com.sshborg",
+  "repo": "payne1982/sshborg",
+  "cerrado": "2026-10-23",
+  "comentario": "completed",
+  "clave": "com.sshborg",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "dcf21f9|2026-10-23|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 2115,
+  "name": "TwinnDroid",
+  "id": "twinndroid",
+  "package": "com.twinndroid",
+  "repo": "starlightjulie/twinndroid",
+  "cerrado": "2026-10-21",
+  "comentario": "completed",
+  "clave": "com.twinndroid",
+  "historial": [
+   "612126b|2026-10-28|Remove TwinnDroid listing (developer request, issue #2299)",
+   "30ed567|2026-10-21|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove TwinnDroid listing (developer request, issue #2299)"
+ },
+ {
+  "issue": 2108,
+  "name": "Ai Pro",
+  "id": "ai-pro",
+  "package": "ai pro",
+  "repo": "chinmayshastry05-cpu/ai-pro",
+  "cerrado": "2026-10-21",
+  "comentario": "completed",
+  "clave": "Ai Pro",
+  "historial": [
+   "72656e2|2026-11-27|Fix unavailable apps: remove 9 dead listings (PocketOps, Ai Pro, TypingVault, MFlow, Zaman Mall, HaseebFlix, Virex Music, Lumina Sound, Orubus App), repoint StreamX to StreamXProject/StreamX-Releases, fix Bunny releaseKeyword to apk, clear IronFox githubRepo so the GitLab source is used",
+   "30ed567|2026-10-21|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Fix unavailable apps: remove 9 dead listings (PocketOps, Ai Pro, TypingVault, MFlow, Zaman Mall, HaseebFlix, Virex Music, Lumina Sound, Orubus App), repoint StreamX to StreamXProject/StreamX-Releases, fix Bunny releaseKeyword to apk, clear IronFox githubRepo so the GitLab source is used"
+ },
+ {
+  "issue": 2106,
+  "name": "Pulse",
+  "id": "pulse",
+  "package": "com.dev.pulse",
+  "repo": "muthumanikandanb2005-ux/pulse",
+  "cerrado": "2026-10-21",
+  "comentario": "completed",
+  "clave": "com.dev.pulse",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "30ed567|2026-10-21|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2105,
+  "name": "FrostKeys",
+  "id": "frostkeys",
+  "package": "com.orion.frostkeys",
+  "repo": "ashwinsoni-01/frostkeys",
+  "cerrado": "2026-10-21",
+  "comentario": "completed",
+  "clave": "com.orion.frostkeys",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "30ed567|2026-10-21|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 2062,
+  "name": "LibreWolfAndroid",
+  "id": "librewolfandroid",
+  "package": "com.palash.librewolfandroid",
+  "repo": "palashsuryavanshi/librewolfandroid",
+  "cerrado": "2026-10-19",
+  "comentario": "completed",
+  "clave": "com.palash.librewolfandroid",
+  "historial": [
+   "1095cfa|2026-10-26|Remove LibreWolfAndroid listing (developer Palash Suryavanshi requested removal)",
+   "c854da3|2026-10-19|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove LibreWolfAndroid listing (developer Palash Suryavanshi requested removal)"
+ },
+ {
+  "issue": 2060,
+  "name": "PPTSnap (Presentation Viewer)",
+  "id": "pptsnap-presentation-viewer",
+  "package": "hashierholmes.pptsnap.app",
+  "repo": "hashierholmes/pptsnap",
+  "cerrado": "2026-10-19",
+  "comentario": "completed",
+  "clave": "hashierholmes.pptsnap.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "c854da3|2026-10-19|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2042,
+  "name": "NutriFit",
+  "id": "nutrifit",
+  "package": "com.nutribharat.ahaarfit",
+  "repo": "muthumanikandanb2005-ux/nutrifit",
+  "cerrado": "2026-10-18",
+  "comentario": "completed",
+  "clave": "com.nutribharat.ahaarfit",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "918e3ae|2026-10-18|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 2041,
+  "name": "Auratune",
+  "id": "auratune",
+  "package": "https://auratune-vqd1.onrender.com/",
+  "repo": "tanveerahmed9413/auratune",
+  "cerrado": "2026-10-18",
+  "comentario": "completed",
+  "clave": "https://auratune-vqd1.onrender.com/",
+  "historial": [
+   "877ba3f|2026-11-27|Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)",
+   "918e3ae|2026-10-18|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 16 listings with no APK in any release (Auratune, Sshborg, Taqwa, Portal Digital, Digipaws, Open Keychain, Om, Numo, KDE Connect, FrostKeys, AntennaPod, SuntimesWidget, Folio PDF Converter, LLM Hub, Mindustry, Gugal)"
+ },
+ {
+  "issue": 2028,
+  "name": "MiXplorer (Beta)",
+  "id": "com.mixplorer.beta",
+  "package": "",
+  "repo": "",
+  "cerrado": "2026-10-25",
+  "comentario": "not_planned",
+  "clave": "MiXplorer (Beta)",
+  "historial": [],
+  "estado": "nunca_entró",
+  "motivo": ""
+ },
+ {
+  "issue": 1970,
+  "name": "Palleria",
+  "id": "palleria",
+  "package": "com.yunfie.illustia",
+  "repo": "yunfie-twitter/palleria",
+  "cerrado": "2026-10-15",
+  "comentario": "completed",
+  "clave": "com.yunfie.illustia",
+  "historial": [
+   "2eea74f|2026-10-16|Remove Palleria (blacklisted: Pixiv client, adult content)",
+   "84ef26b|2026-10-15|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove Palleria (blacklisted: Pixiv client, adult content)"
+ },
+ {
+  "issue": 1882,
+  "name": "HeyOD",
+  "id": "heyod",
+  "package": "com.nissshh.heyod",
+  "repo": "nissshhdev/heyod",
+  "cerrado": "2026-10-14",
+  "comentario": "completed",
+  "clave": "com.nissshh.heyod",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "857e263|2026-10-02|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 1877,
+  "name": "Plezy",
+  "id": "plezy",
+  "package": "com.edde746.plezy",
+  "repo": "edde746/plezy",
+  "cerrado": "2026-10-12",
+  "comentario": "completed",
+  "clave": "com.edde746.plezy",
+  "historial": [
+   "66b1d27|2026-10-13|Update apps.json",
+   "8ff781a|2026-10-12|feat: Batch add approved apps",
+   "e87196b|2026-10-05|Fix unavailable apps: remove yukimi/plezy, fix untisplus keyword and stayput repo field",
+   "586c0d5|2026-06-17|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Fix unavailable apps: remove yukimi/plezy, fix untisplus keyword and stayput repo field"
+ },
+ {
+  "issue": 1873,
+  "name": "CamPaper",
+  "id": "campaper",
+  "package": "com.nissshh.campaper",
+  "repo": "nissshhdev/campaper",
+  "cerrado": "2026-10-12",
+  "comentario": "completed",
+  "clave": "com.nissshh.campaper",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "8ff781a|2026-10-12|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 1760,
+  "name": "CamPaper",
+  "id": "campaper",
+  "package": "com.nissshh.campaper",
+  "repo": "nissshhdev/campaper",
+  "cerrado": "2026-10-15",
+  "comentario": "completed",
+  "clave": "com.nissshh.campaper",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "8ff781a|2026-10-12|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 1758,
+  "name": "HeyOD",
+  "id": "heyod",
+  "package": "com.nissshh.heyod",
+  "repo": "nissshhdev/heyod",
+  "cerrado": "2026-10-02",
+  "comentario": "completed",
+  "clave": "com.nissshh.heyod",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "857e263|2026-10-02|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 1728,
+  "name": "StreamDekMobile",
+  "id": "streamdekmobile",
+  "package": "net.streamdek.mobile",
+  "repo": "streamdek/streamdekmobile",
+  "cerrado": "2026-09-29",
+  "comentario": "completed",
+  "clave": "net.streamdek.mobile",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "8fbae14|2026-09-29|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 1687,
+  "name": "Sikari",
+  "id": "sikari",
+  "package": "com.killindodo.sikari",
+  "repo": "killindodo/sikari",
+  "cerrado": "2026-09-25",
+  "comentario": "completed",
+  "clave": "com.killindodo.sikari",
+  "historial": [
+   "7630858|2026-10-05|Remove dead apps and fix release keywords for unavailable apps",
+   "e2399d4|2026-09-25|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove dead apps and fix release keywords for unavailable apps"
+ },
+ {
+  "issue": 1671,
+  "name": "Linux Continuity",
+  "id": "linux-continuity",
+  "package": "com.killindodo.linuxcontinuity",
+  "repo": "killindodo/linux-continuity",
+  "cerrado": "2026-09-21",
+  "comentario": "completed",
+  "clave": "com.killindodo.linuxcontinuity",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "af1336f|2026-09-21|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 1656,
+  "name": "Pinion",
+  "id": "pinion",
+  "package": "com.killindodo.printserver",
+  "repo": "killindodo/pinion",
+  "cerrado": "2026-09-21",
+  "comentario": "completed",
+  "clave": "com.killindodo.printserver",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "af1336f|2026-09-21|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 1593,
+  "name": "SWAR Music",
+  "id": "swar-music",
+  "package": "com.skt.swaemusic",
+  "repo": "sumitkumartiwari19-sudo/swar-music",
+  "cerrado": "2026-09-30",
+  "comentario": "completed",
+  "clave": "com.skt.swaemusic",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "f9d34d9|2026-09-30|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 1580,
+  "name": "ScreenSeek",
+  "id": "screenseek",
+  "package": "hh.screenseek.app",
+  "repo": "hashierholmes/screenseek",
+  "cerrado": "2026-09-08",
+  "comentario": "completed",
+  "clave": "hh.screenseek.app",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "31124de|2026-09-08|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 1557,
+  "name": "PlayTorrioV3",
+  "id": "playtorriov3",
+  "package": "com.example.playtorrio",
+  "repo": "ayman708-ux/playtorriov3",
+  "cerrado": "2026-09-02",
+  "comentario": "completed",
+  "clave": "com.example.playtorrio",
+  "historial": [
+   "a8317ba|2026-10-12|Remove PlayTorrioV3 and Anilab Mod (source repos deleted)",
+   "6a48b2a|2026-09-02|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove PlayTorrioV3 and Anilab Mod (source repos deleted)"
+ },
+ {
+  "issue": 1555,
+  "name": "SKT Flow",
+  "id": "skt-flow",
+  "package": "com.aistudio.sktflow.music",
+  "repo": "sumitkumartiwari19-sudo/skt-flow",
+  "cerrado": "2026-09-29",
+  "comentario": "completed",
+  "clave": "com.aistudio.sktflow.music",
+  "historial": [
+   "f10e652|2026-11-16|Remove 41 AI slop apps from the catalog",
+   "8fbae14|2026-09-29|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove 41 AI slop apps from the catalog"
+ },
+ {
+  "issue": 1554,
+  "name": "Goodtime",
+  "id": "goodtime",
+  "package": "com.apps.adrcotfas.goodtime",
+  "repo": "adrcotfas/goodtime",
+  "cerrado": "2026-08-31",
+  "comentario": "completed",
+  "clave": "com.apps.adrcotfas.goodtime",
+  "historial": [
+   "7630858|2026-10-05|Remove dead apps and fix release keywords for unavailable apps",
+   "3302884|2026-08-31|feat: Batch add approved apps"
+  ],
+  "estado": "quitada_a_proposito",
+  "motivo": "Remove dead apps and fix release keywords for unavailable apps"
+ }
+]
