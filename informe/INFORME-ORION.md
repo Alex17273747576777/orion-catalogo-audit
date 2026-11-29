@@ -189,6 +189,49 @@ Las 2 542 están en `datos/ranking.json` filtrado por `datos/propuesta-politica.
 con la columna que dice si ya tienen ficha vigente en el archivo de la casa (207 la tienen): es el
 trabajo pendiente, no el entregado.
 
+## Las 20 fichas con el paquete roto: 17 tienen arreglo medido
+
+De las 20 fichas Android/TV cuyo `packageName` no es un paquete, 17 se pueden corregir sin
+adivinar nada. Herramienta: `herramientas/10_reparar_paquetes.py`. Resultado en
+`datos/paquetes-reparados.json` y, listo para aplicar, `datos/apps-parche.json`.
+
+| ficha | lo que había | lo que es | cómo se sabe |
+| :-- | :-- | :-- | :-- |
+| birday | `app:Birday package:com.minar.birday Launcher:…` | `com.minar.birday` | ya estaba en la cadena (salida de `aapt`) |
+| duckassist | `` `org.woheller69.gptassist` `` | `org.woheller69.gptassist` | comillas invertidas |
+| telegram-monet | `TgMonet Theme com.c3r5b8.telegram_monet` | `com.c3r5b8.telegram_monet` | ya estaba en la cadena |
+| duorhythm | `com.duorhythm.app\ncom.duorhythm.app` | `com.duorhythm.app` | repetido con salto de línea |
+| birthdawn | `deve.luca.birthdawn\ndeve.luca.birthdawn` | `deve.luca.birthdawn` | idem |
+| revera | `com. revera. app` | `com.revera.app` | espacios alrededor de los puntos |
+| atmosplayer | `com. buddyapps.atmosplayer` | `com.buddyapps.atmosplayer` | idem |
+| vetro | `app-release.apk` | `com.phnem.vetro` | **medido en el APK** (v3.6.6, arm64) |
+| voice-recorder | una URL de paquetes de GitHub | `org.fossify.voicerecorder` | **medido** (v1.7.5) |
+| music-assistant-mobile-app | `music-assistant` | `io.music_assistant.client` | **medido** (v0.18.0) |
+| resellio | `app-debug` | `it.resellio.app` | **medido** (v1.10, aviso: es una build `debug`) |
+| vlessforu | `v1.*.0.apk` | `com.vlessforu.vpn.debug` | **medido** (v2.1.0, aviso: `debug`) |
+| chogan | `io.github.choganhq.chogan-0.20.0.apk` | `io.github.choganhq.chogan` | **medido** (v1.2.0) |
+| pixel-calculator | `PixelCalculator v1.3.0` | `com.pixelcalc.app` | **medido** (v1.4) |
+| tvos-launcher | `tvOS-Launcher-v2.0.2.apk` | `com.techgenius.tvoslauncher` | **medido** (v2.3.0) |
+| smooth-app | `openfoodfacts-main_fdroid-v4.18.1.apk` | `org.openfoodfacts.scanner` | **medido** (v4.24.0, se eligió la build F-Droid) |
+| aniverse-release | `Aniverse` | `com.aniverse.app` | **medido** (v2.2.1) |
+
+Las otras tres **no tienen arreglo de paquete porque el problema es otro**:
+
+- **`relay`** está marcada como Android y sus releases traen `.exe`, `.dmg`, `.deb` y `.rpm`:
+  es una app de escritorio mal clasificada. Hay que cambiar `platform`, no el paquete.
+- **`net-merge`** publica `.pkg.tar.zst` y `.rpm` (paquetes de Arch y Fedora): tampoco es Android.
+  (Y lo que sí publica con extensión `.apk` es un paquete de Arch renombrado: bajé los 5,8 MB y
+  el banco dijo `no es un ZIP`. Descargar no es lo mismo que tener un APK.)
+- **`ehsaanplay`** no publica ningún adjunto en su última release.
+
+Aplicar el parche deja la compuerta C2 en **20 → 3** y no rompe nada más (`verificar_catalogo.py
+--parche datos/apps-parche.json`: los 11 paquetes repetidos siguen siendo los mismos 11, ninguno
+nuevo). Los 17 paquetes medidos llevan su `sha256` y su URL en `datos/paquetes-reparados.json`.
+
+**Qué cambiaría en `apps.json`, y por qué no lo he hecho yo:** el arreglo de las 17 fichas son
+17 líneas de un JSON de 1 747 fichas. Meterse en el catálogo de otro para eso es más ruido que
+ayuda; va como parche aplicable en el PR y decide el mantenedor.
+
 ## Estado de la lista actual (lo que sobra y lo que ya no tiene fuente)
 
 Medido hoy con `infra/frescura_catalogo.py` sobre las **1 747 fichas** de `apps.json`, cruzadas
@@ -244,12 +287,13 @@ python3 herramientas/06_ranking.py                   # 3 492 únicos, puntuados 
 GH_TOKEN=… python3 herramientas/07_probar_apks.py    # descarga y mide cada APK propuesto
 python3 herramientas/08_propuesta.py                 # escribe el JSON en el formato del bot
 python3 herramientas/09_politica.py --explicar       # las reglas del mantenedor como filtros (17)
+python3 herramientas/10_reparar_paquetes.py --descargar  # mide el paquete real de las 17 fichas rotas
 # compuertas de contenido: comparar contra el baseline, o reescribirlo si el catalogo cambia a proposito
 python3 infra/verificar_catalogo.py --catalogo /ruta/apps.json --baseline infra/catalogo-baseline.json
 python3 infra/verificar_catalogo.py --catalogo /ruta/apps.json --guardar-baseline infra/catalogo-baseline.json
 python3 infra/frescura_catalogo.py --catalogo /ruta/apps.json \
         --fuentes datos/orion-fuentes.json --limite 71   # fuentes muertas, sin red
-python3 -m unittest discover -s pruebas              # 20 pruebas, y muerden
+python3 -m unittest discover -s pruebas              # 30 pruebas, y muerden
 ```
 
 Datos crudos en `datos/`: `appteka-open-source.json` (28 MB), `cruce.json`, `medidos.json`, `orion-fuentes.json`, `ranking.json`, `pruebas-apk.json`, `pruebas-perdidas.json`, `propuesta-apps.json`.

@@ -90,3 +90,19 @@ test("--guardar-baseline escribe las claves que la compuerta luego compara", () 
   // y con ese fichero, la misma pasada tiene que salir limpia
   assert.strictEqual(corre(["--catalogo", f, "--baseline", b]).status, 0, "ida y vuelta");
 });
+
+test("--parche corrige fichas sin subir apps.json entero", () => {
+  // El caso real: 20 fichas Android con el nombre del archivo en vez del paquete. El parche se
+  // aplica en memoria y la compuerta tiene que ver la mejora (de 1 fallo C2 a 0).
+  const d = fs.mkdtempSync(path.join(os.tmpdir(), "cat-"));
+  const f = path.join(d, "apps.json");
+  const p = path.join(d, "parche.json");
+  const rota = { id: "x", name: "X", category: "Utility", platform: "Android", version: "1",
+    icon: "https://x/i.png", githubRepo: "Acme/X", packageName: "X-release.apk" };
+  fs.writeFileSync(f, JSON.stringify([rota]));
+  assert.strictEqual(corre(["--catalogo", f]).status, 1, "la ficha rota falla C2");
+  fs.writeFileSync(p, JSON.stringify([{ ...rota, packageName: "com.acme.x" }]));
+  assert.strictEqual(corre(["--catalogo", f, "--parche", p]).status, 0, "con parche pasa");
+  assert.strictEqual(JSON.parse(fs.readFileSync(f, "utf8"))[0].packageName, "X-release.apk",
+    "el catálogo original no se toca");
+});

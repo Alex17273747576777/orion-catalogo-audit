@@ -41,10 +41,14 @@ El PR con el arreglo del flujo: **RookieEnough/Orion-Data#3698**.
 | 07 | Descarga la última release y pasa el banco; verifica el SHA-256 contra el `digest` | `datos/pruebas-apk.json` |
 | 08 | Escribe la propuesta en el **formato exacto** que acepta el bot de Orión | `datos/propuesta-apps.json` |
 | 09 | Las reglas con las que el mantenedor retira apps (P1–P5), convertidas en filtros con recuento | `datos/propuesta-politica.json` |
+| 10 | Arregla las fichas cuyo `packageName` no es un paquete: 7 recortando la cadena, 10 midiendo el APK real | `datos/paquetes-reparados.json`, `datos/apps-parche.json` |
 
 Y en `infra/`, lo que va al PR #3698: `procesar_envios.js` (la lógica de los dos flujos, con
 12 pruebas), `verificar_catalogo.py` (compuertas de contenido con baseline), `frescura_catalogo.py`
 (fuentes vivas, archivadas, borradas y sin release, sin red) y las pruebas.
+
+`scripts/verificar_catalogo.py` acepta `--parche` para medir una corrección sin tocar `apps.json`,
+y `--guardar-baseline` para escribir el baseline con las claves que luego compara.
 
 `pruebas/test_informe_cifras.py` es la prueba que evita lo que ya pasó una vez: el informe decía
 **19 apps** mientras el JSON tenía **17**. Recalcula cada cifra que el informe afirma —tamaño de la
@@ -82,7 +86,7 @@ python3 herramientas/06_ranking.py
 GH_TOKEN=… python3 herramientas/07_probar_apks.py     # descarga y mide cada APK
 python3 herramientas/08_propuesta.py
 python3 herramientas/09_politica.py --explicar         # P1–P5 sobre las 3 492 candidatas
-python3 -m unittest discover -s pruebas               # 20 pruebas: banco de APK, frescura y cifras
+python3 -m unittest discover -s pruebas               # 30 pruebas: banco de APK, frescura, cifras y parche
 node --test infra/                                    # flujos de envío
 ```
 

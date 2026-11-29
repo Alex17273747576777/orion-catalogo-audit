@@ -123,11 +123,29 @@ def revisar(apps: list[dict]) -> tuple[Counter, dict[str, list], dict[str, list]
     return cuenta, fallos, avisos
 
 
+def resumir(v):
+    """Un ejemplo legible. Un icono en base64 de 6 KB no es un ejemplo, es un muro."""
+    if isinstance(v, dict):
+        partes = []
+        for k, x in v.items():
+            if isinstance(x, str) and len(x) > 48:
+                x = x[:45] + "…"
+            partes.append(f"{k}: {x}")
+        return "{" + ", ".join(partes) + "}"
+    if isinstance(v, str) and len(v) > 90:
+        return v[:87] + "…"
+    return v
+
+
 def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--catalogo", default=str(CATALOGO))
     ap.add_argument("--resumen", action="store_true")
     ap.add_argument("--baseline", help="JSON con los recuentos de una pasada anterior")
+    ap.add_argument("--parche", metavar="JSON",
+                    help="JSON con fichas corregidas (por `id`) que se aplican antes de medir. "
+                         "Sirve para responder «¿cuánto mejora el catálogo si aplico esto?» sin "
+                         "tocar apps.json.")
     ap.add_argument("--guardar-baseline", metavar="RUTA",
                     help="escribe los recuentos de esta pasada para usarlos como suelo. "
                          "No combinarlo con --baseline en la misma ejecución: un fichero que "
@@ -136,6 +154,10 @@ def main(argv: list[str]) -> int:
     args = ap.parse_args(argv[1:])
 
     apps = cargar(Path(args.catalogo))
+    if args.parche:
+        correcciones = {f["id"]: f for f in json.loads(Path(args.parche).read_text(encoding="utf-8"))}
+        apps = [correcciones.get(a.get("id"), a) for a in apps]
+        print(f"parche aplicado: {len(correcciones)} fichas de {Path(args.parche).name}")
     cuenta, fallos, avisos = revisar(apps)
 
     print(f"{Path(args.catalogo).name}: {cuenta['fichas']} fichas · "
@@ -147,7 +169,7 @@ def main(argv: list[str]) -> int:
         for clase, lista in sorted(fallos.items(), key=lambda kv: -len(kv[1])):
             print(f"  {len(lista):5}  {clase}")
             for ejemplo in lista[:3]:
-                print(f"         p. ej. {ejemplo}")
+                print(f"         p. ej. {resumir(ejemplo)}")
         if avisos:
             print("  avisos (no rompen la compuerta):")
             for clase, lista in sorted(avisos.items(), key=lambda kv: -len(kv[1])):

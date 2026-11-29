@@ -1,0 +1,490 @@
+[
+ {
+  "id": "lively",
+  "nombre": "Lively Wallpaper",
+  "plataforma": "PC",
+  "antes": "9NTM2QC6QWS7",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "winutil",
+  "nombre": "Chris Titus Tech's WinUtil",
+  "plataforma": "PC",
+  "antes": "WinUtil",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "keepassxc",
+  "nombre": "KeePassXC",
+  "plataforma": "PC",
+  "antes": "KeePassXC",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "gimp",
+  "nombre": "GIMP",
+  "plataforma": "PC",
+  "antes": "GIMP",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "qbittorrent",
+  "nombre": "qBittorrent",
+  "plataforma": "PC",
+  "antes": "qBittorrent",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "crystaldiskinfo",
+  "nombre": "CrystalDiskInfo",
+  "plataforma": "PC",
+  "antes": "CrystalDiskInfo",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "coretemp",
+  "nombre": "Core Temp",
+  "plataforma": "PC",
+  "antes": "CoreTemp",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "shotcut",
+  "nombre": "Shotcut",
+  "plataforma": "PC",
+  "antes": "9PLNFFL3P6LR",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "winscp",
+  "nombre": "WinSCP",
+  "plataforma": "PC",
+  "antes": "WinSCP",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "libreoffice",
+  "nombre": "LibreOffice",
+  "plataforma": "PC",
+  "antes": "LibreOffice",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "chocolatey",
+  "nombre": "Chocolatey",
+  "plataforma": "PC",
+  "antes": "choco",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "ninite",
+  "nombre": "Ninite",
+  "plataforma": "PC",
+  "antes": "Ninite Installer",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "scoop",
+  "nombre": "Scoop",
+  "plataforma": "PC",
+  "antes": "Scoop",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "clamwin",
+  "nombre": "ClamWin Free Antivirus",
+  "plataforma": "PC",
+  "antes": "ClamWin",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "droidcam",
+  "nombre": "DroidCam (PC Client)",
+  "plataforma": "PC",
+  "antes": "DroidCam Client",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "obs",
+  "nombre": "OBS Studio",
+  "plataforma": "PC",
+  "antes": "OBS-Studio",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "nanazip",
+  "nombre": "NanaZip",
+  "plataforma": "PC",
+  "antes": "9N8G7TSCL18R",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "sumatrapdf",
+  "nombre": "Sumatra PDF",
+  "plataforma": "PC",
+  "antes": "SumatraPDF",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "clover",
+  "nombre": "Clover",
+  "plataforma": "PC",
+  "antes": "Clover",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "throttlestop",
+  "nombre": "ThrottleStop",
+  "plataforma": "PC",
+  "antes": "ThrottleStop",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "resourcehacker",
+  "nombre": "Resource Hacker™",
+  "plataforma": "PC",
+  "antes": "ResourceHacker",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "processtamer",
+  "nombre": "Process Tamer",
+  "plataforma": "PC",
+  "antes": "ProcessTamer",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "birday",
+  "nombre": "birday",
+  "plataforma": "Android",
+  "antes": "app:Birday package:com.minar.birday Launcher:com.minar.birday.activities.MainActivity",
+  "despues": "com.minar.birday",
+  "como": "de_texto",
+  "nota": "el paquete ya estaba en la cadena"
+ },
+ {
+  "id": "duckassist",
+  "nombre": "duckAssist",
+  "plataforma": "Android",
+  "antes": "`org.woheller69.gptassist`",
+  "despues": "org.woheller69.gptassist",
+  "como": "de_texto",
+  "nota": "el paquete ya estaba en la cadena"
+ },
+ {
+  "id": "vetro",
+  "nombre": "Vetro",
+  "plataforma": "Android",
+  "antes": "app-release.apk",
+  "despues": "com.phnem.vetro",
+  "como": "medido_en_apk",
+  "paquete": "com.phnem.vetro",
+  "version": "v3.6.6-Stable",
+  "abis": [
+   "arm64-v8a"
+  ],
+  "archivo": "vetro-arm64-v8a.apk",
+  "sha256": "e0d68add73516d4193c97343dfd22e1dbff518914b224b6b9d32fc535186cfb8",
+  "url": "https://github.com/Phnem/Vetro/releases/download/v3.6.6-Stable/vetro-arm64-v8a.apk",
+  "bytes": 43898662,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "de_cache": true
+ },
+ {
+  "id": "voice-recorder",
+  "nombre": "Voice Recorder",
+  "plataforma": "Android",
+  "antes": "https://github.com/orgs/FossifyOrg/packages?repo_name=Voice-Recorder",
+  "despues": "org.fossify.voicerecorder",
+  "como": "medido_en_apk",
+  "paquete": "org.fossify.voicerecorder",
+  "version": "1.7.5",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "archivo": "voicerecorder-22-foss-release.apk",
+  "sha256": "4327681aa24a272d85b900344009ea9f4c04f2414e18eb2686c7ebf332a22d78",
+  "url": "https://github.com/FossifyOrg/Voice-Recorder/releases/download/1.7.5/voicerecorder-22-foss-release.apk",
+  "bytes": 7309028,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "de_cache": true
+ },
+ {
+  "id": "telegram-monet",
+  "nombre": "Telegram Monet",
+  "plataforma": "Android",
+  "antes": "TgMonet Theme com.c3r5b8.telegram_monet",
+  "despues": "com.c3r5b8.telegram_monet",
+  "como": "de_texto",
+  "nota": "el paquete ya estaba en la cadena"
+ },
+ {
+  "id": "music-assistant-mobile-app",
+  "nombre": "Music Assistant Mobile App",
+  "plataforma": "Android",
+  "antes": "music-assistant",
+  "despues": "io.music_assistant.client",
+  "como": "medido_en_apk",
+  "paquete": "io.music_assistant.client",
+  "version": "0.18.0",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86",
+   "x86_64"
+  ],
+  "archivo": "music-assistant-0.18.0.apk",
+  "sha256": "1b421a63b373e5bd895aa415fc0bbfc8c429e36d9c96b07e78d6311738dc71a4",
+  "url": "https://github.com/music-assistant/mobile-app/releases/download/android-v0.18.0/music-assistant-0.18.0.apk",
+  "bytes": 73114247,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "de_cache": true
+ },
+ {
+  "id": "resellio",
+  "nombre": "Resellio",
+  "plataforma": "Android",
+  "antes": "app-debug",
+  "despues": "it.resellio.app",
+  "como": "medido_en_apk",
+  "paquete": "it.resellio.app",
+  "version": "1.10",
+  "abis": [],
+  "archivo": "app-debug.apk",
+  "sha256": "514b703455fc56392f12b94e72987f8a9d73a4675f18b7af5a6e8ec4e001987a",
+  "url": "https://github.com/giuseppelia890-tech/resellio/releases/download/v1.10/app-debug.apk",
+  "bytes": 4219133,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "de_cache": true
+ },
+ {
+  "id": "vlessforu",
+  "nombre": "Vlessforu",
+  "plataforma": "Android",
+  "antes": "v1.*.0.apk",
+  "despues": "com.vlessforu.vpn.debug",
+  "como": "medido_en_apk",
+  "paquete": "com.vlessforu.vpn.debug",
+  "version": "2.1.0",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86_64"
+  ],
+  "archivo": "v2.1.0.apk",
+  "sha256": "c6c766f76b06edda6c62a530f01ca5cd967fe05a85eee2754636f46a5a985d79",
+  "url": "https://github.com/bobrinaw/vlessforu/releases/download/Client/v2.1.0.apk",
+  "bytes": 44404870,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "de_cache": true
+ },
+ {
+  "id": "duorhythm",
+  "nombre": "DuoRhythm",
+  "plataforma": "Android",
+  "antes": "com.duorhythm.app\ncom.duorhythm.app",
+  "despues": "com.duorhythm.app",
+  "como": "de_texto",
+  "nota": "el paquete ya estaba en la cadena"
+ },
+ {
+  "id": "chogan",
+  "nombre": "Chogan",
+  "plataforma": "Android",
+  "antes": "io.github.choganhq.chogan-0.20.0.apk",
+  "despues": "io.github.choganhq.chogan",
+  "como": "medido_en_apk",
+  "paquete": "io.github.choganhq.chogan",
+  "version": "1.2.0",
+  "abis": [],
+  "archivo": "io.github.choganhq.chogan-1.2.0.apk",
+  "sha256": "bfd8ef7478725c92ea7b6e66631f8be4d38fb0da4878b84bc3fadef66eb16a25",
+  "url": "https://github.com/choganhq/chogan/releases/download/v1.2.0/io.github.choganhq.chogan-1.2.0.apk",
+  "bytes": 6528165,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "de_cache": true
+ },
+ {
+  "id": "pixel-calculator",
+  "nombre": "Pixel Calculator",
+  "plataforma": "Android",
+  "antes": "PixelCalculator v1.3.0",
+  "despues": "com.pixelcalc.app",
+  "como": "medido_en_apk",
+  "paquete": "com.pixelcalc.app",
+  "version": "1.4",
+  "abis": [],
+  "archivo": "PixelCalculator.apk",
+  "sha256": "3ca729930a0ca6140f0d16c2d0d772d65f4aebf27755922b9ba2740ffdae9b57",
+  "url": "https://github.com/Haroon07-sys/pixel-calculator/releases/download/v1.4.0/PixelCalculator.apk",
+  "bytes": 111924,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "de_cache": true
+ },
+ {
+  "id": "birthdawn",
+  "nombre": "Birthdawn",
+  "plataforma": "Android",
+  "antes": "deve.luca.birthdawn\ndev.luca.birthdawn",
+  "despues": "deve.luca.birthdawn",
+  "como": "de_texto",
+  "nota": "el paquete ya estaba en la cadena"
+ },
+ {
+  "id": "ehsaanplay",
+  "nombre": "Ehsaanplay",
+  "plataforma": "Android",
+  "antes": "ehsaanplay-beta.apk",
+  "como": "sin_apk",
+  "error": "límite de la API agotado"
+ },
+ {
+  "id": "tvos-launcher",
+  "nombre": "TvOS Launcher",
+  "plataforma": "Android",
+  "antes": "tvOS-Launcher-v2.0.2.apk",
+  "despues": "com.techgenius.tvoslauncher",
+  "como": "medido_en_apk",
+  "paquete": "com.techgenius.tvoslauncher",
+  "version": "2.3.0",
+  "abis": [],
+  "archivo": "tvOS-Launcher-v2.3.0.apk",
+  "sha256": "6f37621fbb06a78800b09c60731790721f4e16ae54676c41e90d071db8e0d41a",
+  "url": "https://github.com/techgenius1/tvOS-Launcher/releases/download/v2.3.0/tvOS-Launcher-v2.3.0.apk",
+  "bytes": 7181955,
+  "firma": {
+   "v1": true,
+   "v2": true,
+   "v3": true,
+   "alguna": true
+  },
+  "de_cache": true
+ },
+ {
+  "id": "smooth-app",
+  "nombre": "OpenFoodFacts",
+  "plataforma": "Android",
+  "antes": "openfoodfacts-main_fdroid-v4.18.1.apk",
+  "despues": "org.openfoodfacts.scanner",
+  "como": "medido_en_apk",
+  "paquete": "org.openfoodfacts.scanner",
+  "version": "4.24.0",
+  "abis": [
+   "arm64-v8a",
+   "armeabi-v7a",
+   "x86_64"
+  ],
+  "archivo": "openfoodfacts-main_fdroid-v4.24.0.apk",
+  "sha256": "8e61789560692d1be570df29c5d1d36a04ee2f8eacdce48e3a7bd88a277b210c",
+  "url": "https://github.com/openfoodfacts/smooth-app/releases/download/v4.24.0/openfoodfacts-main_fdroid-v4.24.0.apk",
+  "bytes": 130304708,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "de_cache": true
+ },
+ {
+  "id": "revera",
+  "nombre": "Revera",
+  "plataforma": "Android",
+  "antes": "com. revera. app",
+  "despues": "com.revera.app",
+  "como": "de_texto",
+  "nota": "el paquete ya estaba en la cadena"
+ },
+ {
+  "id": "net-merge",
+  "nombre": "net merge",
+  "plataforma": "Android",
+  "antes": "Net-Merge",
+  "como": "sin_apk",
+  "error": "límite de la API agotado"
+ },
+ {
+  "id": "lockscreengtf",
+  "nombre": "Lockscreengtf",
+  "plataforma": "pc",
+  "antes": "LockscreenGIF",
+  "como": "no aplica (PC: el campo es un id de tienda, no un paquete Android)"
+ },
+ {
+  "id": "relay",
+  "nombre": "Relay",
+  "plataforma": "Android",
+  "antes": "Relay-1.0.9.exe",
+  "como": "sin_apk",
+  "error": "límite de la API agotado"
+ },
+ {
+  "id": "aniverse-release",
+  "nombre": "Aniverse Release",
+  "plataforma": "Android",
+  "antes": "Aniverse",
+  "despues": "com.aniverse.app",
+  "como": "medido_en_apk",
+  "paquete": "com.aniverse.app",
+  "version": "2.2.1",
+  "abis": [],
+  "archivo": "Aniverse-v2.2.1-release.apk",
+  "sha256": "366d6e46253e9774526c7bd5512291c4c96cdd17cf4faa96e075d5e14d484a73",
+  "url": "https://github.com/Mahfooz9835648120/aniverse-release/releases/download/v2.2.1/Aniverse-v2.2.1-release.apk",
+  "bytes": 14213147,
+  "firma": {
+   "v1": false,
+   "v2": true,
+   "v3": false,
+   "alguna": true
+  },
+  "de_cache": true
+ },
+ {
+  "id": "atmosplayer",
+  "nombre": "Atmosplayer",
+  "plataforma": "Android",
+  "antes": "com. buddyapps.atmosplayer",
+  "despues": "com.buddyapps.atmosplayer",
+  "como": "de_texto",
+  "nota": "el paquete ya estaba en la cadena"
+ }
+]

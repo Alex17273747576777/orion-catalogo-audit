@@ -98,6 +98,30 @@ class CifrasDelInforme(unittest.TestCase):
             self.assertIsNotNone(fila, f"el informe no da cifra de {motivo}")
             self.assertEqual(int(fila.group(1)), n, f"{motivo}")
 
+    def test_el_parche_de_paquetes_cuadra(self):
+        rep = carga("paquetes-reparados.json")
+        parche = carga("apps-parche.json")
+        corregidas = [f for f in rep if f.get("despues")]
+        self.assertEqual(len(corregidas), len(parche),
+                         "el informe dice 17 arregladas: coincide con el parche")
+        self.assertIn("20 fichas Android/TV cuyo `packageName` no es un paquete, 17 se pueden",
+                      self.texto)
+        # cada paquete medido tiene que llevar su sha256; un paquete sin prueba no entra
+        for f in rep:
+            if f.get("como") == "medido_en_apk":
+                self.assertTrue(f.get("sha256"), f"{f['id']} sin sha256")
+                self.assertTrue(f.get("url"), f"{f['id']} sin url")
+        # y el parche no puede introducir un paquete que ya esté en otra ficha
+        apps = self.apps
+        del_parche = {f["id"] for f in parche}
+        usados = {}
+        for a in apps:
+            if a.get("packageName") and a["id"] not in del_parche:
+                usados.setdefault(a["packageName"], set()).add(a["id"])
+        for f in parche:
+            otros = usados.get(f.get("packageName"), set())
+            self.assertEqual(otros, set(), f"{f['id']} repetiría {f['packageName']} con {otros}")
+
     def test_no_quedan_restos_de_la_version_de_19(self):
         self.assertNotIn("Droid-ify | 7 832", self.texto, "la tabla sigue teniendo Droid-ify")
         self.assertNotIn("Appteka | 1 474", self.texto, "la tabla sigue teniendo Appteka")
