@@ -190,6 +190,6 @@ Datos crudos en `datos/`: `appteka-open-source.json` (28 MB), `cruce.json`, `med
 | Arreglo de los flujos | https://github.com/RookieEnough/Orion-Data/pull/3698 |
 | Fork de Orion-Data | https://github.com/Alex17273747576777/Orion-Data |
 
-Estado del PR #3698 a 29-11 18:20 AST: **abierto**, 1 commit, +697 −91, `mergeable_state:
+Estado del PR #3698 a 29-11 18:25 AST: **abierto**, 2 commits, +762 −91, `mergeable_state:
 unstable` y la CI en **`action_required`** — GitHub pide al mantenedor que apruebe la ejecución
 de los workflows de un contribuidor nuevo. No es un fallo del cambio y no depende de mí.
