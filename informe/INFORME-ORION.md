@@ -338,3 +338,20 @@ Datos crudos en `datos/`: `appteka-open-source.json` (28 MB), `cruce.json`, `med
 Estado del PR #3698 a 29-11 18:25 AST: **abierto**, 2 commits, +762 −91, `mergeable_state:
 unstable` y la CI en **`action_required`** — GitHub pide al mantenedor que apruebe la ejecución
 de los workflows de un contribuidor nuevo. No es un fallo del cambio y no depende de mí.
+
+---
+
+## Corte del 30 de noviembre · estado verificado de los diecisiete envíos
+
+Comprobado hoy con `GET` a la API de GitHub, uno por uno, y guardado en `datos/issues-abiertos.json`:
+
+- **17 de 17 issues siguen `open`.**
+- **0 de 17 llevan etiqueta**, y en particular **0 llevan `approved`**: la retirada que se pidió el
+  29-nov se completó. El bot de la tienda no los ha recogido, y con razón: su flujo solo se dispara a
+  mano (`workflow_dispatch`), así que no hay nada que esperar en automático.
+- **0 comentarios** en los diecisiete. El mantenedor no ha respondido todavía, y no se le ha insistido:
+  la política de esta casa es abrir, medir y esperar.
+- **PR #3698**: `open`, `mergeable_state: unstable`, sin fusionar. Sigue en manos del mantenedor.
+
+Lo que eso significa, sin adornos: el trabajo está entregado y en espera. Ni aprobado ni rechazado.
+La cifra de 0 aprobaciones de las 22:00 AST del 29 se confirma a las 02:30 UTC del 30.
