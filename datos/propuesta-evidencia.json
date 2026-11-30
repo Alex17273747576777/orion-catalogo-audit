@@ -279,7 +279,7 @@
   }
  },
  {
-  "id": "轻小说文库",
+  "id": "wenku8",
   "name": "轻小说文库",
   "description": "轻小说文库 (Wenku8.com) 安卓版第三方公益App，始于2014年的初版Material Design风格、非盈利、Play Store上安装包最小的轻小说阅读器 (light novel reader)。目前网站的API由于被大量滥用，已更新成我自己架的 Cloudflare Worker API 中继节点，不然的话网站关闭API就全军覆没了。",
   "icon": "https://avatars.githubusercontent.com/u/5752560?v=4",

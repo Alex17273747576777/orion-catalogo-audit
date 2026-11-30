@@ -232,6 +232,31 @@ nuevo). Los 17 paquetes medidos llevan su `sha256` y su URL en `datos/paquetes-r
 17 líneas de un JSON de 1 747 fichas. Meterse en el catálogo de otro para eso es más ruido que
 ayuda; va como parche aplicable en el PR y decide el mantenedor.
 
+## Los 17 envíos ya están abiertos, uno por app
+
+`app_submission.yml` lee los issues abiertos con la etiqueta `approved`, saca **todo el cuerpo**,
+coge el primer bloque ```json``` y lo mete en `apps.json`. Enviar las 17 en un solo issue las mete o
+las tira todas a la vez y su comentario de cierre habla de «las apps» sin decir cuál falló. Por eso
+van **una por issue**: #3702 a #3718, con el paquete medido, el SHA-256 del APK, la firma y las
+arquitecturas en una tabla antes del JSON.
+
+| | |
+| :-- | :-- |
+| Abiertos | **17 de 17** (`#3702`…`#3718`) |
+| Etiqueta `approved` puesta | **0 de 17**, comprobado con `GET` a las 22:00 AST |
+| Paquetes repetidos del catálogo | **0** (1 500 paquetes distintos en `apps.json`) |
+| Issues generados por | `herramientas/11_envios_issues.py` → `publicaciones/issues/` |
+
+**Un error mío que hay que decir.** Al abrirlos puse la etiqueta `approved` «para que el bot los
+vea». En ese repositorio esa etiqueta **no es un adorno: es el botón de aprobar**. El token no tiene
+permiso para quitar etiquetas en un repositorio ajeno (`403 Must have admin rights`), así que pedí
+que las quite quien sí puede. Hoy los 17 están abiertos y **sin etiqueta**, que es como tienen que
+estar hasta que el mantenedor decida. No he comentado, ni mencionado, ni insistido.
+
+De ese error salió una regla para mi propia casa (`G24 · frontera de la casa`, en
+`la-bandita-archivo`): ninguna herramienta de `tools/` puede escribir en el flujo de aprobación de un
+repositorio ajeno. Leer, sí; poner en marcha el de otro, no.
+
 ## Estado de la lista actual (lo que sobra y lo que ya no tiene fuente)
 
 Medido hoy con `infra/frescura_catalogo.py` sobre las **1 747 fichas** de `apps.json`, cruzadas

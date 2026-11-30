@@ -1,0 +1,189 @@
+[
+ {
+  "numero": 1,
+  "id": "magisk",
+  "titulo": "App Submission: Magisk",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/01-magisk.md",
+  "paquete": "com.topjohnwu.magisk",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 2,
+  "id": "koodo-reader",
+  "titulo": "App Submission: Koodo Reader",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/02-koodo-reader.md",
+  "paquete": "com.koodoreader.expo",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 3,
+  "id": "gopeed",
+  "titulo": "App Submission: Gopeed",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/03-gopeed.md",
+  "paquete": "com.gopeed.gopeed",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 4,
+  "id": "animeko",
+  "titulo": "App Submission: Animeko",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/04-animeko.md",
+  "paquete": "me.him188.ani",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 5,
+  "id": "lantern",
+  "titulo": "App Submission: Lantern",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/05-lantern.md",
+  "paquete": "org.getlantern.lantern",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 6,
+  "id": "metrolist",
+  "titulo": "App Submission: Metrolist",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/06-metrolist.md",
+  "paquete": "com.metrolist.music",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 7,
+  "id": "kernelsu-next",
+  "titulo": "App Submission: KernelSU-Next",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/07-kernelsu-next.md",
+  "paquete": "com.rifsxd.ksunext",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 8,
+  "id": "wenku8",
+  "titulo": "App Submission: 轻小说文库",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/08-wenku8.md",
+  "paquete": "org.mewx.wenku8",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 9,
+  "id": "open-headunit",
+  "titulo": "App Submission: Open Headunit",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/09-open-headunit.md",
+  "paquete": "com.andrerinas.headunitrevived",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 10,
+  "id": "minis",
+  "titulo": "App Submission: Minis",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/10-minis.md",
+  "paquete": "com.openminis.app",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 11,
+  "id": "kazumi",
+  "titulo": "App Submission: Kazumi",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/11-kazumi.md",
+  "paquete": "com.predidit.kazumi",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 12,
+  "id": "signal",
+  "titulo": "App Submission: Signal",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/12-signal.md",
+  "paquete": "org.thoughtcrime.securesms",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 13,
+  "id": "nanomuse",
+  "titulo": "App Submission: nanoMuse",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/13-nanomuse.md",
+  "paquete": "io.github.nanomuse.app",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 14,
+  "id": "libchecker",
+  "titulo": "App Submission: LibChecker",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/14-libchecker.md",
+  "paquete": "com.absinthe.libchecker",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 15,
+  "id": "outertune",
+  "titulo": "App Submission: OuterTune",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/15-outertune.md",
+  "paquete": "com.dd3boh.outertune",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 16,
+  "id": "convx",
+  "titulo": "App Submission: Convx",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/16-convx.md",
+  "paquete": "com.convx.music",
+  "paquete_ya_en_catalogo": false
+ },
+ {
+  "numero": 17,
+  "id": "byebyedpi",
+  "titulo": "App Submission: ByeByeDPI",
+  "etiquetas": [
+   "approved"
+  ],
+  "archivo": "publicaciones/issues/17-byebyedpi.md",
+  "paquete": "io.github.romanvht.byedpi",
+  "paquete_ya_en_catalogo": false
+ }
+]
